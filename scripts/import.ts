@@ -12,10 +12,8 @@ import { licenseOf } from '../src/library/licenses.ts';
 import { tuningOf } from '../src/library/tuning.ts';
 import { isWithdrawn, readJson, SONGS, type People, type SongFacts, type Sources, type Withdrawal } from './catalog.ts';
 
-type Credit = Omit<SongFacts['source'], 'id'> & { source: string; owner?: string[] };
+type Credit = Omit<SongFacts['source'], 'id'> & { source: string; owner: string[] };
 
-// PDMX has the number of each score on MuseScore, but not the name of whoever uploaded it.
-const UNNAMED = ['a MuseScore user whom PDMX doesn’t name'];
 const YOU = ['Only for you'];
 
 // Past the end of Grade 8, where the exams stop.
@@ -44,7 +42,7 @@ const factsOf = (piece: Piece): SongFacts => {
   const credit = credits[slug];
   if (!credit) throw new Error(`${slug} is from ${source.name}, and credits.json doesn’t say whose score it is`);
   const { source: id, owner, ...origin } = credit;
-  return { ...known, owner: { score: owner || UNNAMED, arrangement: [ARRANGER] }, source: { id, ...origin } };
+  return { ...known, owner: { score: owner, arrangement: [ARRANGER] }, source: { id, ...origin } };
 };
 
 // The versions that people can play. Practice goes with the main one, and a duet needs both players.
