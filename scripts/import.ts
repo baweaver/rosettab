@@ -32,11 +32,11 @@ const withdrawn = readJson<Withdrawal[]>('withdrawn.json');
 const keeping = join(OWN, 'keep-private.txt');
 const kept = existsSync(keeping) ? readFileSync(keeping, 'utf8').split('\n').filter(Boolean) : [];
 
-const factsOf = (piece: Piece): SongFacts => {
-  const { slug, measures, seconds, versions, use, source, tuning, ...facts } = piece;
+const factsOf = (piece: Piece, own: boolean): SongFacts => {
+  const { slug, measures, seconds, versions, use: _, source, tuning, ...facts } = piece;
   const tab = readJson<TabData>(join(from, (versions.find((one) => one.id === 'main') || versions[0]).data));
   const known = { ...facts, tuning: tuningOf(tab) };
-  if (use === 'personal') {
+  if (own) {
     return { ...known, owner: { score: YOU, arrangement: YOU }, source: { name: source.name, license: source.license } };
   }
   const credit = credits[slug];
@@ -55,7 +55,7 @@ const write = (folder: string, piece: Piece, versions: Version[]) => {
   const target = join(folder, piece.slug);
   rmSync(target, { recursive: true, force: true });
   mkdirSync(target, { recursive: true });
-  writeFileSync(join(target, 'song.json'), `${JSON.stringify(factsOf(piece), null, 2)}\n`);
+  writeFileSync(join(target, 'song.json'), `${JSON.stringify(factsOf(piece, folder === OWN), null, 2)}\n`);
   versions.forEach((version) => {
     const { pdf, ...files } = version.files;
     [version.data, ...Object.values(files)].forEach((file) => copyFileSync(join(from, file), join(target, `${version.id}.${file.split('.').pop()}`)));
@@ -74,7 +74,7 @@ index.pieces.forEach((piece) => {
     count.own += 1;
     return;
   }
-  const facts = factsOf(piece);
+  const facts = factsOf(piece, false);
   if (!licenseOf(facts.source.license)) throw new Error(`${piece.slug}: “${facts.source.license}” isn’t a license for a public page`);
   const versions = playable(piece);
   if (isWithdrawn({ slug: piece.slug, source: { ...facts.source, owner: facts.owner.score } }, sources, withdrawn)) count.gone += 1;
