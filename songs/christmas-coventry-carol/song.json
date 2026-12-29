@@ -1,0 +1,34 @@
+{
+  "title": "Coventry Carol",
+  "composer": "traditional",
+  "key": "E minor",
+  "demand": {
+    "level": 6.5,
+    "grade": 6,
+    "ceiling": 4.1
+  },
+  "tuning": {
+    "name": "Standard",
+    "strings": [
+      "E2",
+      "A2",
+      "D3",
+      "G3",
+      "B3",
+      "E4"
+    ]
+  },
+  "owner": {
+    "score": [
+      "crize2foi"
+    ],
+    "arrangement": [
+      "Brandon Weaver"
+    ]
+  },
+  "source": {
+    "id": "pdmx",
+    "license": "public domain",
+    "page": "https://musescore.com/score/333881"
+  }
+}

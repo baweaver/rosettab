@@ -35,7 +35,7 @@ const CreditsPage: React.FC = () => {
         <a href={MERTZ} className="underline">
           Mertz
         </a>{' '}
-        arranged those for guitar: the key, octaves and rhythms may differ, notes are left out, and fingerings are added. None of the
+        arranged those for guitar: the key, octaves and rhythms may differ, notes are left out, and frets and fingers are added. None of the
         people here have endorsed the arrangements.
       </p>
       {(['any', 'noncommercial', 'personal'] as const).map((use) => {

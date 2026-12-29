@@ -44,8 +44,8 @@ const HomePage: React.FC = () => {
         <a href={MERTZ} className={link}>
           Mertz
         </a>
-        , a free Ruby program that turns a score into guitar tab. It decides which notes stay, picks the key and works out the
-        fingering.
+        , a free Ruby program that turns a score into guitar tab. It decides which notes stay, picks the key and works out
+        which finger goes on which fret.
       </p>
       <p className="mt-5">
         <Link to="/tabs" className="inline-block px-5 py-2.5 rounded-md font-semibold bg-teal-700 text-white hover:bg-teal-800 dark:bg-teal-300 dark:text-gray-900">

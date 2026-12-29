@@ -31,6 +31,8 @@ export interface Piece {
   seconds: number;
   versions: Version[];
   demand?: Demand;
+  // The composer wrote it for guitar, so the main version is what they wrote.
+  written_for_guitar?: boolean;
   // Who may use it: anyone, only sites that aren't commercial, or only you.
   use: 'any' | 'noncommercial' | 'personal';
   source: Source;

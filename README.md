@@ -49,6 +49,7 @@ Each song has a folder in [songs](songs). To add one, make a folder with two fil
 
 - `tuning` has the strings from the lowest to the highest, and a `capo` if there is one.
 - `owner` names who made the score and who made the tab. With CC0 and the public domain, that is who gave it away.
+- `written_for_guitar` is `true` for music that a composer wrote for guitar, so that the credit doesn't call it an arrangement.
 - `source` is where the score came from. Its `license` is the one of the score, and the one of the tab follows from it.
 
 There is no list to update. Every build reads the folders and makes the index, the grades, the credits and a page for each song. If there are other versions, name them `easy.json`, `full.json` or `practice.json`. Put a `main.mid` or `main.mxl` next to a tab to offer it as a download. A new composer goes into [composers.json](composers.json), and a new source into [sources.json](sources.json).

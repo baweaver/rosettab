@@ -81,6 +81,14 @@ test('every song here may be public, and names the people whose license asks for
   expect(library.pieces.flatMap(filesOf).filter((file) => file.endsWith('.pdf'))).toEqual([]);
 });
 
+test('doesn’t call guitar music an arrangement', () => {
+  const folder = temporary();
+  song(folder, 'elegy', { written_for_guitar: true });
+  const credit = creditLines(read(folder).pieces[0], 'Somebody').join('\n');
+  expect(credit).toContain('Written for guitar. Tab by Brandon Weaver');
+  expect(credit).not.toMatch(/Arrange/);
+});
+
 test('puts the credit inside MIDI and MusicXML files', () => {
   const midi = Buffer.concat([Buffer.from('MThd'), Buffer.from([0, 0, 0, 6, 0, 0, 0, 1, 0, 48]), Buffer.from('MTrk'), Buffer.from([0, 0, 0, 4, 0, 0xff, 0x2f, 0])]);
   const credit = 'By Dvořák & others';

@@ -1325,6 +1325,22 @@
       "Matt Corks"
     ]
   },
+  "christmas-carol-of-the-bells": {
+    "source": "pdmx",
+    "license": "public domain",
+    "page": "https://musescore.com/score/37381",
+    "owner": [
+      "affenkaraffe"
+    ]
+  },
+  "christmas-coventry-carol": {
+    "source": "pdmx",
+    "license": "public domain",
+    "page": "https://musescore.com/score/333881",
+    "owner": [
+      "crize2foi"
+    ]
+  },
   "christmas-die-koenige-op8-no3": {
     "source": "openscore",
     "license": "CC0",
@@ -1353,6 +1369,14 @@
     "source": "pdmx",
     "license": "CC0",
     "page": "https://musescore.com/score/5887140",
+    "owner": [
+      "sangerforum"
+    ]
+  },
+  "christmas-in-the-bleak-midwinter": {
+    "source": "pdmx",
+    "license": "CC0",
+    "page": "https://musescore.com/score/5744009",
     "owner": [
       "sangerforum"
     ]
@@ -2615,6 +2639,22 @@
       "Martin Rohrmeier"
     ]
   },
+  "grieg-morning-mood-op46-no1": {
+    "source": "pdmx",
+    "license": "CC0",
+    "page": "https://musescore.com/score/5842106",
+    "owner": [
+      "susterskarlis"
+    ]
+  },
+  "grieg-mountain-king-op46-no4": {
+    "source": "pdmx",
+    "license": "CC0",
+    "page": "https://musescore.com/score/6333927",
+    "owner": [
+      "ScorePad"
+    ]
+  },
   "grieg-national-song-op12-no8": {
     "source": "dcml-grieg_lyric_pieces",
     "license": "CC BY-NC-SA 4.0",
@@ -2703,6 +2743,14 @@
     "source": "pdmx",
     "license": "CC0",
     "page": "https://musescore.com/score/5759356",
+    "owner": [
+      "hmscomp"
+    ]
+  },
+  "grieg-piano-concerto-op16-2": {
+    "source": "pdmx",
+    "license": "CC0",
+    "page": "https://musescore.com/score/2828216",
     "owner": [
       "hmscomp"
     ]
@@ -3279,6 +3327,105 @@
     "owner": [
       "Mattiuz"
     ]
+  },
+  "mertz-elegie": {
+    "source": "pdmx",
+    "license": "CC0",
+    "page": "https://musescore.com/score/4902710",
+    "owner": [
+      "a MuseScore user who has left (Unregistered_user)"
+    ],
+    "written_for_guitar": true
+  },
+  "mertz-guitar-school-no12": {
+    "source": "mutopia",
+    "license": "CC BY 3.0",
+    "page": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1666",
+    "owner": [
+      "Louie van Bommel"
+    ],
+    "written_for_guitar": true
+  },
+  "mertz-guitar-school-no21": {
+    "source": "mutopia",
+    "license": "CC BY 3.0",
+    "page": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1675",
+    "owner": [
+      "Louie van Bommel"
+    ],
+    "written_for_guitar": true
+  },
+  "mertz-guitar-school-no4": {
+    "source": "mutopia",
+    "license": "CC BY 3.0",
+    "page": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1658",
+    "owner": [
+      "Louie van Bommel"
+    ],
+    "written_for_guitar": true
+  },
+  "mertz-guitar-school-no5": {
+    "source": "mutopia",
+    "license": "CC BY 3.0",
+    "page": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1659",
+    "owner": [
+      "Louie van Bommel"
+    ],
+    "written_for_guitar": true
+  },
+  "mertz-guitar-school-no7": {
+    "source": "mutopia",
+    "license": "CC BY 3.0",
+    "page": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1661",
+    "owner": [
+      "Louie van Bommel"
+    ],
+    "written_for_guitar": true
+  },
+  "mertz-guitar-school-no9": {
+    "source": "mutopia",
+    "license": "CC BY 3.0",
+    "page": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1663",
+    "owner": [
+      "Louie van Bommel"
+    ],
+    "written_for_guitar": true
+  },
+  "mertz-liebeslied-op13": {
+    "source": "pdmx",
+    "license": "CC0",
+    "page": "https://musescore.com/score/5003536",
+    "owner": [
+      "a MuseScore user who has left (Unregistered_user)"
+    ],
+    "written_for_guitar": true
+  },
+  "mertz-romanze-op13": {
+    "source": "pdmx",
+    "license": "CC0",
+    "page": "https://musescore.com/score/5096718",
+    "owner": [
+      "a MuseScore user who has left (Unregistered_user)"
+    ],
+    "written_for_guitar": true
+  },
+  "mertz-tarantelle-op13": {
+    "source": "pdmx",
+    "license": "CC0",
+    "page": "https://musescore.com/score/5117509",
+    "owner": [
+      "a MuseScore user who has left (Unregistered_user)"
+    ],
+    "written_for_guitar": true
+  },
+  "mertz-unruhe-op13": {
+    "source": "pdmx",
+    "license": "CC0",
+    "page": "https://musescore.com/score/4979706",
+    "owner": [
+      "a MuseScore user who has left (Unregistered_user)"
+    ],
+    "written_for_guitar": true
   },
   "mussorgsky-promenade": {
     "source": "pdmx",

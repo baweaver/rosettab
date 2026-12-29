@@ -1,0 +1,35 @@
+{
+  "title": "Morning Mood",
+  "composer": "edvard-grieg",
+  "opus": "Op. 46 No. 1",
+  "key": "G major",
+  "demand": {
+    "level": 8.6,
+    "grade": 7.6,
+    "ceiling": 5.2
+  },
+  "tuning": {
+    "name": "Drop D",
+    "strings": [
+      "D2",
+      "A2",
+      "D3",
+      "G3",
+      "B3",
+      "E4"
+    ]
+  },
+  "owner": {
+    "score": [
+      "susterskarlis"
+    ],
+    "arrangement": [
+      "Brandon Weaver"
+    ]
+  },
+  "source": {
+    "id": "pdmx",
+    "license": "CC0",
+    "page": "https://musescore.com/score/5842106"
+  }
+}

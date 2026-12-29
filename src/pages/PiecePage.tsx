@@ -437,7 +437,7 @@ const PiecePage: React.FC = () => {
             ) : (
               <>
                 <p>
-                  Arranged by {people(piece.source.arranger)} with{' '}
+                  {piece.written_for_guitar ? 'Written for guitar. Tab' : 'Arranged'} by {people(piece.source.arranger)} with{' '}
                   <a href={MERTZ} className="underline">
                     Mertz
                   </a>
@@ -448,7 +448,8 @@ const PiecePage: React.FC = () => {
                   <a href={piece.source.page || piece.source.url} className="underline">
                     {piece.source.name}
                   </a>
-                  ), which is <License name={piece.source.license} />, and changed for the guitar.
+                  ), which is <License name={piece.source.license} />
+                  {piece.written_for_guitar ? ', with frets and fingers added.' : ', and changed for the guitar.'}
                 </p>
                 <p className="mt-2 flex flex-wrap items-center gap-3">
                   <button onClick={() => copy('credit', credit.join('\n'))} className={button}>

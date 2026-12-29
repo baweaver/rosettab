@@ -12,7 +12,7 @@ import { licenseOf } from '../src/library/licenses.ts';
 import { tuningOf } from '../src/library/tuning.ts';
 import { isWithdrawn, readJson, SONGS, type People, type SongFacts, type Sources, type Withdrawal } from './catalog.ts';
 
-type Credit = Omit<SongFacts['source'], 'id'> & { source: string; owner: string[] };
+type Credit = Omit<SongFacts['source'], 'id'> & { source: string; owner: string[]; written_for_guitar?: boolean };
 
 const YOU = ['Only for you'];
 
@@ -37,8 +37,10 @@ const factsOf = (piece: Piece, own: boolean): SongFacts => {
   }
   const credit = credits[slug];
   if (!credit) throw new Error(`${slug} is from ${source.name}, and credits.json doesn’t say whose score it is`);
-  const { source: id, owner, ...origin } = credit;
-  return { ...known, owner: { score: owner, arrangement: [ARRANGER] }, source: { id, ...origin } };
+  const { source: id, owner, written_for_guitar, ...origin } = credit;
+  // How hard the original is on a piano says nothing about guitar music.
+  if (written_for_guitar) delete known.demand;
+  return { ...known, ...(written_for_guitar && { written_for_guitar }), owner: { score: owner, arrangement: [ARRANGER] }, source: { id, ...origin } };
 };
 
 const write = (folder: string, piece: Piece, versions: Version[]) => {

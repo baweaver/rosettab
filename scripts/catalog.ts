@@ -28,6 +28,8 @@ export interface SongFacts {
   tuning?: Tuning;
   note?: string;
   demand?: Demand;
+  // For music that was written for guitar and isn't arranged.
+  written_for_guitar?: boolean;
   // Who made the score, and who made the tab from it, by name.
   owner: { score: string[]; arrangement: string[] };
   source: { id?: string; name?: string; license: string; page?: string; typed_from?: string };

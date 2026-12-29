@@ -1,0 +1,35 @@
+{
+  "title": "In the Hall of the Mountain King",
+  "composer": "edvard-grieg",
+  "opus": "Op. 46 No. 4",
+  "key": "A minor",
+  "demand": {
+    "level": 8.9,
+    "grade": 7.9,
+    "ceiling": 5.3
+  },
+  "tuning": {
+    "name": "Standard",
+    "strings": [
+      "E2",
+      "A2",
+      "D3",
+      "G3",
+      "B3",
+      "E4"
+    ]
+  },
+  "owner": {
+    "score": [
+      "ScorePad"
+    ],
+    "arrangement": [
+      "Brandon Weaver"
+    ]
+  },
+  "source": {
+    "id": "pdmx",
+    "license": "CC0",
+    "page": "https://musescore.com/score/6333927"
+  }
+}

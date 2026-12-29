@@ -413,6 +413,14 @@
       "died": 1883,
       "era": "Romantic",
       "region": "Germany"
+    },
+    {
+      "slug": "johann-kaspar-mertz",
+      "name": "Johann Kaspar Mertz",
+      "born": 1806,
+      "died": 1856,
+      "era": "Romantic",
+      "region": "Austria"
     }
   ],
   "eras": [
