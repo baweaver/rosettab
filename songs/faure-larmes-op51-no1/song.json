@@ -3,14 +3,33 @@
   "composer": "gabriel-faure",
   "opus": "Op. 51 No. 1",
   "key": "G major",
-  "tuning": "Standard",
   "demand": {
     "level": 9.7,
     "grade": 8.5,
     "ceiling": 5.5
   },
+  "tuning": {
+    "name": "Standard",
+    "strings": [
+      "E2",
+      "A2",
+      "D3",
+      "G3",
+      "B3",
+      "E4"
+    ]
+  },
+  "owner": {
+    "score": [
+      "Vinckenbosch"
+    ],
+    "arrangement": [
+      "Brandon Weaver"
+    ]
+  },
   "source": {
     "id": "openscore",
-    "license": "CC0"
+    "license": "CC0",
+    "page": "https://github.com/OpenScore/Lieder/tree/main/scores/Faur%C3%A9%2C_Gabriel/4_Songs%2C_Op.51/1_Larmes"
   }
 }

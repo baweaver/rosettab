@@ -3,15 +3,36 @@
   "composer": "clara-schumann",
   "opus": "Op. 12 No. 11",
   "key": "D major",
-  "tuning": "Drop D",
   "original": "Warum willst du And’re fragen",
   "demand": {
     "level": 8.2,
     "grade": 7.3,
     "ceiling": 5.1
   },
+  "tuning": {
+    "name": "Drop D",
+    "strings": [
+      "D2",
+      "A2",
+      "D3",
+      "G3",
+      "B3",
+      "E4"
+    ]
+  },
+  "owner": {
+    "score": [
+      "Mark Gotham",
+      "Peter Jonas",
+      "the OpenScore volunteers"
+    ],
+    "arrangement": [
+      "Brandon Weaver"
+    ]
+  },
   "source": {
     "id": "openscore",
-    "license": "CC0"
+    "license": "CC0",
+    "page": "https://github.com/OpenScore/Lieder/tree/main/scores/Schumann%2C_Clara/Lieder%2C_Op.12/11_Warum_willst_du_And%E2%80%99re_fragen"
   }
 }

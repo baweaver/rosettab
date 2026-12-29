@@ -3,14 +3,33 @@
   "composer": "johannes-brahms",
   "opus": "Op. 22 No. 6",
   "key": "D minor",
-  "tuning": "Standard",
   "demand": {
     "level": 7.2,
     "grade": 6.6,
     "ceiling": 4.9
   },
+  "tuning": {
+    "name": "Standard",
+    "strings": [
+      "E2",
+      "A2",
+      "D3",
+      "G3",
+      "B3",
+      "E4"
+    ]
+  },
+  "owner": {
+    "score": [
+      "DanielR"
+    ],
+    "arrangement": [
+      "Brandon Weaver"
+    ]
+  },
   "source": {
     "id": "openscore",
-    "license": "CC0"
+    "license": "CC0",
+    "page": "https://github.com/OpenScore/Lieder/tree/main/scores/Brahms%2C_Johannes/Marienlieder%2C_Op.22/6_Magdalena"
   }
 }

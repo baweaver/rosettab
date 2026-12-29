@@ -3,15 +3,36 @@
   "composer": "johannes-brahms",
   "opus": "Op. 14 No. 2",
   "key": "D minor",
-  "tuning": "Drop D",
   "original": "Vom verwundeten Knaben",
   "demand": {
     "level": 6.8,
     "grade": 6.2,
     "ceiling": 4.2
   },
+  "tuning": {
+    "name": "Drop D",
+    "strings": [
+      "D2",
+      "A2",
+      "D3",
+      "G3",
+      "B3",
+      "E4"
+    ]
+  },
+  "owner": {
+    "score": [
+      "Mark Gotham",
+      "Peter Jonas",
+      "the OpenScore volunteers"
+    ],
+    "arrangement": [
+      "Brandon Weaver"
+    ]
+  },
   "source": {
     "id": "openscore",
-    "license": "CC0"
+    "license": "CC0",
+    "page": "https://github.com/OpenScore/Lieder/tree/main/scores/Brahms%2C_Johannes/8_Lieder_and_Romances%2C_Op.14/2_Vom_verwundeten_Knaben"
   }
 }

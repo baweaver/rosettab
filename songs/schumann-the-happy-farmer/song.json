@@ -3,14 +3,33 @@
   "composer": "robert-schumann",
   "opus": "Op. 68 No. 10",
   "key": "G major",
-  "tuning": "Drop D",
   "demand": {
     "level": 7.3,
     "grade": 6.6,
     "ceiling": 4.9
   },
+  "tuning": {
+    "name": "Drop D",
+    "strings": [
+      "D2",
+      "A2",
+      "D3",
+      "G3",
+      "B3",
+      "E4"
+    ]
+  },
+  "owner": {
+    "score": [
+      "a MuseScore user whom PDMX doesn’t name"
+    ],
+    "arrangement": [
+      "Brandon Weaver"
+    ]
+  },
   "source": {
     "id": "pdmx",
-    "license": "CC0"
+    "license": "CC0",
+    "page": "https://musescore.com/score/5843892"
   }
 }

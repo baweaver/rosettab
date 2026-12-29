@@ -3,15 +3,34 @@
   "composer": "johannes-brahms",
   "opus": "Op. 43 No. 1",
   "key": "B minor",
-  "tuning": "Drop D",
   "original": "Von ewiger Liebe",
   "demand": {
     "level": 9.5,
     "grade": 8.4,
     "ceiling": 5.4
   },
+  "tuning": {
+    "name": "Drop D",
+    "strings": [
+      "D2",
+      "A2",
+      "D3",
+      "G3",
+      "B3",
+      "E4"
+    ]
+  },
+  "owner": {
+    "score": [
+      "erinbarnard"
+    ],
+    "arrangement": [
+      "Brandon Weaver"
+    ]
+  },
   "source": {
     "id": "openscore",
-    "license": "CC0"
+    "license": "CC0",
+    "page": "https://github.com/OpenScore/Lieder/tree/main/scores/Brahms%2C_Johannes/4_Songs%2C_Op.43/1_Von_ewiger_Liebe"
   }
 }

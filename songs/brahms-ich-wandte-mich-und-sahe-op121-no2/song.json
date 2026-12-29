@@ -3,15 +3,34 @@
   "composer": "johannes-brahms",
   "opus": "Op. 121 No. 2",
   "key": "G major",
-  "tuning": "Standard",
   "original": "Ich wandte mich und sahe",
   "demand": {
     "level": 9.1,
     "grade": 8,
     "ceiling": 5.3
   },
+  "tuning": {
+    "name": "Standard",
+    "strings": [
+      "E2",
+      "A2",
+      "D3",
+      "G3",
+      "B3",
+      "E4"
+    ]
+  },
+  "owner": {
+    "score": [
+      "markpearse"
+    ],
+    "arrangement": [
+      "Brandon Weaver"
+    ]
+  },
   "source": {
     "id": "openscore",
-    "license": "CC0"
+    "license": "CC0",
+    "page": "https://github.com/OpenScore/Lieder/tree/main/scores/Brahms%2C_Johannes/4_Serious_Songs%2C_Op.121/2_Ich_wandte_mich_und_sahe"
   }
 }

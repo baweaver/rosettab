@@ -3,11 +3,33 @@
   "composer": "edvard-grieg",
   "opus": "Op. 62 No. 6",
   "key": "D major",
-  "tuning": "Standard",
   "demand": {
     "level": 9,
     "grade": 7.9,
     "ceiling": 5.3
+  },
+  "tuning": {
+    "name": "Standard",
+    "strings": [
+      "E2",
+      "A2",
+      "D3",
+      "G3",
+      "B3",
+      "E4"
+    ]
+  },
+  "owner": {
+    "score": [
+      "Johannes Hentschel",
+      "Yannis Rammos",
+      "Markus Neuwirth",
+      "Fabian C. Moss",
+      "Martin Rohrmeier"
+    ],
+    "arrangement": [
+      "Brandon Weaver"
+    ]
   },
   "source": {
     "id": "dcml-grieg_lyric_pieces",

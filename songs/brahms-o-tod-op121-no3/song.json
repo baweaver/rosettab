@@ -3,15 +3,34 @@
   "composer": "johannes-brahms",
   "opus": "Op. 121 No. 3",
   "key": "E major",
-  "tuning": "Standard",
   "original": "O Tod, wie bitter bist du",
   "demand": {
     "level": 9.3,
     "grade": 8.2,
     "ceiling": 5.4
   },
+  "tuning": {
+    "name": "Standard",
+    "strings": [
+      "E2",
+      "A2",
+      "D3",
+      "G3",
+      "B3",
+      "E4"
+    ]
+  },
+  "owner": {
+    "score": [
+      "markpearse"
+    ],
+    "arrangement": [
+      "Brandon Weaver"
+    ]
+  },
   "source": {
     "id": "openscore",
-    "license": "CC0"
+    "license": "CC0",
+    "page": "https://github.com/OpenScore/Lieder/tree/main/scores/Brahms%2C_Johannes/4_Serious_Songs%2C_Op.121/3_O_Tod%2C_wie_bitter_bist_du%21"
   }
 }

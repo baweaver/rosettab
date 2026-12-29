@@ -3,11 +3,33 @@
   "composer": "nikolai-medtner",
   "opus": "Op. 26 No. 3",
   "key": "A minor",
-  "tuning": "Drop D",
   "demand": {
     "level": 8.7,
     "grade": 7.7,
     "ceiling": 5.2
+  },
+  "tuning": {
+    "name": "Drop D",
+    "strings": [
+      "D2",
+      "A2",
+      "D3",
+      "G3",
+      "B3",
+      "E4"
+    ]
+  },
+  "owner": {
+    "score": [
+      "Johannes Hentschel",
+      "Yannis Rammos",
+      "Markus Neuwirth",
+      "Fabian C. Moss",
+      "Martin Rohrmeier"
+    ],
+    "arrangement": [
+      "Brandon Weaver"
+    ]
   },
   "source": {
     "id": "dcml-medtner_tales",

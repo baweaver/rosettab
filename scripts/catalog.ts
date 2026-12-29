@@ -1,6 +1,7 @@
 import { existsSync, readdirSync, readFileSync, statSync } from 'node:fs';
 import { basename, join } from 'node:path';
 import type { Demand, LibraryComposer, LibraryEra, LibraryIndex, Piece, TabData, Version } from '../src/library/types.ts';
+import { sameTuning, tuningOf, type Tuning } from '../src/library/tuning.ts';
 import { arrangementLicense, licenseOf, needsCredit } from '../src/library/licenses.ts';
 
 // Works out the index from the folders in songs/, so that a new song only needs a folder:
@@ -23,10 +24,13 @@ export interface SongFacts {
   opus?: string;
   original?: string;
   key?: string;
-  tuning?: string;
+  // From the lowest string to the highest. The build checks it against the tabs.
+  tuning?: Tuning;
   note?: string;
   demand?: Demand;
-  source: { id?: string; name?: string; license: string; page?: string; editors?: string[]; typed_from?: string };
+  // Who made the score, and who made the tab from it, by name.
+  owner: { score: string[]; arrangement: string[] };
+  source: { id?: string; name?: string; license: string; page?: string; typed_from?: string };
 }
 
 export interface SourceEntry {
@@ -40,10 +44,10 @@ export interface SourceEntry {
 }
 export type Sources = Record<string, SourceEntry>;
 
-// What has to stay out: everything by an editor, a piece, or all that came from a website. A whole source
+// What has to stay out: everything of an owner, a piece, or all that came from a website. A whole source
 // says "withdrawn" in sources.json.
 export interface Withdrawal {
-  editor?: string;
+  owner?: string;
   piece?: string;
   site?: string;
   on: string;
@@ -75,13 +79,6 @@ const versionOf = (tab: TabData, id: string, data: string, files: Version['files
   };
 };
 
-const STANDARD = '40 45 50 55 59 64';
-const DROP_D = '38 45 50 55 59 64';
-const tuningOf = (tab: TabData) => {
-  const strings = tab.tuning.join(' ');
-  return strings === STANDARD ? 'Standard' : strings === DROP_D ? 'Drop D' : 'Retuned';
-};
-
 const sourceOf = (facts: SongFacts, sources: Sources): Piece['source'] => {
   const known = sources[facts.source.id || ''];
   const { license } = facts.source;
@@ -89,7 +86,8 @@ const sourceOf = (facts: SongFacts, sources: Sources): Piece['source'] => {
     ...facts.source,
     name: known?.name || facts.source.name || '',
     url: known?.url,
-    editors: facts.source.editors || (known ? [known.who] : undefined),
+    owner: facts.owner?.score || [],
+    arranger: facts.owner?.arrangement || [],
     arrangement: licenseOf(license) ? arrangementLicense(license) : license,
   };
 };
@@ -104,11 +102,16 @@ const pieceOf = (folder: string, slug: string, sources: Sources, names: Names): 
   if (ids.length === 0) throw new Error(`${folder}/${slug} has no tab. Put a .json in it that Mertz wrote.`);
   const tabs = ids.map((id) => readJson<TabData>(join(folder, slug, `${id}.json`)));
   const first = tabs[Math.max(0, ids.indexOf('main'))];
+  const { owner, ...known } = facts;
+  const tuning = tuningOf(first);
+  if (facts.tuning && !sameTuning(facts.tuning, tuning)) {
+    throw new Error(`${folder}/${slug}: song.json says ${facts.tuning.strings.join(' ')}, but the tab is for ${tuning.strings.join(' ')}`);
+  }
   return {
-    ...facts,
+    ...known,
     slug,
     key: facts.key || '',
-    tuning: facts.tuning || tuningOf(first),
+    tuning,
     measures: first.measures.length,
     seconds: Math.round(seconds(first)),
     versions: ids.map((id, index) => {
@@ -127,7 +130,7 @@ const loose = (folder: string, file: string, names: Names): Piece => {
   return {
     slug, title: tab.title || basename(file, '.json'), composer: 'your-own-songs', key: '', tuning: tuningOf(tab),
     measures: tab.measures.length, seconds: Math.round(seconds(tab)), versions: [versionOf(tab, 'main', file, {}, names)],
-    use: 'personal', source: { name: 'Your own files', license: 'Your own copy', arrangement: 'Your own copy' },
+    use: 'personal', source: { name: 'Your own files', license: 'Your own copy', arrangement: 'Your own copy', owner: [], arranger: [] },
   };
 };
 
@@ -182,7 +185,7 @@ const hostOf = (url?: string) => (url && URL.canParse(url) ? new URL(url).hostna
 const isFrom = (site: string, { url, page, typed_from }: { url?: string; page?: string; typed_from?: string }) =>
   [url, page, typed_from].map(hostOf).some((host) => host === site || host.endsWith(`.${site}`));
 
-type Origin = Pick<SongFacts['source'], 'id' | 'editors' | 'page' | 'typed_from'>;
+type Origin = Pick<Piece['source'], 'id' | 'owner' | 'page' | 'typed_from'>;
 
 export const isWithdrawn = ({ slug, source }: { slug: string; source: Origin }, sources: Sources, withdrawn: Withdrawal[]) => {
   const known = sources[source.id || ''];
@@ -191,7 +194,7 @@ export const isWithdrawn = ({ slug, source }: { slug: string; source: Origin }, 
     withdrawn.some(
       (one) =>
         one.piece === slug ||
-        (one.editor && source.editors?.includes(one.editor)) ||
+        (one.owner && source.owner.includes(one.owner)) ||
         (one.site && isFrom(one.site, { url: known?.url, page: source.page, typed_from: source.typed_from }))
     )
   );
@@ -234,8 +237,7 @@ export const readLibrary = ({ folder = SONGS, sources, withdrawn, own }: { folde
   return listed([...open, ...added.map((piece) => ({ ...piece, use: 'personal' as const }))], people, names);
 };
 
-const missingCredit = ({ source }: Piece) =>
-  needsCredit(source.license) && !(source.editors?.length && source.name && (source.page || source.url));
+const missingLink = ({ source }: Piece) => needsCredit(source.license) && !(source.name && (source.page || source.url));
 
 // Everything that keeps a library from being public, for people to read. None is the only good answer.
 export const problems = (index: LibraryIndex, sources: Sources): string[] =>
@@ -245,6 +247,8 @@ export const problems = (index: LibraryIndex, sources: Sources): string[] =>
       !licenseOf(source.license) && `${piece.slug}: “${source.license}” isn’t a license for a public page`,
       licenseOf(source.license) && piece.use === 'personal' && `${piece.slug}: it is only for you`,
       !sources[source.id || ''] && `${piece.slug}: its source “${source.id || ''}” isn’t in sources.json`,
-      missingCredit(piece) && `${piece.slug}: ${source.license} needs a name and a link`,
+      !source.owner.length && `${piece.slug}: owner.score doesn’t say who made the score`,
+      !source.arranger.length && `${piece.slug}: owner.arrangement doesn’t say who made the tab`,
+      missingLink(piece) && `${piece.slug}: ${source.license} needs a link to the score`,
     ].filter((one): one is string => Boolean(one));
   });

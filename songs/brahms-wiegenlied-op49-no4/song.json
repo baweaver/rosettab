@@ -3,15 +3,36 @@
   "composer": "johannes-brahms",
   "opus": "Op. 49 No. 4",
   "key": "A major",
-  "tuning": "Standard",
   "original": "Wiegenlied",
   "demand": {
     "level": 6.3,
     "grade": 5.8,
     "ceiling": 4.1
   },
+  "tuning": {
+    "name": "Standard",
+    "strings": [
+      "E2",
+      "A2",
+      "D3",
+      "G3",
+      "B3",
+      "E4"
+    ]
+  },
+  "owner": {
+    "score": [
+      "Mark Gotham",
+      "Peter Jonas",
+      "the OpenScore volunteers"
+    ],
+    "arrangement": [
+      "Brandon Weaver"
+    ]
+  },
   "source": {
     "id": "openscore",
-    "license": "CC0"
+    "license": "CC0",
+    "page": "https://github.com/OpenScore/Lieder/tree/main/scores/Brahms%2C_Johannes/5_Lieder%2C_Op.49/4_Wiegenlied"
   }
 }

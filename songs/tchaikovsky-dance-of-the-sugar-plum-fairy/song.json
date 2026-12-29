@@ -3,14 +3,33 @@
   "composer": "pyotr-ilyich-tchaikovsky",
   "opus": "Op. 71",
   "key": "E minor",
-  "tuning": "Standard",
   "demand": {
     "level": 9.1,
     "grade": 8,
     "ceiling": 5.3
   },
+  "tuning": {
+    "name": "Standard",
+    "strings": [
+      "E2",
+      "A2",
+      "D3",
+      "G3",
+      "B3",
+      "E4"
+    ]
+  },
+  "owner": {
+    "score": [
+      "a MuseScore user whom PDMX doesn’t name"
+    ],
+    "arrangement": [
+      "Brandon Weaver"
+    ]
+  },
   "source": {
     "id": "pdmx",
-    "license": "CC0"
+    "license": "public domain",
+    "page": "https://musescore.com/score/1270291"
   }
 }

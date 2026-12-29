@@ -3,15 +3,34 @@
   "composer": "johannes-brahms",
   "opus": "Op. 48 No. 2",
   "key": "E minor",
-  "tuning": "Standard",
   "original": "Der Überläufer",
   "demand": {
     "level": 6.3,
     "grade": 5.8,
     "ceiling": 4.1
   },
+  "tuning": {
+    "name": "Standard",
+    "strings": [
+      "E2",
+      "A2",
+      "D3",
+      "G3",
+      "B3",
+      "E4"
+    ]
+  },
+  "owner": {
+    "score": [
+      "pental"
+    ],
+    "arrangement": [
+      "Brandon Weaver"
+    ]
+  },
   "source": {
     "id": "openscore",
-    "license": "CC0"
+    "license": "CC0",
+    "page": "https://github.com/OpenScore/Lieder/tree/main/scores/Brahms%2C_Johannes/7_Lieder%2C_Op.48/2_Der_%C3%9Cberl%C3%A4ufer"
   }
 }

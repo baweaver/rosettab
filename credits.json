@@ -1,649 +1,3808 @@
 {
+  "albeniz-asturias-leyenda": {
+    "source": "pdmx",
+    "license": "CC0",
+    "page": "https://musescore.com/score/5325874"
+  },
+  "albeniz-cadiz": {
+    "source": "pdmx",
+    "license": "CC0",
+    "page": "https://musescore.com/score/5328193"
+  },
+  "albeniz-rumores-de-la-caleta": {
+    "source": "pdmx",
+    "license": "CC0",
+    "page": "https://musescore.com/score/5669160"
+  },
+  "albeniz-sevilla": {
+    "source": "pdmx",
+    "license": "CC0",
+    "page": "https://musescore.com/score/5550557"
+  },
+  "albeniz-tango-in-d": {
+    "source": "pdmx",
+    "license": "CC0",
+    "page": "https://musescore.com/score/5818412"
+  },
+  "bizet-carmen-overture": {
+    "source": "pdmx",
+    "license": "CC0",
+    "page": "https://musescore.com/score/5141531"
+  },
+  "bizet-minuet-from-l-arlesienne": {
+    "source": "pdmx",
+    "license": "public domain",
+    "page": "https://musescore.com/score/3446866"
+  },
+  "bizet-the-pearl-fishers-duet": {
+    "source": "pdmx",
+    "license": "CC0",
+    "page": "https://musescore.com/score/5983229"
+  },
+  "borodin-polovtsian-dances": {
+    "source": "pdmx",
+    "license": "CC0",
+    "page": "https://musescore.com/score/5276550"
+  },
+  "brahms-abenddammerung-op49-no5": {
+    "source": "openscore",
+    "license": "CC0",
+    "page": "https://github.com/OpenScore/Lieder/tree/main/scores/Brahms%2C_Johannes/5_Lieder%2C_Op.49/5_Abendd%C3%A4mmerung",
+    "owner": [
+      "Mark Gotham",
+      "Peter Jonas",
+      "the OpenScore volunteers"
+    ]
+  },
+  "brahms-ach-wende-diesen-blick-op57-no4": {
+    "source": "openscore",
+    "license": "CC0",
+    "page": "https://github.com/OpenScore/Lieder/tree/main/scores/Brahms%2C_Johannes/8_Lieder_und_Ges%C3%A4nge%2C_Op.57/4_Ach%2C_wende_diesen_Blick",
+    "owner": [
+      "Mark Gotham",
+      "Peter Jonas",
+      "the OpenScore volunteers"
+    ]
+  },
+  "brahms-agnes-op59-no5": {
+    "source": "openscore",
+    "license": "CC0",
+    "page": "https://github.com/OpenScore/Lieder/tree/main/scores/Brahms%2C_Johannes/8_Lieder_und_Ges%C3%A4nge%2C_Op.59/5_Agnes",
+    "owner": [
+      "DanielR"
+    ]
+  },
+  "brahms-am-sonntag-morgen-op49-no1": {
+    "source": "openscore",
+    "license": "CC0",
+    "page": "https://github.com/OpenScore/Lieder/tree/main/scores/Brahms%2C_Johannes/5_Lieder%2C_Op.49/1_Am_Sonntag_Morgen",
+    "owner": [
+      "Mark Gotham",
+      "Peter Jonas",
+      "the OpenScore volunteers"
+    ]
+  },
+  "brahms-an-die-nachtigall-op46-no4": {
+    "source": "openscore",
+    "license": "CC0",
+    "page": "https://github.com/OpenScore/Lieder/tree/main/scores/Brahms%2C_Johannes/4_Ges%C3%A4nge%2C_Op.46/4_An_die_Nachtigall",
+    "owner": [
+      "Mark Gotham",
+      "Peter Jonas",
+      "the OpenScore volunteers"
+    ]
+  },
+  "brahms-an-die-tauben-op63-no4": {
+    "source": "openscore",
+    "license": "CC0",
+    "page": "https://github.com/OpenScore/Lieder/tree/main/scores/Brahms%2C_Johannes/9_Lieder_und_Ges%C3%A4nge%2C_Op.63/4_An_die_Tauben",
+    "owner": [
+      "Mark Gotham",
+      "Peter Jonas",
+      "the OpenScore volunteers"
+    ]
+  },
+  "brahms-an-ein-bild-op63-no3": {
+    "source": "openscore",
+    "license": "CC0",
+    "page": "https://github.com/OpenScore/Lieder/tree/main/scores/Brahms%2C_Johannes/9_Lieder_und_Ges%C3%A4nge%2C_Op.63/3_An_ein_Bild",
+    "owner": [
+      "fredipi"
+    ]
+  },
+  "brahms-an-ein-veilchen-op49-no2": {
+    "source": "openscore",
+    "license": "CC0",
+    "page": "https://github.com/OpenScore/Lieder/tree/main/scores/Brahms%2C_Johannes/5_Lieder%2C_Op.49/2_An_ein_Veilchen",
+    "owner": [
+      "Mark Gotham",
+      "Peter Jonas",
+      "the OpenScore volunteers"
+    ]
+  },
+  "brahms-an-eine-aolsharfe-op19-no5": {
+    "source": "openscore",
+    "license": "CC0",
+    "page": "https://github.com/OpenScore/Lieder/tree/main/scores/Brahms%2C_Johannes/5_Poems%2C_Op.19/5_An_eine_%C3%84olsharfe",
+    "owner": [
+      "Mark Gotham",
+      "Peter Jonas",
+      "the OpenScore volunteers"
+    ]
+  },
+  "brahms-anklange-op7-no3": {
+    "source": "openscore",
+    "license": "CC0",
+    "page": "https://github.com/OpenScore/Lieder/tree/main/scores/Brahms%2C_Johannes/6_Songs%2C_Op.7/3_Ankl%C3%A4nge",
+    "owner": [
+      "Mark Gotham",
+      "Peter Jonas",
+      "the OpenScore volunteers"
+    ]
+  },
+  "brahms-auf-dem-see-op59-no2": {
+    "source": "openscore",
+    "license": "CC0",
+    "page": "https://github.com/OpenScore/Lieder/tree/main/scores/Brahms%2C_Johannes/8_Lieder_und_Ges%C3%A4nge%2C_Op.59/2_Auf_dem_See",
+    "owner": [
+      "fredipi"
+    ]
+  },
+  "brahms-bitteres-zu-sagen-denkst-du-op32-no7": {
+    "source": "openscore",
+    "license": "CC0",
+    "page": "https://github.com/OpenScore/Lieder/tree/main/scores/Brahms%2C_Johannes/9_Lieder_und_Ges%C3%A4nge%2C_Op.32/7_Bitteres_zu_sagen_denkst_du",
+    "owner": [
+      "fredipi"
+    ]
+  },
+  "brahms-blinde-kuh-op58-no1": {
+    "source": "openscore",
+    "license": "CC0",
+    "page": "https://github.com/OpenScore/Lieder/tree/main/scores/Brahms%2C_Johannes/8_Lieder_und_Ges%C3%A4nge%2C_Op.58/1_Blinde_Kuh",
+    "owner": [
+      "DanielR"
+    ]
+  },
+  "brahms-botschaft-op47-no1": {
+    "source": "openscore",
+    "license": "CC0",
+    "page": "https://github.com/OpenScore/Lieder/tree/main/scores/Brahms%2C_Johannes/5_Lieder%2C_Op.47/1_Botschaft",
+    "owner": [
+      "Mark Gotham",
+      "Peter Jonas",
+      "the OpenScore volunteers"
+    ]
+  },
+  "brahms-dammrung-senkte-sich-von-oben-op59-no1": {
+    "source": "openscore",
+    "license": "CC0",
+    "page": "https://github.com/OpenScore/Lieder/tree/main/scores/Brahms%2C_Johannes/8_Lieder_und_Ges%C3%A4nge%2C_Op.59/1_D%C3%A4mmrung_senkte_sich_von_oben",
+    "owner": [
+      "Mark Gotham",
+      "Peter Jonas",
+      "the OpenScore volunteers"
+    ]
+  },
+  "brahms-das-lied-vom-herrn-von-falkenstein-op43-no4": {
+    "source": "openscore",
+    "license": "CC0",
+    "page": "https://github.com/OpenScore/Lieder/tree/main/scores/Brahms%2C_Johannes/4_Songs%2C_Op.43/4_Das_Lied_vom_Herrn_von_Falkenstein",
+    "owner": [
+      "Mark Gotham",
+      "Peter Jonas",
+      "the OpenScore volunteers"
+    ]
+  },
+  "brahms-dein-blaues-auge-op59-no8": {
+    "source": "openscore",
+    "license": "CC0",
+    "page": "https://github.com/OpenScore/Lieder/tree/main/scores/Brahms%2C_Johannes/8_Lieder_und_Ges%C3%A4nge%2C_Op.59/8_Dein_blaues_Auge",
+    "owner": [
+      "Eloge"
+    ]
+  },
+  "brahms-denn-es-gehet-op121-no1": {
+    "source": "openscore",
+    "license": "CC0",
+    "page": "https://github.com/OpenScore/Lieder/tree/main/scores/Brahms%2C_Johannes/4_Serious_Songs%2C_Op.121/1_Denn_es_gehet_dem_Menschen_wie_dem_Vieh",
+    "owner": [
+      "markpearse"
+    ]
+  },
+  "brahms-der-englische-gruss-op22-no1": {
+    "source": "openscore",
+    "license": "CC0",
+    "page": "https://github.com/OpenScore/Lieder",
+    "owner": [
+      "DanielR"
+    ]
+  },
+  "brahms-der-fruhling-op6-no2": {
+    "source": "openscore",
+    "license": "CC0",
+    "page": "https://github.com/OpenScore/Lieder/tree/main/scores/Brahms%2C_Johannes/6_Songs%2C_Op.6/2_Der_Fr%C3%BChling",
+    "owner": [
+      "Mark Gotham",
+      "Peter Jonas",
+      "the OpenScore volunteers"
+    ]
+  },
+  "brahms-der-gang-zum-liebchen-op48-no1": {
+    "source": "openscore",
+    "license": "CC0",
+    "page": "https://github.com/OpenScore/Lieder/tree/main/scores/Brahms%2C_Johannes/7_Lieder%2C_Op.48/1_Der_Gang_zum_Liebchen",
+    "owner": [
+      "Vinckenbosch"
+    ]
+  },
+  "brahms-der-jager-op22-no4": {
+    "source": "openscore",
+    "license": "CC0",
+    "page": "https://github.com/OpenScore/Lieder/tree/main/scores/Brahms%2C_Johannes/Marienlieder%2C_Op.22/4_Der_J%C3%A4ger",
+    "owner": [
+      "pental"
+    ]
+  },
+  "brahms-der-kuss-op19-no1": {
+    "source": "openscore",
+    "license": "CC0",
+    "page": "https://github.com/OpenScore/Lieder/tree/main/scores/Brahms%2C_Johannes/5_Poems%2C_Op.19/1_Der_Kuss",
+    "owner": [
+      "Mark Gotham",
+      "Peter Jonas",
+      "the OpenScore volunteers"
+    ]
+  },
+  "brahms-der-schmied-op19-no4": {
+    "source": "openscore",
+    "license": "CC0",
+    "page": "https://github.com/OpenScore/Lieder/tree/main/scores/Brahms%2C_Johannes/5_Poems%2C_Op.19/4_Der_Schmied",
+    "owner": [
+      "Mark Gotham",
+      "Peter Jonas",
+      "the OpenScore volunteers"
+    ]
+  },
+  "brahms-der-strom-der-neben-mir-verrauschte-op32-no4": {
+    "source": "openscore",
+    "license": "CC0",
+    "page": "https://github.com/OpenScore/Lieder/tree/main/scores/Brahms%2C_Johannes/9_Lieder_und_Ges%C3%A4nge%2C_Op.32/4_Der_Strom%2C_der_neben_mir_verrauschte",
+    "owner": [
+      "fredipi"
+    ]
+  },
+  "brahms-der-uberlaufer-op48-no2": {
+    "source": "openscore",
+    "license": "CC0",
+    "page": "https://github.com/OpenScore/Lieder/tree/main/scores/Brahms%2C_Johannes/7_Lieder%2C_Op.48/2_Der_%C3%9Cberl%C3%A4ufer",
+    "owner": [
+      "pental"
+    ]
+  },
+  "brahms-die-kranze-op46-no1": {
+    "source": "openscore",
+    "license": "CC0",
+    "page": "https://github.com/OpenScore/Lieder/tree/main/scores/Brahms%2C_Johannes/4_Ges%C3%A4nge%2C_Op.46/1_Die_Kr%C3%A4nze",
+    "owner": [
+      "Mark Gotham",
+      "Peter Jonas",
+      "the OpenScore volunteers"
+    ]
+  },
+  "brahms-die-liebende-schreibt-op47-no5": {
+    "source": "openscore",
+    "license": "CC0",
+    "page": "https://github.com/OpenScore/Lieder/tree/main/scores/Brahms%2C_Johannes/5_Lieder%2C_Op.47/5_Die_Liebende_schreibt",
+    "owner": [
+      "erinbarnard"
+    ]
+  },
+  "brahms-die-mainacht-op43-no2": {
+    "source": "openscore",
+    "license": "CC0",
+    "page": "https://github.com/OpenScore/Lieder/tree/main/scores/Brahms%2C_Johannes/4_Songs%2C_Op.43/2_Die_Mainacht",
+    "owner": [
+      "Mark Gotham",
+      "Peter Jonas",
+      "the OpenScore volunteers"
+    ]
+  },
+  "brahms-die-schale-der-vergessenheit-op46-no3": {
+    "source": "openscore",
+    "license": "CC0",
+    "page": "https://github.com/OpenScore/Lieder/tree/main/scores/Brahms%2C_Johannes/4_Ges%C3%A4nge%2C_Op.46/3_Die_Schale_der_Vergessenheit",
+    "owner": [
+      "Mark Gotham",
+      "Peter Jonas",
+      "the OpenScore volunteers"
+    ]
+  },
+  "brahms-die-schnur-die-perl-an-perle-op57-no7": {
+    "source": "openscore",
+    "license": "CC0",
+    "page": "https://github.com/OpenScore/Lieder/tree/main/scores/Brahms%2C_Johannes/8_Lieder_und_Ges%C3%A4nge%2C_Op.57/7_Die_Schnur%2C_die_Perl_an_Perle",
+    "owner": [
+      "Eloge"
+    ]
+  },
+  "brahms-die-sprode-op58-no3": {
+    "source": "openscore",
+    "license": "CC0",
+    "page": "https://github.com/OpenScore/Lieder/tree/main/scores/Brahms%2C_Johannes/8_Lieder_und_Ges%C3%A4nge%2C_Op.58/3_Die_Spr%C3%B6de",
+    "owner": [
+      "Mark Gotham",
+      "Peter Jonas",
+      "the OpenScore volunteers"
+    ]
+  },
+  "brahms-die-trauernde-op7-no5": {
+    "source": "openscore",
+    "license": "CC0",
+    "page": "https://github.com/OpenScore/Lieder/tree/main/scores/Brahms%2C_Johannes/6_Songs%2C_Op.7/5_Die_Trauernde",
+    "owner": [
+      "fredipi"
+    ]
+  },
+  "brahms-du-sprichst-dass-ich-mich-tauschte-op32-no6": {
+    "source": "openscore",
+    "license": "CC0",
+    "page": "https://github.com/OpenScore/Lieder/tree/main/scores/Brahms%2C_Johannes/9_Lieder_und_Ges%C3%A4nge%2C_Op.32/6_Du_sprichst%2C_dass_ich_mich_t%C3%A4uschte",
+    "owner": [
+      "fredipi"
+    ]
+  },
+  "brahms-edward-ballade": {
+    "source": "pdmx",
+    "license": "CC0",
+    "page": "https://musescore.com/score/6348501"
+  },
+  "brahms-ein-sonett-op14-no4": {
+    "source": "openscore",
+    "license": "CC0",
+    "page": "https://github.com/OpenScore/Lieder/tree/main/scores/Brahms%2C_Johannes/8_Lieder_and_Romances%2C_Op.14/4_Ein_Sonett",
+    "owner": [
+      "Mark Gotham",
+      "Peter Jonas",
+      "the OpenScore volunteers"
+    ]
+  },
+  "brahms-eine-gute-gute-nacht-op59-no6": {
+    "source": "openscore",
+    "license": "CC0",
+    "page": "https://github.com/OpenScore/Lieder/tree/main/scores/Brahms%2C_Johannes/8_Lieder_und_Ges%C3%A4nge%2C_Op.59/6_Eine_gute%2C_gute_Nacht",
+    "owner": [
+      "Mark Gotham",
+      "Peter Jonas",
+      "the OpenScore volunteers"
+    ]
+  },
+  "brahms-engelzungen-op121-no4": {
+    "source": "openscore",
+    "license": "CC0",
+    "page": "https://github.com/OpenScore/Lieder/tree/main/scores/Brahms%2C_Johannes/4_Serious_Songs%2C_Op.121/4_Wenn_ich_mit_Menschen-_und_mit_Engelzungen_redete",
+    "owner": [
+      "markpearse"
+    ]
+  },
+  "brahms-erinnerung-op63-no2": {
+    "source": "openscore",
+    "license": "CC0",
+    "page": "https://github.com/OpenScore/Lieder/tree/main/scores/Brahms%2C_Johannes/9_Lieder_und_Ges%C3%A4nge%2C_Op.63/2_Erinnerung",
+    "owner": [
+      "Justin M"
+    ]
+  },
+  "brahms-es-traumte-mir-op57-no3": {
+    "source": "openscore",
+    "license": "CC0",
+    "page": "https://github.com/OpenScore/Lieder/tree/main/scores/Brahms%2C_Johannes/8_Lieder_und_Ges%C3%A4nge%2C_Op.57/3_Es_tr%C3%A4umte_mir",
+    "owner": [
+      "Mark Gotham",
+      "Peter Jonas",
+      "the OpenScore volunteers"
+    ]
+  },
+  "brahms-fruhlingstrost-op63-no1": {
+    "source": "openscore",
+    "license": "CC0",
+    "page": "https://github.com/OpenScore/Lieder/tree/main/scores/Brahms%2C_Johannes/9_Lieder_und_Ges%C3%A4nge%2C_Op.63/1_Fr%C3%BChlingstrost",
+    "owner": [
+      "Justin M"
+    ]
+  },
+  "brahms-gang-zur-liebsten-op14-no6": {
+    "source": "openscore",
+    "license": "CC0",
+    "page": "https://github.com/OpenScore/Lieder/tree/main/scores/Brahms%2C_Johannes/8_Lieder_and_Romances%2C_Op.14/6_Gang_zur_Liebsten",
+    "owner": [
+      "fredipi"
+    ]
+  },
+  "brahms-gestillte-sehnsucht-op91-no1": {
+    "source": "openscore",
+    "license": "CC0",
+    "page": "https://github.com/OpenScore/Lieder/tree/main/scores/Brahms%2C_Johannes/2_Ges%C3%A4nge%2C_Op.91/1_Gestillte_Sehnsucht",
+    "owner": [
+      "Vinckenbosch"
+    ]
+  },
+  "brahms-gold-uberwiegt-die-liebe-op48-no4": {
+    "source": "openscore",
+    "license": "CC0",
+    "page": "https://github.com/OpenScore/Lieder/tree/main/scores/Brahms%2C_Johannes/7_Lieder%2C_Op.48/4_Gold_%C3%BCberwiegt_die_Liebe",
+    "owner": [
+      "pental"
+    ]
+  },
+  "brahms-heimkehr-op7-no6": {
+    "source": "openscore",
+    "license": "CC0",
+    "page": "https://github.com/OpenScore/Lieder/tree/main/scores/Brahms%2C_Johannes/6_Songs%2C_Op.7/6_Heimkehr",
+    "owner": [
+      "Mark Gotham",
+      "Peter Jonas",
+      "the OpenScore volunteers"
+    ]
+  },
+  "brahms-heimweh-i-op63-no7": {
+    "source": "openscore",
+    "license": "CC0",
+    "page": "https://github.com/OpenScore/Lieder/tree/main/scores/Brahms%2C_Johannes/9_Lieder_und_Ges%C3%A4nge%2C_Op.63/7_Heimweh_I",
+    "owner": [
+      "Vinckenbosch"
+    ]
+  },
+  "brahms-heimweh-ii-op63-no8": {
+    "source": "openscore",
+    "license": "CC0",
+    "page": "https://github.com/OpenScore/Lieder/tree/main/scores/Brahms%2C_Johannes/9_Lieder_und_Ges%C3%A4nge%2C_Op.63/8_Heimweh_II",
+    "owner": [
+      "Vinckenbosch"
+    ]
+  },
+  "brahms-heimweh-iii-op63-no9": {
+    "source": "openscore",
+    "license": "CC0",
+    "page": "https://github.com/OpenScore/Lieder/tree/main/scores/Brahms%2C_Johannes/9_Lieder_und_Ges%C3%A4nge%2C_Op.63/9_Heimweh_III",
+    "owner": [
+      "fredipi"
+    ]
+  },
+  "brahms-herbstgefuehl-op48-no7": {
+    "source": "openscore",
+    "license": "CC0",
+    "page": "https://github.com/OpenScore/Lieder/tree/main/scores/Brahms%2C_Johannes/7_Lieder%2C_Op.48/7_Herbstgef%C3%BChl",
+    "owner": [
+      "Vinckenbosch"
+    ]
+  },
+  "brahms-hungarian-dance-no-1": {
+    "source": "pdmx",
+    "license": "CC0",
+    "page": "https://musescore.com/score/1386646"
+  },
+  "brahms-hungarian-dance-no-5": {
+    "source": "pdmx",
+    "license": "CC0",
+    "page": "https://musescore.com/score/6170806"
+  },
+  "brahms-ich-schell-mein-horn-ins-jammertal-op43-no3": {
+    "source": "openscore",
+    "license": "CC0",
+    "page": "https://github.com/OpenScore/Lieder/tree/main/scores/Brahms%2C_Johannes/4_Songs%2C_Op.43/3_Ich_schell_mein_Horn_ins_Jammertal",
+    "owner": [
+      "Mark Gotham",
+      "Peter Jonas",
+      "the OpenScore volunteers"
+    ]
+  },
+  "brahms-ich-schleich-umher-betrubt-op32-no3": {
+    "source": "openscore",
+    "license": "CC0",
+    "page": "https://github.com/OpenScore/Lieder/tree/main/scores/Brahms%2C_Johannes/9_Lieder_und_Ges%C3%A4nge%2C_Op.32/3_Ich_schleich_umher_betr%C3%BCbt",
+    "owner": [
+      "fredipi"
+    ]
+  },
+  "brahms-ich-wandte-mich-und-sahe-op121-no2": {
+    "source": "openscore",
+    "license": "CC0",
+    "page": "https://github.com/OpenScore/Lieder/tree/main/scores/Brahms%2C_Johannes/4_Serious_Songs%2C_Op.121/2_Ich_wandte_mich_und_sahe",
+    "owner": [
+      "markpearse"
+    ]
+  },
+  "brahms-in-der-ferne-op19-no3": {
+    "source": "openscore",
+    "license": "CC0",
+    "page": "https://github.com/OpenScore/Lieder/tree/main/scores/Brahms%2C_Johannes/5_Poems%2C_Op.19/3_In_der_Ferne",
+    "owner": [
+      "Mark Gotham",
+      "Peter Jonas",
+      "the OpenScore volunteers"
+    ]
+  },
+  "brahms-in-der-fremde-op3-no5": {
+    "source": "openscore",
+    "license": "CC0",
+    "page": "https://github.com/OpenScore/Lieder/tree/main/scores/Brahms%2C_Johannes/6_Songs%2C_Op.3/5_In_der_Fremde",
+    "owner": [
+      "Mark Gotham",
+      "Peter Jonas",
+      "the OpenScore volunteers"
+    ]
+  },
+  "brahms-in-der-gasse-op58-no6": {
+    "source": "openscore",
+    "license": "CC0",
+    "page": "https://github.com/OpenScore/Lieder/tree/main/scores/Brahms%2C_Johannes/8_Lieder_und_Ges%C3%A4nge%2C_Op.58/6_In_der_Gasse",
+    "owner": [
+      "Justin M"
+    ]
+  },
+  "brahms-in-meiner-nachte-sehnen-op57-no5": {
+    "source": "openscore",
+    "license": "CC0",
+    "page": "https://github.com/OpenScore/Lieder/tree/main/scores/Brahms%2C_Johannes/8_Lieder_und_Ges%C3%A4nge%2C_Op.57/5_In_meiner_N%C3%A4chte_Sehnen",
+    "owner": [
+      "Mark Gotham",
+      "Peter Jonas",
+      "the OpenScore volunteers"
+    ]
+  },
   "brahms-in-stiller-nacht": {
     "source": "mutopia",
+    "license": "CC BY 4.0",
     "page": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1709",
-    "editors": [
+    "owner": [
       "Klaus Rettinghaus"
-    ],
-    "license": "CC BY 4.0"
+    ]
+  },
+  "brahms-intermezzo-in-a": {
+    "source": "pdmx",
+    "license": "CC0",
+    "page": "https://musescore.com/score/6067369"
+  },
+  "brahms-intermezzo-in-e": {
+    "source": "pdmx",
+    "license": "CC0",
+    "page": "https://musescore.com/score/4793044"
   },
   "brahms-intermezzo-op118-no6": {
     "source": "snortum",
+    "license": "CC BY-SA 4.0",
     "page": "https://github.com/ksnortum/brahms-opus-118",
-    "editors": [
+    "owner": [
       "Knute Snortum"
     ]
   },
+  "brahms-juchhe-op6-no4": {
+    "source": "openscore",
+    "license": "CC0",
+    "page": "https://github.com/OpenScore/Lieder/tree/main/scores/Brahms%2C_Johannes/6_Songs%2C_Op.6/4_Juchhe%21",
+    "owner": [
+      "Mark Gotham",
+      "Peter Jonas",
+      "the OpenScore volunteers"
+    ]
+  },
+  "brahms-junge-lieder-i-op63-no5": {
+    "source": "openscore",
+    "license": "CC0",
+    "page": "https://github.com/OpenScore/Lieder/tree/main/scores/Brahms%2C_Johannes/9_Lieder_und_Ges%C3%A4nge%2C_Op.63/5_Junge_Lieder_I",
+    "owner": [
+      "Vinckenbosch"
+    ]
+  },
+  "brahms-junge-lieder-ii-op63-no6": {
+    "source": "openscore",
+    "license": "CC0",
+    "page": "https://github.com/OpenScore/Lieder/tree/main/scores/Brahms%2C_Johannes/9_Lieder_und_Ges%C3%A4nge%2C_Op.63/6_Junge_Lieder_II",
+    "owner": [
+      "Vinckenbosch"
+    ]
+  },
+  "brahms-liebe-und-fruhling-i-op3-no2": {
+    "source": "openscore",
+    "license": "CC0",
+    "page": "https://github.com/OpenScore/Lieder/tree/main/scores/Brahms%2C_Johannes/6_Songs%2C_Op.3/2_Liebe_und_Fr%C3%BChling_I",
+    "owner": [
+      "Mark Gotham",
+      "Peter Jonas",
+      "the OpenScore volunteers"
+    ]
+  },
+  "brahms-liebe-und-fruhling-ii-op3-no3": {
+    "source": "openscore",
+    "license": "CC0",
+    "page": "https://github.com/OpenScore/Lieder/tree/main/scores/Brahms%2C_Johannes/6_Songs%2C_Op.3/3_Liebe_und_Fr%C3%BChling_II",
+    "owner": [
+      "mike320"
+    ]
+  },
+  "brahms-liebesglut-op47-no2": {
+    "source": "openscore",
+    "license": "CC0",
+    "page": "https://github.com/OpenScore/Lieder/tree/main/scores/Brahms%2C_Johannes/5_Lieder%2C_Op.47/2_Liebesglut",
+    "owner": [
+      "Mark Gotham",
+      "Peter Jonas",
+      "the OpenScore volunteers"
+    ]
+  },
+  "brahms-liebesklage-des-madchens-op48-no3": {
+    "source": "openscore",
+    "license": "CC0",
+    "page": "https://github.com/OpenScore/Lieder/tree/main/scores/Brahms%2C_Johannes/7_Lieder%2C_Op.48/3_Liebesklage_des_M%C3%A4dchens",
+    "owner": [
+      "Mark Gotham",
+      "Peter Jonas",
+      "the OpenScore volunteers"
+    ]
+  },
+  "brahms-liebestreu-op3-no1": {
+    "source": "openscore",
+    "license": "CC0",
+    "page": "https://github.com/OpenScore/Lieder/tree/main/scores/Brahms%2C_Johannes/6_Songs%2C_Op.3/1_Liebestreu",
+    "owner": [
+      "fredipi"
+    ]
+  },
+  "brahms-lied-aus-dem-gedicht-ivan-op3-no4": {
+    "source": "openscore",
+    "license": "CC0",
+    "page": "https://github.com/OpenScore/Lieder/tree/main/scores/Brahms%2C_Johannes/6_Songs%2C_Op.3/4_Lied_aus_dem_Gedicht_%E2%80%9EIvan%E2%80%9C",
+    "owner": [
+      "fredipi"
+    ]
+  },
+  "brahms-lied-op3-no6": {
+    "source": "openscore",
+    "license": "CC0",
+    "page": "https://github.com/OpenScore/Lieder/tree/main/scores/Brahms%2C_Johannes/6_Songs%2C_Op.3/6_Lied",
+    "owner": [
+      "Mark Gotham",
+      "Peter Jonas",
+      "the OpenScore volunteers"
+    ]
+  },
+  "brahms-magdalena-op22-no6": {
+    "source": "openscore",
+    "license": "CC0",
+    "page": "https://github.com/OpenScore/Lieder/tree/main/scores/Brahms%2C_Johannes/Marienlieder%2C_Op.22/6_Magdalena",
+    "owner": [
+      "DanielR"
+    ]
+  },
+  "brahms-magyarisch-op46-no2": {
+    "source": "openscore",
+    "license": "CC0",
+    "page": "https://github.com/OpenScore/Lieder/tree/main/scores/Brahms%2C_Johannes/4_Ges%C3%A4nge%2C_Op.46/2_Magyarisch",
+    "owner": [
+      "Mark Gotham",
+      "Peter Jonas",
+      "the OpenScore volunteers"
+    ]
+  },
+  "brahms-marias-kirchgang-op22-no2": {
+    "source": "openscore",
+    "license": "CC0",
+    "page": "https://github.com/OpenScore/Lieder/tree/main/scores/Brahms%2C_Johannes/Marienlieder%2C_Op.22/2_Marias_Kirchgang",
+    "owner": [
+      "pental"
+    ]
+  },
+  "brahms-marias-lob-op22-no7": {
+    "source": "openscore",
+    "license": "CC0",
+    "page": "https://github.com/OpenScore/Lieder/tree/main/scores/Brahms%2C_Johannes/Marienlieder%2C_Op.22/7_Marias_Lob",
+    "owner": [
+      "pental"
+    ]
+  },
+  "brahms-marias-wallfahrt-op22-no3": {
+    "source": "openscore",
+    "license": "CC0",
+    "page": "https://github.com/OpenScore/Lieder/tree/main/scores/Brahms%2C_Johannes/Marienlieder%2C_Op.22/3_Marias_Wallfahrt",
+    "owner": [
+      "pental"
+    ]
+  },
+  "brahms-mein-wundes-herz-op59-no7": {
+    "source": "openscore",
+    "license": "CC0",
+    "page": "https://github.com/OpenScore/Lieder/tree/main/scores/Brahms%2C_Johannes/8_Lieder_und_Ges%C3%A4nge%2C_Op.59/7_Mein_wundes_Herz",
+    "owner": [
+      "fredipi"
+    ]
+  },
+  "brahms-murrays-ermordung-op14-no3": {
+    "source": "openscore",
+    "license": "CC0",
+    "page": "https://github.com/OpenScore/Lieder/tree/main/scores/Brahms%2C_Johannes/8_Lieder_and_Romances%2C_Op.14/3_Murrays_Ermordung",
+    "owner": [
+      "Mark Gotham",
+      "Peter Jonas",
+      "the OpenScore volunteers"
+    ]
+  },
+  "brahms-nachklang-op59-no4": {
+    "source": "openscore",
+    "license": "CC0",
+    "page": "https://github.com/OpenScore/Lieder/tree/main/scores/Brahms%2C_Johannes/8_Lieder_und_Ges%C3%A4nge%2C_Op.59/4_Nachklang",
+    "owner": [
+      "pental"
+    ]
+  },
+  "brahms-nachtigallen-schwingen-lustig-op6-no6": {
+    "source": "openscore",
+    "license": "CC0",
+    "page": "https://github.com/OpenScore/Lieder/tree/main/scores/Brahms%2C_Johannes/6_Songs%2C_Op.6/6_Nachtigallen_schwingen_lustig",
+    "owner": [
+      "Mark Gotham",
+      "Peter Jonas",
+      "the OpenScore volunteers"
+    ]
+  },
+  "brahms-nachwirkung-op6-no3": {
+    "source": "openscore",
+    "license": "CC0",
+    "page": "https://github.com/OpenScore/Lieder/tree/main/scores/Brahms%2C_Johannes/6_Songs%2C_Op.6/3_Nachwirkung",
+    "owner": [
+      "Mark Gotham",
+      "Peter Jonas",
+      "the OpenScore volunteers"
+    ]
+  },
+  "brahms-nicht-mehr-zu-dir-zu-gehen-op32-no2": {
+    "source": "openscore",
+    "license": "CC0",
+    "page": "https://github.com/OpenScore/Lieder/tree/main/scores/Brahms%2C_Johannes/9_Lieder_und_Ges%C3%A4nge%2C_Op.32/2_Nicht_mehr_zu_dir_zu_gehen",
+    "owner": [
+      "fredipi"
+    ]
+  },
+  "brahms-o-komme-holde-sommernacht-op58-no4": {
+    "source": "openscore",
+    "license": "CC0",
+    "page": "https://github.com/OpenScore/Lieder/tree/main/scores/Brahms%2C_Johannes/8_Lieder_und_Ges%C3%A4nge%2C_Op.58/4_O_komme%2C_holde_Sommernacht",
+    "owner": [
+      "ashmoggs"
+    ]
+  },
+  "brahms-o-liebliche-wangen-op47-no4": {
+    "source": "openscore",
+    "license": "CC0",
+    "page": "https://github.com/OpenScore/Lieder/tree/main/scores/Brahms%2C_Johannes/5_Lieder%2C_Op.47/4_O_liebliche_Wangen",
+    "owner": [
+      "Mark Gotham",
+      "Peter Jonas",
+      "the OpenScore volunteers"
+    ]
+  },
+  "brahms-o-tod-op121-no3": {
+    "source": "openscore",
+    "license": "CC0",
+    "page": "https://github.com/OpenScore/Lieder/tree/main/scores/Brahms%2C_Johannes/4_Serious_Songs%2C_Op.121/3_O_Tod%2C_wie_bitter_bist_du%21",
+    "owner": [
+      "markpearse"
+    ]
+  },
+  "brahms-parole-op7-no2": {
+    "source": "openscore",
+    "license": "CC0",
+    "page": "https://github.com/OpenScore/Lieder/tree/main/scores/Brahms%2C_Johannes/6_Songs%2C_Op.7/2_Parole",
+    "owner": [
+      "Mark Gotham",
+      "Peter Jonas",
+      "the OpenScore volunteers"
+    ]
+  },
+  "brahms-regenlied-op59-no3": {
+    "source": "openscore",
+    "license": "CC0",
+    "page": "https://github.com/OpenScore/Lieder/tree/main/scores/Brahms%2C_Johannes/8_Lieder_und_Ges%C3%A4nge%2C_Op.59/3_Regenlied",
+    "owner": [
+      "fredipi"
+    ]
+  },
+  "brahms-rhapsody-in-b-minor": {
+    "source": "pdmx",
+    "license": "CC0",
+    "page": "https://musescore.com/score/5555406"
+  },
   "brahms-romanze-op118-no5": {
     "source": "snortum",
+    "license": "CC BY-SA 4.0",
     "page": "https://github.com/ksnortum/brahms-opus-118",
-    "editors": [
+    "owner": [
       "Knute Snortum"
+    ]
+  },
+  "brahms-ruf-zur-maria-op22-no5": {
+    "source": "openscore",
+    "license": "CC0",
+    "page": "https://github.com/OpenScore/Lieder/tree/main/scores/Brahms%2C_Johannes/Marienlieder%2C_Op.22/5_Ruf_zur_Maria",
+    "owner": [
+      "Mark Gotham",
+      "Peter Jonas",
+      "the OpenScore volunteers"
     ]
   },
   "brahms-sapphische-ode-op94-no4": {
     "source": "mutopia",
+    "license": "public domain",
     "page": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=580",
-    "editors": [
+    "owner": [
       "Daniel Johnson"
     ]
   },
+  "brahms-scheiden-und-meiden-op19-no2": {
+    "source": "openscore",
+    "license": "CC0",
+    "page": "https://github.com/OpenScore/Lieder/tree/main/scores/Brahms%2C_Johannes/5_Poems%2C_Op.19/2_Scheiden_und_Meiden",
+    "owner": [
+      "Mark Gotham",
+      "Peter Jonas",
+      "the OpenScore volunteers"
+    ]
+  },
+  "brahms-schwermut-op58-no5": {
+    "source": "openscore",
+    "license": "CC0",
+    "page": "https://github.com/OpenScore/Lieder/tree/main/scores/Brahms%2C_Johannes/8_Lieder_und_Ges%C3%A4nge%2C_Op.58/5_Schwermut",
+    "owner": [
+      "Justin M"
+    ]
+  },
+  "brahms-sehnsucht-op14-no8": {
+    "source": "openscore",
+    "license": "CC0",
+    "page": "https://github.com/OpenScore/Lieder/tree/main/scores/Brahms%2C_Johannes/8_Lieder_and_Romances%2C_Op.14/8_Sehnsucht",
+    "owner": [
+      "fredipi"
+    ]
+  },
+  "brahms-sehnsucht-op49-no3": {
+    "source": "openscore",
+    "license": "CC0",
+    "page": "https://github.com/OpenScore/Lieder/tree/main/scores/Brahms%2C_Johannes/5_Lieder%2C_Op.49/3_Sehnsucht",
+    "owner": [
+      "Mark Gotham",
+      "Peter Jonas",
+      "the OpenScore volunteers"
+    ]
+  },
+  "brahms-serenade-op58-no8": {
+    "source": "openscore",
+    "license": "CC0",
+    "page": "https://github.com/OpenScore/Lieder/tree/main/scores/Brahms%2C_Johannes/8_Lieder_und_Ges%C3%A4nge%2C_Op.58/8_Serenade",
+    "owner": [
+      "Justin M"
+    ]
+  },
+  "brahms-so-stehn-wir-ich-und-meine-weide-op32-no8": {
+    "source": "openscore",
+    "license": "CC0",
+    "page": "https://github.com/OpenScore/Lieder/tree/main/scores/Brahms%2C_Johannes/9_Lieder_und_Ges%C3%A4nge%2C_Op.32/8_So_stehn_wir%2C_ich_und_meine_Weide",
+    "owner": [
+      "fredipi"
+    ]
+  },
+  "brahms-sonntag-op47-no3": {
+    "source": "openscore",
+    "license": "CC0",
+    "page": "https://github.com/OpenScore/Lieder/tree/main/scores/Brahms%2C_Johannes/5_Lieder%2C_Op.47/3_Sonntag",
+    "owner": [
+      "Mark Gotham",
+      "Peter Jonas",
+      "the OpenScore volunteers"
+    ]
+  },
+  "brahms-spanisches-lied-op6-no1": {
+    "source": "openscore",
+    "license": "CC0",
+    "page": "https://github.com/OpenScore/Lieder/tree/main/scores/Brahms%2C_Johannes/6_Songs%2C_Op.6/1_Spanisches_Lied",
+    "owner": [
+      "Mark Gotham",
+      "Peter Jonas",
+      "the OpenScore volunteers"
+    ]
+  },
+  "brahms-standchen-op14-no7": {
+    "source": "openscore",
+    "license": "CC0",
+    "page": "https://github.com/OpenScore/Lieder/tree/main/scores/Brahms%2C_Johannes/8_Lieder_and_Romances%2C_Op.14/7_St%C3%A4ndchen",
+    "owner": [
+      "fredipi"
+    ]
+  },
+  "brahms-strahlt-zuweilen-auch-ein-mildes-licht-op57-no6": {
+    "source": "openscore",
+    "license": "CC0",
+    "page": "https://github.com/OpenScore/Lieder/tree/main/scores/Brahms%2C_Johannes/8_Lieder_und_Ges%C3%A4nge%2C_Op.57/6_Strahlt_zuweilen_auch_ein_mildes_Licht",
+    "owner": [
+      "pental"
+    ]
+  },
+  "brahms-trennung-op14-no5": {
+    "source": "openscore",
+    "license": "CC0",
+    "page": "https://github.com/OpenScore/Lieder/tree/main/scores/Brahms%2C_Johannes/8_Lieder_and_Romances%2C_Op.14/5_Trennung",
+    "owner": [
+      "fredipi"
+    ]
+  },
+  "brahms-treue-liebe-op7-no1": {
+    "source": "openscore",
+    "license": "CC0",
+    "page": "https://github.com/OpenScore/Lieder/tree/main/scores/Brahms%2C_Johannes/6_Songs%2C_Op.7/1_Treue_Liebe",
+    "owner": [
+      "Mark Gotham",
+      "Peter Jonas",
+      "the OpenScore volunteers"
+    ]
+  },
+  "brahms-trost-in-tranen-op48-no5": {
+    "source": "openscore",
+    "license": "CC0",
+    "page": "https://github.com/OpenScore/Lieder/tree/main/scores/Brahms%2C_Johannes/7_Lieder%2C_Op.48/5_Trost_in_Tr%C3%A4nen",
+    "owner": [
+      "Mark Gotham",
+      "Peter Jonas",
+      "the OpenScore volunteers"
+    ]
+  },
+  "brahms-unbewegte-laue-luft-op57-no8": {
+    "source": "openscore",
+    "license": "CC0",
+    "page": "https://github.com/OpenScore/Lieder/tree/main/scores/Brahms%2C_Johannes/8_Lieder_und_Ges%C3%A4nge%2C_Op.57/8_Unbewegte_laue_Luft",
+    "owner": [
+      "fredipi"
+    ]
+  },
+  "brahms-vergangen-ist-mir-gluck-und-heil-op48-no6": {
+    "source": "openscore",
+    "license": "CC0",
+    "page": "https://github.com/OpenScore/Lieder/tree/main/scores/Brahms%2C_Johannes/7_Lieder%2C_Op.48/6_Vergangen_ist_mir_Gl%C3%BCck_und_Heil",
+    "owner": [
+      "pental"
+    ]
+  },
+  "brahms-volkslied-op7-no4": {
+    "source": "openscore",
+    "license": "CC0",
+    "page": "https://github.com/OpenScore/Lieder/tree/main/scores/Brahms%2C_Johannes/6_Songs%2C_Op.7/4_Volkslied",
+    "owner": [
+      "Mark Gotham",
+      "Peter Jonas",
+      "the OpenScore volunteers"
+    ]
+  },
+  "brahms-vom-verwundeten-knaben-op14-no2": {
+    "source": "openscore",
+    "license": "CC0",
+    "page": "https://github.com/OpenScore/Lieder/tree/main/scores/Brahms%2C_Johannes/8_Lieder_and_Romances%2C_Op.14/2_Vom_verwundeten_Knaben",
+    "owner": [
+      "Mark Gotham",
+      "Peter Jonas",
+      "the OpenScore volunteers"
+    ]
+  },
+  "brahms-von-ewiger-liebe-op43-no1": {
+    "source": "openscore",
+    "license": "CC0",
+    "page": "https://github.com/OpenScore/Lieder/tree/main/scores/Brahms%2C_Johannes/4_Songs%2C_Op.43/1_Von_ewiger_Liebe",
+    "owner": [
+      "erinbarnard"
+    ]
+  },
+  "brahms-von-waldbekranzter-hohe-op57-no1": {
+    "source": "openscore",
+    "license": "CC0",
+    "page": "https://github.com/OpenScore/Lieder/tree/main/scores/Brahms%2C_Johannes/8_Lieder_und_Ges%C3%A4nge%2C_Op.57/1_Von_waldbekr%C3%A4nzter_H%C3%B6he",
+    "owner": [
+      "Eloge"
+    ]
+  },
+  "brahms-vor-dem-fenster-op14-no1": {
+    "source": "openscore",
+    "license": "CC0",
+    "page": "https://github.com/OpenScore/Lieder/tree/main/scores/Brahms%2C_Johannes/8_Lieder_and_Romances%2C_Op.14/1_Vor_dem_Fenster",
+    "owner": [
+      "Mark Gotham",
+      "Peter Jonas",
+      "the OpenScore volunteers"
+    ]
+  },
+  "brahms-voruber-op58-no7": {
+    "source": "openscore",
+    "license": "CC0",
+    "page": "https://github.com/OpenScore/Lieder/tree/main/scores/Brahms%2C_Johannes/8_Lieder_und_Ges%C3%A4nge%2C_Op.58/7_Vor%C3%BCber",
+    "owner": [
+      "Justin M"
+    ]
+  },
+  "brahms-wahrend-des-regens-op58-no2": {
+    "source": "openscore",
+    "license": "CC0",
+    "page": "https://github.com/OpenScore/Lieder/tree/main/scores/Brahms%2C_Johannes/8_Lieder_und_Ges%C3%A4nge%2C_Op.58/2_W%C3%A4hrend_des_Regens",
+    "owner": [
+      "Mark Gotham",
+      "Peter Jonas",
+      "the OpenScore volunteers"
+    ]
+  },
+  "brahms-waltz-in-a-flat": {
+    "source": "pdmx",
+    "license": "CC0",
+    "page": "https://musescore.com/score/5894936"
+  },
+  "brahms-wehe-so-willst-du-mich-wieder-op32-no5": {
+    "source": "openscore",
+    "license": "CC0",
+    "page": "https://github.com/OpenScore/Lieder/tree/main/scores/Brahms%2C_Johannes/9_Lieder_und_Ges%C3%A4nge%2C_Op.32/5_Wehe%2C_so_willst_du_mich_wieder",
+    "owner": [
+      "fredipi"
+    ]
+  },
+  "brahms-wenn-du-nur-zuweilen-lachelst-op57-no2": {
+    "source": "openscore",
+    "license": "CC0",
+    "page": "https://github.com/OpenScore/Lieder/tree/main/scores/Brahms%2C_Johannes/8_Lieder_und_Ges%C3%A4nge%2C_Op.57/2_Wenn_du_nur_zuweilen_l%C3%A4chelst",
+    "owner": [
+      "Mark Gotham",
+      "Peter Jonas",
+      "the OpenScore volunteers"
+    ]
+  },
+  "brahms-wie-bist-du-meine-koenigin-op32-no9": {
+    "source": "openscore",
+    "license": "CC0",
+    "page": "https://github.com/OpenScore/Lieder/tree/main/scores/Brahms%2C_Johannes/9_Lieder_und_Ges%C3%A4nge%2C_Op.32/9_Wie_bist_du%2C_meine_K%C3%B6nigin",
+    "owner": [
+      "fredipi"
+    ]
+  },
+  "brahms-wie-die-wolke-nach-der-sonne-op6-no5": {
+    "source": "openscore",
+    "license": "CC0",
+    "page": "https://github.com/OpenScore/Lieder/tree/main/scores/Brahms%2C_Johannes/6_Songs%2C_Op.6/5_Wie_die_Wolke_nach_der_Sonne",
+    "owner": [
+      "Mark Gotham",
+      "Peter Jonas",
+      "the OpenScore volunteers"
+    ]
+  },
+  "brahms-wie-rafft-ich-mich-auf-in-der-nacht-op32-no1": {
+    "source": "openscore",
+    "license": "CC0",
+    "page": "https://github.com/OpenScore/Lieder/tree/main/scores/Brahms%2C_Johannes/9_Lieder_und_Ges%C3%A4nge%2C_Op.32/1_Wie_rafft_ich_mich_auf_in_der_Nacht",
+    "owner": [
+      "fredipi"
+    ]
+  },
+  "brahms-wiegenlied-op49-no4": {
+    "source": "openscore",
+    "license": "CC0",
+    "page": "https://github.com/OpenScore/Lieder/tree/main/scores/Brahms%2C_Johannes/5_Lieder%2C_Op.49/4_Wiegenlied",
+    "owner": [
+      "Mark Gotham",
+      "Peter Jonas",
+      "the OpenScore volunteers"
+    ]
+  },
+  "burgmuller-arabesque": {
+    "source": "pdmx",
+    "license": "CC0",
+    "page": "https://musescore.com/score/5849868"
+  },
+  "chopin-ballade-no-1": {
+    "source": "pdmx",
+    "license": "CC0",
+    "page": "https://musescore.com/score/2483891"
+  },
+  "chopin-ballade-no-2": {
+    "source": "pdmx",
+    "license": "CC0",
+    "page": "https://musescore.com/score/1115241"
+  },
+  "chopin-ballade-no-3": {
+    "source": "pdmx",
+    "license": "CC0",
+    "page": "https://musescore.com/score/1098976"
+  },
+  "chopin-ballade-no-4": {
+    "source": "pdmx",
+    "license": "CC0",
+    "page": "https://musescore.com/score/970761"
+  },
+  "chopin-berceuse": {
+    "source": "pdmx",
+    "license": "CC0",
+    "page": "https://musescore.com/score/932306"
+  },
+  "chopin-etude-in-e-flat-minor": {
+    "source": "pdmx",
+    "license": "CC0",
+    "page": "https://musescore.com/score/6307511"
+  },
+  "chopin-fantaisie-impromptu": {
+    "source": "pdmx",
+    "license": "CC0",
+    "page": "https://musescore.com/score/6219891"
+  },
+  "chopin-heroic-polonaise": {
+    "source": "pdmx",
+    "license": "CC0",
+    "page": "https://musescore.com/score/1800506"
+  },
+  "chopin-mazurka-in-c-sharp-minor": {
+    "source": "pdmx",
+    "license": "CC0",
+    "page": "https://musescore.com/score/6206596"
+  },
+  "chopin-minute-waltz": {
+    "source": "pdmx",
+    "license": "CC0",
+    "page": "https://musescore.com/score/6305063"
+  },
+  "chopin-nocturne-in-d-flat": {
+    "source": "pdmx",
+    "license": "CC0",
+    "page": "https://musescore.com/score/4910730"
+  },
+  "chopin-nocturne-in-e-flat": {
+    "source": "pdmx",
+    "license": "CC0",
+    "page": "https://musescore.com/score/4338241"
+  },
+  "chopin-nocturne-in-e-minor": {
+    "source": "pdmx",
+    "license": "CC0",
+    "page": "https://musescore.com/score/5037212"
+  },
+  "chopin-ocean-etude": {
+    "source": "pdmx",
+    "license": "CC0",
+    "page": "https://musescore.com/score/3884596"
+  },
+  "chopin-polonaise-in-c-sharp-minor": {
+    "source": "pdmx",
+    "license": "CC0",
+    "page": "https://musescore.com/score/3783671"
+  },
+  "chopin-prelude-in-e-minor": {
+    "source": "pdmx",
+    "license": "CC0",
+    "page": "https://musescore.com/score/6261482"
+  },
+  "chopin-raindrop-prelude": {
+    "source": "pdmx",
+    "license": "CC0",
+    "page": "https://musescore.com/score/5911434"
+  },
+  "chopin-waltz-in-a-minor": {
+    "source": "pdmx",
+    "license": "CC0",
+    "page": "https://musescore.com/score/6237086"
+  },
+  "chopin-waltz-in-b-minor": {
+    "source": "pdmx",
+    "license": "CC0",
+    "page": "https://musescore.com/score/1652096"
+  },
+  "chopin-waltz-in-e-minor": {
+    "source": "pdmx",
+    "license": "CC0",
+    "page": "https://musescore.com/score/519196"
+  },
+  "chopin-wrong-note-etude": {
+    "source": "pdmx",
+    "license": "CC0",
+    "page": "https://musescore.com/score/5801576"
+  },
+  "christmas-adeste-fideles": {
+    "source": "mutopia",
+    "license": "public domain",
+    "page": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=367",
+    "owner": [
+      "Matt Corks"
+    ]
+  },
+  "christmas-carol-of-the-bells": {
+    "source": "pdmx",
+    "license": "CC0"
+  },
+  "christmas-coventry-carol": {
+    "source": "pdmx",
+    "license": "CC0"
+  },
+  "christmas-die-koenige-op8-no3": {
+    "source": "openscore",
+    "license": "CC0",
+    "page": "https://github.com/OpenScore/Lieder",
+    "owner": [
+      "DanielR"
+    ]
+  },
+  "christmas-es-ist-ein-ros-entsprungen": {
+    "source": "mutopia",
+    "license": "public domain",
+    "page": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1175",
+    "owner": [
+      "Thomas Scharkowski"
+    ]
+  },
+  "christmas-geistliches-wiegenlied-op91-no2": {
+    "source": "openscore",
+    "license": "CC0",
+    "page": "https://github.com/OpenScore/Lieder",
+    "owner": [
+      "Vinckenbosch"
+    ]
+  },
+  "christmas-god-rest-ye-merry-gentlemen": {
+    "source": "pdmx",
+    "license": "CC0",
+    "page": "https://musescore.com/score/5887140"
+  },
+  "christmas-in-the-bleak-midwinter": {
+    "source": "pdmx",
+    "license": "CC0",
+    "page": "https://musescore.com/score/5870400"
+  },
+  "christmas-it-came-upon-the-midnight-clear": {
+    "source": "mutopia",
+    "license": "public domain",
+    "page": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1231",
+    "owner": [
+      "Steve Dunlop"
+    ]
+  },
+  "christmas-o-come-o-come-emmanuel": {
+    "source": "pdmx",
+    "license": "public domain",
+    "page": "https://musescore.com/score/2567611"
+  },
+  "christmas-o-holy-night": {
+    "source": "pdmx",
+    "license": "public domain",
+    "page": "https://musescore.com/score/1609416"
+  },
+  "christmas-silent-night": {
+    "source": "mutopia",
+    "license": "public domain",
+    "page": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1295",
+    "owner": [
+      "Steve Dunlop"
+    ]
+  },
+  "christmas-the-first-noel": {
+    "source": "mutopia",
+    "license": "public domain",
+    "page": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1243",
+    "owner": [
+      "Steve Dunlop"
+    ]
+  },
+  "christmas-we-three-kings": {
+    "source": "pdmx",
+    "license": "CC0",
+    "page": "https://musescore.com/score/5742350"
+  },
+  "christmas-what-child-is-this": {
+    "source": "mutopia",
+    "license": "public domain",
+    "page": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1247",
+    "owner": [
+      "Steve Dunlop"
+    ]
+  },
+  "clara-schumann-an-einem-lichten-morgen-op23-no2": {
+    "source": "openscore",
+    "license": "CC0",
+    "page": "https://github.com/OpenScore/Lieder/tree/main/scores/Schumann%2C_Clara/6_Lieder%2C_Op.23/2_An_einem_lichten_Morgen",
+    "owner": [
+      "Mark Gotham",
+      "Peter Jonas",
+      "the OpenScore volunteers"
+    ]
+  },
+  "clara-schumann-auf-einem-grunen-hugel-op23-no4": {
+    "source": "openscore",
+    "license": "CC0",
+    "page": "https://github.com/OpenScore/Lieder/tree/main/scores/Schumann%2C_Clara/6_Lieder%2C_Op.23/4_Auf_einem_gr%C3%BCnen_H%C3%BCgel",
+    "owner": [
+      "Mark Gotham",
+      "Peter Jonas",
+      "the OpenScore volunteers"
+    ]
+  },
+  "clara-schumann-das-ist-ein-tag-der-klingen-mag-op23-no5": {
+    "source": "openscore",
+    "license": "CC0",
+    "page": "https://github.com/OpenScore/Lieder/tree/main/scores/Schumann%2C_Clara/6_Lieder%2C_Op.23/5_Das_ist_ein_Tag%2C_der_klingen_mag",
+    "owner": [
+      "Mark Gotham",
+      "Peter Jonas",
+      "the OpenScore volunteers"
+    ]
+  },
+  "clara-schumann-der-mond-kommt-still-gegangen-op13-no4": {
+    "source": "openscore",
+    "license": "CC0",
+    "page": "https://github.com/OpenScore/Lieder/tree/main/scores/Schumann%2C_Clara/6_Lieder%2C_Op.13/4_Der_Mond_kommt_still_gegangen",
+    "owner": [
+      "Mark Gotham",
+      "Peter Jonas",
+      "the OpenScore volunteers"
+    ]
+  },
+  "clara-schumann-die-gute-nacht": {
+    "source": "openscore",
+    "license": "CC0",
+    "page": "https://github.com/OpenScore/Lieder/tree/main/scores/Schumann%2C_Clara/_/Die_gute_Nacht",
+    "owner": [
+      "Mark Gotham",
+      "Peter Jonas",
+      "the OpenScore volunteers"
+    ]
+  },
+  "clara-schumann-die-stille-lotosblume-op13-no6": {
+    "source": "openscore",
+    "license": "CC0",
+    "page": "https://github.com/OpenScore/Lieder/tree/main/scores/Schumann%2C_Clara/6_Lieder%2C_Op.13/6_Die_stille_Lotosblume",
+    "owner": [
+      "Mark Gotham",
+      "Peter Jonas",
+      "the OpenScore volunteers"
+    ]
+  },
+  "clara-schumann-er-ist-gekommen-in-sturm-und-regen-op12-no2": {
+    "source": "openscore",
+    "license": "CC0",
+    "page": "https://github.com/OpenScore/Lieder/tree/main/scores/Schumann%2C_Clara/Lieder%2C_Op.12/02_Er_ist_gekommen_in_Sturm_und_Regen",
+    "owner": [
+      "Mark Gotham",
+      "Peter Jonas",
+      "the OpenScore volunteers"
+    ]
+  },
+  "clara-schumann-geheimes-flustern-hier-und-dort-op23-no3": {
+    "source": "openscore",
+    "license": "CC0",
+    "page": "https://github.com/OpenScore/Lieder/tree/main/scores/Schumann%2C_Clara/6_Lieder%2C_Op.23/3_Geheimes_Fl%C3%BCstern_hier_und_dort",
+    "owner": [
+      "Mark Gotham",
+      "Peter Jonas",
+      "the OpenScore volunteers"
+    ]
+  },
+  "clara-schumann-ich-hab-in-deinem-auge-op13-no5": {
+    "source": "openscore",
+    "license": "CC0",
+    "page": "https://github.com/OpenScore/Lieder/tree/main/scores/Schumann%2C_Clara/6_Lieder%2C_Op.13/5_Ich_hab%E2%80%99_in_Deinem_Auge",
+    "owner": [
+      "Mark Gotham",
+      "Peter Jonas",
+      "the OpenScore volunteers"
+    ]
+  },
+  "clara-schumann-ich-stand-in-dunklen-traumen-op13-no1": {
+    "source": "openscore",
+    "license": "CC0",
+    "page": "https://github.com/OpenScore/Lieder/tree/main/scores/Schumann%2C_Clara/6_Lieder%2C_Op.13/1_Ich_stand_in_dunklen_Tr%C3%A4umen",
+    "owner": [
+      "Mark Gotham",
+      "Peter Jonas",
+      "the OpenScore volunteers"
+    ]
+  },
+  "clara-schumann-liebeszauber-op13-no3": {
+    "source": "openscore",
+    "license": "CC0",
+    "page": "https://github.com/OpenScore/Lieder/tree/main/scores/Schumann%2C_Clara/6_Lieder%2C_Op.13/3_Liebeszauber",
+    "owner": [
+      "Mark Gotham",
+      "Peter Jonas",
+      "the OpenScore volunteers"
+    ]
+  },
+  "clara-schumann-liebst-du-um-schonheit-op12-no4": {
+    "source": "openscore",
+    "license": "CC0",
+    "page": "https://github.com/OpenScore/Lieder/tree/main/scores/Schumann%2C_Clara/Lieder%2C_Op.12/04_Liebst_du_um_Sch%C3%B6nheit",
+    "owner": [
+      "Mark Gotham",
+      "Peter Jonas",
+      "the OpenScore volunteers"
+    ]
+  },
+  "clara-schumann-lorelei": {
+    "source": "openscore",
+    "license": "CC0",
+    "page": "https://github.com/OpenScore/Lieder/tree/main/scores/Schumann%2C_Clara/_/Lorelei",
+    "owner": [
+      "Mark Gotham",
+      "Peter Jonas",
+      "the OpenScore volunteers"
+    ]
+  },
+  "clara-schumann-o-lust-o-lust-op23-no6": {
+    "source": "openscore",
+    "license": "CC0",
+    "page": "https://github.com/OpenScore/Lieder/tree/main/scores/Schumann%2C_Clara/6_Lieder%2C_Op.23/6_O_Lust%2C_o_Lust",
+    "owner": [
+      "Mark Gotham",
+      "Peter Jonas",
+      "the OpenScore volunteers"
+    ]
+  },
+  "clara-schumann-sie-liebten-sich-beide-op13-no2": {
+    "source": "openscore",
+    "license": "CC0",
+    "page": "https://github.com/OpenScore/Lieder/tree/main/scores/Schumann%2C_Clara/6_Lieder%2C_Op.13/2_Sie_liebten_sich_beide",
+    "owner": [
+      "Mark Gotham",
+      "Peter Jonas",
+      "the OpenScore volunteers"
+    ]
+  },
+  "clara-schumann-warum-willst-du-andre-fragen-op12-no11": {
+    "source": "openscore",
+    "license": "CC0",
+    "page": "https://github.com/OpenScore/Lieder/tree/main/scores/Schumann%2C_Clara/Lieder%2C_Op.12/11_Warum_willst_du_And%E2%80%99re_fragen",
+    "owner": [
+      "Mark Gotham",
+      "Peter Jonas",
+      "the OpenScore volunteers"
+    ]
+  },
+  "clara-schumann-was-weinst-du-blumlein-op23-no1": {
+    "source": "openscore",
+    "license": "CC0",
+    "page": "https://github.com/OpenScore/Lieder/tree/main/scores/Schumann%2C_Clara/6_Lieder%2C_Op.23/1_Was_weinst_du%2C_Bl%C3%BCmlein",
+    "owner": [
+      "Mark Gotham",
+      "Peter Jonas",
+      "the OpenScore volunteers"
+    ]
+  },
+  "delibes-flower-duet": {
+    "source": "pdmx",
+    "license": "CC0",
+    "page": "https://musescore.com/score/4232701"
+  },
+  "donizetti-una-furtiva-lagrima": {
+    "source": "pdmx",
+    "license": "CC0",
+    "page": "https://musescore.com/score/5964157"
+  },
+  "dvorak-humoresque": {
+    "source": "pdmx",
+    "license": "CC0",
+    "page": "https://musescore.com/score/5936751"
+  },
+  "dvorak-new-world-symphony-largo": {
+    "source": "pdmx",
+    "license": "public domain",
+    "page": "https://musescore.com/score/1509871"
+  },
+  "dvorak-reverie": {
+    "source": "pdmx",
+    "license": "CC0",
+    "page": "https://musescore.com/score/5467575"
+  },
+  "dvorak-serenade": {
+    "source": "pdmx",
+    "license": "CC0",
+    "page": "https://musescore.com/score/5516844"
+  },
+  "dvorak-silent-woods": {
+    "source": "pdmx",
+    "license": "CC0",
+    "page": "https://musescore.com/score/6363353"
+  },
   "dvorak-silhouette-op8-no1": {
     "source": "dcml-dvorak_silhouettes",
-    "page": "https://github.com/DCMLab/dvorak_silhouettes/blob/main/MS3/op08n01.mscx"
+    "license": "CC BY-NC-SA 4.0",
+    "page": "https://github.com/DCMLab/dvorak_silhouettes/blob/main/MS3/op08n01.mscx",
+    "owner": [
+      "Johannes Hentschel",
+      "Yannis Rammos",
+      "Markus Neuwirth",
+      "Fabian C. Moss",
+      "Martin Rohrmeier"
+    ]
   },
   "dvorak-silhouette-op8-no10": {
     "source": "dcml-dvorak_silhouettes",
-    "page": "https://github.com/DCMLab/dvorak_silhouettes/blob/main/MS3/op08n10.mscx"
+    "license": "CC BY-NC-SA 4.0",
+    "page": "https://github.com/DCMLab/dvorak_silhouettes/blob/main/MS3/op08n10.mscx",
+    "owner": [
+      "Johannes Hentschel",
+      "Yannis Rammos",
+      "Markus Neuwirth",
+      "Fabian C. Moss",
+      "Martin Rohrmeier"
+    ]
   },
   "dvorak-silhouette-op8-no11": {
     "source": "dcml-dvorak_silhouettes",
-    "page": "https://github.com/DCMLab/dvorak_silhouettes/blob/main/MS3/op08n11.mscx"
+    "license": "CC BY-NC-SA 4.0",
+    "page": "https://github.com/DCMLab/dvorak_silhouettes/blob/main/MS3/op08n11.mscx",
+    "owner": [
+      "Johannes Hentschel",
+      "Yannis Rammos",
+      "Markus Neuwirth",
+      "Fabian C. Moss",
+      "Martin Rohrmeier"
+    ]
   },
   "dvorak-silhouette-op8-no12": {
     "source": "dcml-dvorak_silhouettes",
-    "page": "https://github.com/DCMLab/dvorak_silhouettes/blob/main/MS3/op08n12.mscx"
+    "license": "CC BY-NC-SA 4.0",
+    "page": "https://github.com/DCMLab/dvorak_silhouettes/blob/main/MS3/op08n12.mscx",
+    "owner": [
+      "Johannes Hentschel",
+      "Yannis Rammos",
+      "Markus Neuwirth",
+      "Fabian C. Moss",
+      "Martin Rohrmeier"
+    ]
   },
   "dvorak-silhouette-op8-no2": {
     "source": "dcml-dvorak_silhouettes",
-    "page": "https://github.com/DCMLab/dvorak_silhouettes/blob/main/MS3/op08n02.mscx"
+    "license": "CC BY-NC-SA 4.0",
+    "page": "https://github.com/DCMLab/dvorak_silhouettes/blob/main/MS3/op08n02.mscx",
+    "owner": [
+      "Johannes Hentschel",
+      "Yannis Rammos",
+      "Markus Neuwirth",
+      "Fabian C. Moss",
+      "Martin Rohrmeier"
+    ]
   },
   "dvorak-silhouette-op8-no3": {
     "source": "dcml-dvorak_silhouettes",
-    "page": "https://github.com/DCMLab/dvorak_silhouettes/blob/main/MS3/op08n03.mscx"
+    "license": "CC BY-NC-SA 4.0",
+    "page": "https://github.com/DCMLab/dvorak_silhouettes/blob/main/MS3/op08n03.mscx",
+    "owner": [
+      "Johannes Hentschel",
+      "Yannis Rammos",
+      "Markus Neuwirth",
+      "Fabian C. Moss",
+      "Martin Rohrmeier"
+    ]
   },
   "dvorak-silhouette-op8-no4": {
     "source": "dcml-dvorak_silhouettes",
-    "page": "https://github.com/DCMLab/dvorak_silhouettes/blob/main/MS3/op08n04.mscx"
+    "license": "CC BY-NC-SA 4.0",
+    "page": "https://github.com/DCMLab/dvorak_silhouettes/blob/main/MS3/op08n04.mscx",
+    "owner": [
+      "Johannes Hentschel",
+      "Yannis Rammos",
+      "Markus Neuwirth",
+      "Fabian C. Moss",
+      "Martin Rohrmeier"
+    ]
   },
   "dvorak-silhouette-op8-no5": {
     "source": "dcml-dvorak_silhouettes",
-    "page": "https://github.com/DCMLab/dvorak_silhouettes/blob/main/MS3/op08n05.mscx"
+    "license": "CC BY-NC-SA 4.0",
+    "page": "https://github.com/DCMLab/dvorak_silhouettes/blob/main/MS3/op08n05.mscx",
+    "owner": [
+      "Johannes Hentschel",
+      "Yannis Rammos",
+      "Markus Neuwirth",
+      "Fabian C. Moss",
+      "Martin Rohrmeier"
+    ]
   },
   "dvorak-silhouette-op8-no6": {
     "source": "dcml-dvorak_silhouettes",
-    "page": "https://github.com/DCMLab/dvorak_silhouettes/blob/main/MS3/op08n06.mscx"
+    "license": "CC BY-NC-SA 4.0",
+    "page": "https://github.com/DCMLab/dvorak_silhouettes/blob/main/MS3/op08n06.mscx",
+    "owner": [
+      "Johannes Hentschel",
+      "Yannis Rammos",
+      "Markus Neuwirth",
+      "Fabian C. Moss",
+      "Martin Rohrmeier"
+    ]
   },
   "dvorak-silhouette-op8-no7": {
     "source": "dcml-dvorak_silhouettes",
-    "page": "https://github.com/DCMLab/dvorak_silhouettes/blob/main/MS3/op08n07.mscx"
+    "license": "CC BY-NC-SA 4.0",
+    "page": "https://github.com/DCMLab/dvorak_silhouettes/blob/main/MS3/op08n07.mscx",
+    "owner": [
+      "Johannes Hentschel",
+      "Yannis Rammos",
+      "Markus Neuwirth",
+      "Fabian C. Moss",
+      "Martin Rohrmeier"
+    ]
   },
   "dvorak-silhouette-op8-no8": {
     "source": "dcml-dvorak_silhouettes",
-    "page": "https://github.com/DCMLab/dvorak_silhouettes/blob/main/MS3/op08n08.mscx"
+    "license": "CC BY-NC-SA 4.0",
+    "page": "https://github.com/DCMLab/dvorak_silhouettes/blob/main/MS3/op08n08.mscx",
+    "owner": [
+      "Johannes Hentschel",
+      "Yannis Rammos",
+      "Markus Neuwirth",
+      "Fabian C. Moss",
+      "Martin Rohrmeier"
+    ]
   },
   "dvorak-silhouette-op8-no9": {
     "source": "dcml-dvorak_silhouettes",
-    "page": "https://github.com/DCMLab/dvorak_silhouettes/blob/main/MS3/op08n09.mscx"
+    "license": "CC BY-NC-SA 4.0",
+    "page": "https://github.com/DCMLab/dvorak_silhouettes/blob/main/MS3/op08n09.mscx",
+    "owner": [
+      "Johannes Hentschel",
+      "Yannis Rammos",
+      "Markus Neuwirth",
+      "Fabian C. Moss",
+      "Martin Rohrmeier"
+    ]
+  },
+  "dvorak-slavonic-dance-in-e-minor": {
+    "source": "pdmx",
+    "license": "CC0",
+    "page": "https://musescore.com/score/6353836"
+  },
+  "dvorak-song-to-the-moon": {
+    "source": "pdmx",
+    "license": "public domain",
+    "page": "https://musescore.com/score/4571125"
+  },
+  "dvorak-songs-my-mother-taught-me": {
+    "source": "pdmx",
+    "license": "CC0",
+    "page": "https://musescore.com/score/147487"
+  },
+  "elgar-nimrod": {
+    "source": "pdmx",
+    "license": "CC0",
+    "page": "https://musescore.com/score/5062595"
+  },
+  "elgar-pomp-and-circumstance-march-no-1": {
+    "source": "pdmx",
+    "license": "CC0",
+    "page": "https://musescore.com/score/151163"
+  },
+  "elgar-salut-d-amour": {
+    "source": "pdmx",
+    "license": "CC0",
+    "page": "https://musescore.com/score/5008111"
+  },
+  "faure-a-clymene-op58-no4": {
+    "source": "openscore",
+    "license": "CC0",
+    "page": "https://github.com/OpenScore/Lieder/tree/main/scores/Faur%C3%A9%2C_Gabriel/Cinq_M%C3%A9lodies%2C_Op.58/4_A_Clym%C3%A8ne",
+    "owner": [
+      "Vinckenbosch"
+    ]
+  },
+  "faure-adieu-op21-no3": {
+    "source": "openscore",
+    "license": "CC0",
+    "page": "https://github.com/OpenScore/Lieder",
+    "owner": [
+      "Mark Gotham",
+      "Peter Jonas",
+      "the OpenScore volunteers"
+    ]
+  },
+  "faure-apres-un-reve-op7-no1": {
+    "source": "openscore",
+    "license": "CC0",
+    "page": "https://github.com/OpenScore/Lieder/tree/main/scores/Faur%C3%A9%2C_Gabriel/3_Songs%2C_Op.7/1_Apr%C3%A8s_un_r%C3%AAve",
+    "owner": [
+      "ashmoggs"
+    ]
+  },
+  "faure-au-cimetiere-op51-no2": {
+    "source": "openscore",
+    "license": "CC0",
+    "page": "https://github.com/OpenScore/Lieder/tree/main/scores/Faur%C3%A9%2C_Gabriel/4_Songs%2C_Op.51/2_Au_cimeti%C3%A8re",
+    "owner": [
+      "Vinckenbosch"
+    ]
+  },
+  "faure-barcarolle-op7-no3": {
+    "source": "openscore",
+    "license": "CC0",
+    "page": "https://github.com/OpenScore/Lieder/tree/main/scores/Faur%C3%A9%2C_Gabriel/3_Songs%2C_Op.7/3_Barcarolle",
+    "owner": [
+      "markpearse"
+    ]
+  },
+  "faure-berceuse-from-dolly": {
+    "source": "pdmx",
+    "license": "CC0",
+    "page": "https://musescore.com/score/5904479"
+  },
+  "faure-cest-lextase-op58-no5": {
+    "source": "openscore",
+    "license": "CC0",
+    "page": "https://github.com/OpenScore/Lieder/tree/main/scores/Faur%C3%A9%2C_Gabriel/Cinq_M%C3%A9lodies%2C_Op.58/5_C%E2%80%99est_l%E2%80%99extase",
+    "owner": [
+      "Vinckenbosch"
+    ]
+  },
+  "faure-chanson-damour-op27-no1": {
+    "source": "openscore",
+    "license": "CC0",
+    "page": "https://github.com/OpenScore/Lieder",
+    "owner": [
+      "Mark Gotham",
+      "Peter Jonas",
+      "the OpenScore volunteers"
+    ]
+  },
+  "faure-elegie": {
+    "source": "pdmx",
+    "license": "public domain",
+    "page": "https://musescore.com/score/2037381"
+  },
+  "faure-en-sourdine-op58-no2": {
+    "source": "openscore",
+    "license": "CC0",
+    "page": "https://github.com/OpenScore/Lieder/tree/main/scores/Faur%C3%A9%2C_Gabriel/Cinq_M%C3%A9lodies%2C_Op.58/2_En_sourdine",
+    "owner": [
+      "Vinckenbosch"
+    ]
+  },
+  "faure-green-op58-no3": {
+    "source": "openscore",
+    "license": "CC0",
+    "page": "https://github.com/OpenScore/Lieder/tree/main/scores/Faur%C3%A9%2C_Gabriel/Cinq_M%C3%A9lodies%2C_Op.58/3_Green",
+    "owner": [
+      "Vinckenbosch"
+    ]
+  },
+  "faure-hymne-op7-no2": {
+    "source": "openscore",
+    "license": "CC0",
+    "page": "https://github.com/OpenScore/Lieder/tree/main/scores/Faur%C3%A9%2C_Gabriel/3_Songs%2C_Op.7/2_Hymne",
+    "owner": [
+      "Eloge"
+    ]
+  },
+  "faure-la-rose-op51-no4": {
+    "source": "openscore",
+    "license": "CC0",
+    "page": "https://github.com/OpenScore/Lieder/tree/main/scores/Faur%C3%A9%2C_Gabriel/4_Songs%2C_Op.51/4_La_rose",
+    "owner": [
+      "Vinckenbosch"
+    ]
+  },
+  "faure-larmes-op51-no1": {
+    "source": "openscore",
+    "license": "CC0",
+    "page": "https://github.com/OpenScore/Lieder/tree/main/scores/Faur%C3%A9%2C_Gabriel/4_Songs%2C_Op.51/1_Larmes",
+    "owner": [
+      "Vinckenbosch"
+    ]
+  },
+  "faure-les-roses-dispahan-op39-no4": {
+    "source": "openscore",
+    "license": "CC0",
+    "page": "https://github.com/OpenScore/Lieder",
+    "owner": [
+      "Mark Gotham",
+      "Peter Jonas",
+      "the OpenScore volunteers"
+    ]
+  },
+  "faure-lydia-op4-no2": {
+    "source": "openscore",
+    "license": "CC0",
+    "page": "https://github.com/OpenScore/Lieder",
+    "owner": [
+      "Mark Gotham",
+      "Peter Jonas",
+      "the OpenScore volunteers"
+    ]
+  },
+  "faure-mandoline-op58-no1": {
+    "source": "openscore",
+    "license": "CC0",
+    "page": "https://github.com/OpenScore/Lieder/tree/main/scores/Faur%C3%A9%2C_Gabriel/Cinq_M%C3%A9lodies%2C_Op.58/1_Mandoline",
+    "owner": [
+      "Vinckenbosch"
+    ]
+  },
+  "faure-prison-op83-no1": {
+    "source": "openscore",
+    "license": "CC0",
+    "page": "https://github.com/OpenScore/Lieder",
+    "owner": [
+      "Mark Gotham",
+      "Peter Jonas",
+      "the OpenScore volunteers"
+    ]
+  },
+  "faure-rencontre-op21-no1": {
+    "source": "openscore",
+    "license": "CC0",
+    "page": "https://github.com/OpenScore/Lieder",
+    "owner": [
+      "Mark Gotham",
+      "Peter Jonas",
+      "the OpenScore volunteers"
+    ]
+  },
+  "faure-spleen-op51-no3": {
+    "source": "openscore",
+    "license": "CC0",
+    "page": "https://github.com/OpenScore/Lieder/tree/main/scores/Faur%C3%A9%2C_Gabriel/4_Songs%2C_Op.51/3_Spleen",
+    "owner": [
+      "pental"
+    ]
+  },
+  "faure-toujours-op21-no2": {
+    "source": "openscore",
+    "license": "CC0",
+    "page": "https://github.com/OpenScore/Lieder",
+    "owner": [
+      "Mark Gotham",
+      "Peter Jonas",
+      "the OpenScore volunteers"
+    ]
+  },
+  "faure-vocalise-etude": {
+    "source": "openscore",
+    "license": "CC0",
+    "page": "https://github.com/OpenScore/Lieder",
+    "owner": [
+      "Mark Gotham",
+      "Peter Jonas",
+      "the OpenScore volunteers"
+    ]
+  },
+  "field-nocturne-no-10": {
+    "source": "pdmx",
+    "license": "CC0",
+    "page": "https://musescore.com/score/5691777"
+  },
+  "franck-panis-angelicus": {
+    "source": "pdmx",
+    "license": "public domain",
+    "page": "https://musescore.com/score/5783438"
+  },
+  "glinka-the-lark": {
+    "source": "pdmx",
+    "license": "CC0",
+    "page": "https://musescore.com/score/6007011"
+  },
+  "godard-berceuse-from-jocelyn": {
+    "source": "pdmx",
+    "license": "CC0",
+    "page": "https://musescore.com/score/5917222"
+  },
+  "gounod-ave-maria-bach-gounod": {
+    "source": "pdmx",
+    "license": "CC0",
+    "page": "https://musescore.com/score/5290059"
+  },
+  "grieg-aases-death-op46-no2": {
+    "source": "pdmx",
+    "license": "CC0",
+    "page": "https://musescore.com/score/6330843"
   },
   "grieg-album-leaf-op12-no7": {
     "source": "dcml-grieg_lyric_pieces",
-    "page": "https://github.com/DCMLab/grieg_lyric_pieces/blob/main/MS3/op12n07.mscx"
+    "license": "CC BY-NC-SA 4.0",
+    "page": "https://github.com/DCMLab/grieg_lyric_pieces/blob/main/MS3/op12n07.mscx",
+    "owner": [
+      "Johannes Hentschel",
+      "Yannis Rammos",
+      "Markus Neuwirth",
+      "Fabian C. Moss",
+      "Martin Rohrmeier"
+    ]
   },
   "grieg-album-leaf-op47-no2": {
     "source": "dcml-grieg_lyric_pieces",
+    "license": "CC BY-NC-SA 4.0",
     "page": "https://github.com/DCMLab/grieg_lyric_pieces/blob/main/MS3/op47n02.mscx",
-    "typed_from": "https://musescore.com/mooing/scores/3490086"
+    "typed_from": "https://musescore.com/mooing/scores/3490086",
+    "owner": [
+      "Johannes Hentschel",
+      "Yannis Rammos",
+      "Markus Neuwirth",
+      "Fabian C. Moss",
+      "Martin Rohrmeier"
+    ]
+  },
+  "grieg-anitras-dance-op46-no3": {
+    "source": "pdmx",
+    "license": "CC0",
+    "page": "https://musescore.com/score/147716"
   },
   "grieg-arietta-op12-no1": {
     "source": "dcml-grieg_lyric_pieces",
-    "page": "https://github.com/DCMLab/grieg_lyric_pieces/blob/main/MS3/op12n01.mscx"
+    "license": "CC BY-NC-SA 4.0",
+    "page": "https://github.com/DCMLab/grieg_lyric_pieces/blob/main/MS3/op12n01.mscx",
+    "owner": [
+      "Johannes Hentschel",
+      "Yannis Rammos",
+      "Markus Neuwirth",
+      "Fabian C. Moss",
+      "Martin Rohrmeier"
+    ]
   },
   "grieg-at-the-cradle-op68-no5": {
     "source": "dcml-grieg_lyric_pieces",
-    "page": "https://github.com/DCMLab/grieg_lyric_pieces/blob/main/MS3/op68n05.mscx"
+    "license": "CC BY-NC-SA 4.0",
+    "page": "https://github.com/DCMLab/grieg_lyric_pieces/blob/main/MS3/op68n05.mscx",
+    "owner": [
+      "Johannes Hentschel",
+      "Yannis Rammos",
+      "Markus Neuwirth",
+      "Fabian C. Moss",
+      "Martin Rohrmeier"
+    ]
   },
   "grieg-at-your-feet-op68-no3": {
     "source": "dcml-grieg_lyric_pieces",
-    "page": "https://github.com/DCMLab/grieg_lyric_pieces/blob/main/MS3/op68n03.mscx"
+    "license": "CC BY-NC-SA 4.0",
+    "page": "https://github.com/DCMLab/grieg_lyric_pieces/blob/main/MS3/op68n03.mscx",
+    "owner": [
+      "Johannes Hentschel",
+      "Yannis Rammos",
+      "Markus Neuwirth",
+      "Fabian C. Moss",
+      "Martin Rohrmeier"
+    ]
   },
   "grieg-ballad-op65-no5": {
     "source": "dcml-grieg_lyric_pieces",
-    "page": "https://github.com/DCMLab/grieg_lyric_pieces/blob/main/MS3/op65n05.mscx"
+    "license": "CC BY-NC-SA 4.0",
+    "page": "https://github.com/DCMLab/grieg_lyric_pieces/blob/main/MS3/op65n05.mscx",
+    "owner": [
+      "Johannes Hentschel",
+      "Yannis Rammos",
+      "Markus Neuwirth",
+      "Fabian C. Moss",
+      "Martin Rohrmeier"
+    ]
   },
   "grieg-bell-ringing-op54-no6": {
     "source": "dcml-grieg_lyric_pieces",
-    "page": "https://github.com/DCMLab/grieg_lyric_pieces/blob/main/MS3/op54n06.mscx"
+    "license": "CC BY-NC-SA 4.0",
+    "page": "https://github.com/DCMLab/grieg_lyric_pieces/blob/main/MS3/op54n06.mscx",
+    "owner": [
+      "Johannes Hentschel",
+      "Yannis Rammos",
+      "Markus Neuwirth",
+      "Fabian C. Moss",
+      "Martin Rohrmeier"
+    ]
   },
   "grieg-berceuse-op38-no1": {
     "source": "dcml-grieg_lyric_pieces",
-    "page": "https://github.com/DCMLab/grieg_lyric_pieces/blob/main/MS3/op38n01.mscx"
+    "license": "CC BY-NC-SA 4.0",
+    "page": "https://github.com/DCMLab/grieg_lyric_pieces/blob/main/MS3/op38n01.mscx",
+    "owner": [
+      "Johannes Hentschel",
+      "Yannis Rammos",
+      "Markus Neuwirth",
+      "Fabian C. Moss",
+      "Martin Rohrmeier"
+    ]
   },
   "grieg-brooklet-op62-no4": {
     "source": "dcml-grieg_lyric_pieces",
-    "page": "https://github.com/DCMLab/grieg_lyric_pieces/blob/main/MS3/op62n04.mscx"
+    "license": "CC BY-NC-SA 4.0",
+    "page": "https://github.com/DCMLab/grieg_lyric_pieces/blob/main/MS3/op62n04.mscx",
+    "owner": [
+      "Johannes Hentschel",
+      "Yannis Rammos",
+      "Markus Neuwirth",
+      "Fabian C. Moss",
+      "Martin Rohrmeier"
+    ]
   },
   "grieg-butterfly-op43-no1": {
     "source": "dcml-grieg_lyric_pieces",
-    "page": "https://github.com/DCMLab/grieg_lyric_pieces/blob/main/MS3/op43n01.mscx"
+    "license": "CC BY-NC-SA 4.0",
+    "page": "https://github.com/DCMLab/grieg_lyric_pieces/blob/main/MS3/op43n01.mscx",
+    "owner": [
+      "Johannes Hentschel",
+      "Yannis Rammos",
+      "Markus Neuwirth",
+      "Fabian C. Moss",
+      "Martin Rohrmeier"
+    ]
   },
   "grieg-canon-op38-no8": {
     "source": "dcml-grieg_lyric_pieces",
-    "page": "https://github.com/DCMLab/grieg_lyric_pieces/blob/main/MS3/op38n08.mscx"
+    "license": "CC BY-NC-SA 4.0",
+    "page": "https://github.com/DCMLab/grieg_lyric_pieces/blob/main/MS3/op38n08.mscx",
+    "owner": [
+      "Johannes Hentschel",
+      "Yannis Rammos",
+      "Markus Neuwirth",
+      "Fabian C. Moss",
+      "Martin Rohrmeier"
+    ]
   },
   "grieg-elegy-op38-no6": {
     "source": "dcml-grieg_lyric_pieces",
-    "page": "https://github.com/DCMLab/grieg_lyric_pieces/blob/main/MS3/op38n06.mscx"
+    "license": "CC BY-NC-SA 4.0",
+    "page": "https://github.com/DCMLab/grieg_lyric_pieces/blob/main/MS3/op38n06.mscx",
+    "owner": [
+      "Johannes Hentschel",
+      "Yannis Rammos",
+      "Markus Neuwirth",
+      "Fabian C. Moss",
+      "Martin Rohrmeier"
+    ]
   },
   "grieg-elegy-op47-no7": {
     "source": "dcml-grieg_lyric_pieces",
-    "page": "https://github.com/DCMLab/grieg_lyric_pieces/blob/main/MS3/op47n07.mscx"
+    "license": "CC BY-NC-SA 4.0",
+    "page": "https://github.com/DCMLab/grieg_lyric_pieces/blob/main/MS3/op47n07.mscx",
+    "owner": [
+      "Johannes Hentschel",
+      "Yannis Rammos",
+      "Markus Neuwirth",
+      "Fabian C. Moss",
+      "Martin Rohrmeier"
+    ]
   },
   "grieg-elves-dance-op12-no4": {
     "source": "dcml-grieg_lyric_pieces",
+    "license": "CC BY-NC-SA 4.0",
     "page": "https://github.com/DCMLab/grieg_lyric_pieces/blob/main/MS3/op12n04.mscx",
-    "typed_from": "https://musescore.com/user/9292486/scores/5219569"
+    "typed_from": "https://musescore.com/user/9292486/scores/5219569",
+    "owner": [
+      "Johannes Hentschel",
+      "Yannis Rammos",
+      "Markus Neuwirth",
+      "Fabian C. Moss",
+      "Martin Rohrmeier"
+    ]
   },
   "grieg-erotikon-op43-no5": {
     "source": "dcml-grieg_lyric_pieces",
-    "page": "https://github.com/DCMLab/grieg_lyric_pieces/blob/main/MS3/op43n05.mscx"
+    "license": "CC BY-NC-SA 4.0",
+    "page": "https://github.com/DCMLab/grieg_lyric_pieces/blob/main/MS3/op43n05.mscx",
+    "owner": [
+      "Johannes Hentschel",
+      "Yannis Rammos",
+      "Markus Neuwirth",
+      "Fabian C. Moss",
+      "Martin Rohrmeier"
+    ]
   },
   "grieg-evening-in-the-mountains-op68-no4": {
     "source": "dcml-grieg_lyric_pieces",
-    "page": "https://github.com/DCMLab/grieg_lyric_pieces/blob/main/MS3/op68n04.mscx"
+    "license": "CC BY-NC-SA 4.0",
+    "page": "https://github.com/DCMLab/grieg_lyric_pieces/blob/main/MS3/op68n04.mscx",
+    "owner": [
+      "Johannes Hentschel",
+      "Yannis Rammos",
+      "Markus Neuwirth",
+      "Fabian C. Moss",
+      "Martin Rohrmeier"
+    ]
   },
   "grieg-folk-melody-op12-no5": {
     "source": "dcml-grieg_lyric_pieces",
-    "page": "https://github.com/DCMLab/grieg_lyric_pieces/blob/main/MS3/op12n05.mscx"
+    "license": "CC BY-NC-SA 4.0",
+    "page": "https://github.com/DCMLab/grieg_lyric_pieces/blob/main/MS3/op12n05.mscx",
+    "owner": [
+      "Johannes Hentschel",
+      "Yannis Rammos",
+      "Markus Neuwirth",
+      "Fabian C. Moss",
+      "Martin Rohrmeier"
+    ]
   },
   "grieg-folk-song-op38-no2": {
     "source": "dcml-grieg_lyric_pieces",
-    "page": "https://github.com/DCMLab/grieg_lyric_pieces/blob/main/MS3/op38n02.mscx"
+    "license": "CC BY-NC-SA 4.0",
+    "page": "https://github.com/DCMLab/grieg_lyric_pieces/blob/main/MS3/op38n02.mscx",
+    "owner": [
+      "Johannes Hentschel",
+      "Yannis Rammos",
+      "Markus Neuwirth",
+      "Fabian C. Moss",
+      "Martin Rohrmeier"
+    ]
   },
   "grieg-french-serenade-op62-no3": {
     "source": "dcml-grieg_lyric_pieces",
-    "page": "https://github.com/DCMLab/grieg_lyric_pieces/blob/main/MS3/op62n03.mscx"
+    "license": "CC BY-NC-SA 4.0",
+    "page": "https://github.com/DCMLab/grieg_lyric_pieces/blob/main/MS3/op62n03.mscx",
+    "owner": [
+      "Johannes Hentschel",
+      "Yannis Rammos",
+      "Markus Neuwirth",
+      "Fabian C. Moss",
+      "Martin Rohrmeier"
+    ]
   },
   "grieg-from-early-years-op65-no1": {
     "source": "dcml-grieg_lyric_pieces",
+    "license": "CC BY-NC-SA 4.0",
     "page": "https://github.com/DCMLab/grieg_lyric_pieces/blob/main/MS3/op65n01.mscx",
-    "typed_from": "https://musescore.com/user/20116201/scores/3913986"
+    "typed_from": "https://musescore.com/user/20116201/scores/3913986",
+    "owner": [
+      "Johannes Hentschel",
+      "Yannis Rammos",
+      "Markus Neuwirth",
+      "Fabian C. Moss",
+      "Martin Rohrmeier"
+    ]
   },
   "grieg-gade-op57-no2": {
     "source": "dcml-grieg_lyric_pieces",
-    "page": "https://github.com/DCMLab/grieg_lyric_pieces/blob/main/MS3/op57n02.mscx"
+    "license": "CC BY-NC-SA 4.0",
+    "page": "https://github.com/DCMLab/grieg_lyric_pieces/blob/main/MS3/op57n02.mscx",
+    "owner": [
+      "Johannes Hentschel",
+      "Yannis Rammos",
+      "Markus Neuwirth",
+      "Fabian C. Moss",
+      "Martin Rohrmeier"
+    ]
   },
   "grieg-gangar-op54-no2": {
     "source": "dcml-grieg_lyric_pieces",
-    "page": "https://github.com/DCMLab/grieg_lyric_pieces/blob/main/MS3/op54n02.mscx"
+    "license": "CC BY-NC-SA 4.0",
+    "page": "https://github.com/DCMLab/grieg_lyric_pieces/blob/main/MS3/op54n02.mscx",
+    "owner": [
+      "Johannes Hentschel",
+      "Yannis Rammos",
+      "Markus Neuwirth",
+      "Fabian C. Moss",
+      "Martin Rohrmeier"
+    ]
   },
   "grieg-gone-op71-no6": {
     "source": "dcml-grieg_lyric_pieces",
-    "page": "https://github.com/DCMLab/grieg_lyric_pieces/blob/main/MS3/op71n06.mscx"
+    "license": "CC BY-NC-SA 4.0",
+    "page": "https://github.com/DCMLab/grieg_lyric_pieces/blob/main/MS3/op71n06.mscx",
+    "owner": [
+      "Johannes Hentschel",
+      "Yannis Rammos",
+      "Markus Neuwirth",
+      "Fabian C. Moss",
+      "Martin Rohrmeier"
+    ]
   },
   "grieg-grandmothers-minuet-op68-no2": {
     "source": "dcml-grieg_lyric_pieces",
-    "page": "https://github.com/DCMLab/grieg_lyric_pieces/blob/main/MS3/op68n02.mscx"
+    "license": "CC BY-NC-SA 4.0",
+    "page": "https://github.com/DCMLab/grieg_lyric_pieces/blob/main/MS3/op68n02.mscx",
+    "owner": [
+      "Johannes Hentschel",
+      "Yannis Rammos",
+      "Markus Neuwirth",
+      "Fabian C. Moss",
+      "Martin Rohrmeier"
+    ]
   },
   "grieg-gratitude-op62-no2": {
     "source": "dcml-grieg_lyric_pieces",
-    "page": "https://github.com/DCMLab/grieg_lyric_pieces/blob/main/MS3/op62n02.mscx"
+    "license": "CC BY-NC-SA 4.0",
+    "page": "https://github.com/DCMLab/grieg_lyric_pieces/blob/main/MS3/op62n02.mscx",
+    "owner": [
+      "Johannes Hentschel",
+      "Yannis Rammos",
+      "Markus Neuwirth",
+      "Fabian C. Moss",
+      "Martin Rohrmeier"
+    ]
   },
   "grieg-halling-op38-no4": {
     "source": "dcml-grieg_lyric_pieces",
-    "page": "https://github.com/DCMLab/grieg_lyric_pieces/blob/main/MS3/op38n04.mscx"
+    "license": "CC BY-NC-SA 4.0",
+    "page": "https://github.com/DCMLab/grieg_lyric_pieces/blob/main/MS3/op38n04.mscx",
+    "owner": [
+      "Johannes Hentschel",
+      "Yannis Rammos",
+      "Markus Neuwirth",
+      "Fabian C. Moss",
+      "Martin Rohrmeier"
+    ]
   },
   "grieg-halling-op47-no4": {
     "source": "dcml-grieg_lyric_pieces",
-    "page": "https://github.com/DCMLab/grieg_lyric_pieces/blob/main/MS3/op47n04.mscx"
+    "license": "CC BY-NC-SA 4.0",
+    "page": "https://github.com/DCMLab/grieg_lyric_pieces/blob/main/MS3/op47n04.mscx",
+    "owner": [
+      "Johannes Hentschel",
+      "Yannis Rammos",
+      "Markus Neuwirth",
+      "Fabian C. Moss",
+      "Martin Rohrmeier"
+    ]
   },
   "grieg-halling-op71-no5": {
     "source": "dcml-grieg_lyric_pieces",
-    "page": "https://github.com/DCMLab/grieg_lyric_pieces/blob/main/MS3/op71n05.mscx"
+    "license": "CC BY-NC-SA 4.0",
+    "page": "https://github.com/DCMLab/grieg_lyric_pieces/blob/main/MS3/op71n05.mscx",
+    "owner": [
+      "Johannes Hentschel",
+      "Yannis Rammos",
+      "Markus Neuwirth",
+      "Fabian C. Moss",
+      "Martin Rohrmeier"
+    ]
+  },
+  "grieg-holberg-suite-op40-1-praeludium": {
+    "source": "pdmx",
+    "license": "CC0",
+    "page": "https://musescore.com/score/5933447"
+  },
+  "grieg-holberg-suite-op40-2-sarabande": {
+    "source": "pdmx",
+    "license": "CC0",
+    "page": "https://musescore.com/score/5933453"
+  },
+  "grieg-holberg-suite-op40-3-gavotte": {
+    "source": "pdmx",
+    "license": "CC0",
+    "page": "https://musescore.com/score/5933472"
+  },
+  "grieg-holberg-suite-op40-4-air": {
+    "source": "pdmx",
+    "license": "CC0",
+    "page": "https://musescore.com/score/5933479"
+  },
+  "grieg-holberg-suite-op40-5-rigaudon": {
+    "source": "pdmx",
+    "license": "CC0",
+    "page": "https://musescore.com/score/5933484"
   },
   "grieg-homesickness-op57-no6": {
     "source": "dcml-grieg_lyric_pieces",
-    "page": "https://github.com/DCMLab/grieg_lyric_pieces/blob/main/MS3/op57n06.mscx"
+    "license": "CC BY-NC-SA 4.0",
+    "page": "https://github.com/DCMLab/grieg_lyric_pieces/blob/main/MS3/op57n06.mscx",
+    "owner": [
+      "Johannes Hentschel",
+      "Yannis Rammos",
+      "Markus Neuwirth",
+      "Fabian C. Moss",
+      "Martin Rohrmeier"
+    ]
   },
   "grieg-homeward-op62-no6": {
     "source": "dcml-grieg_lyric_pieces",
-    "page": "https://github.com/DCMLab/grieg_lyric_pieces/blob/main/MS3/op62n06.mscx"
+    "license": "CC BY-NC-SA 4.0",
+    "page": "https://github.com/DCMLab/grieg_lyric_pieces/blob/main/MS3/op62n06.mscx",
+    "owner": [
+      "Johannes Hentschel",
+      "Yannis Rammos",
+      "Markus Neuwirth",
+      "Fabian C. Moss",
+      "Martin Rohrmeier"
+    ]
   },
   "grieg-illusion-op57-no3": {
     "source": "dcml-grieg_lyric_pieces",
-    "page": "https://github.com/DCMLab/grieg_lyric_pieces/blob/main/MS3/op57n03.mscx"
+    "license": "CC BY-NC-SA 4.0",
+    "page": "https://github.com/DCMLab/grieg_lyric_pieces/blob/main/MS3/op57n03.mscx",
+    "owner": [
+      "Johannes Hentschel",
+      "Yannis Rammos",
+      "Markus Neuwirth",
+      "Fabian C. Moss",
+      "Martin Rohrmeier"
+    ]
   },
   "grieg-in-my-homeland-op43-no3": {
     "source": "dcml-grieg_lyric_pieces",
-    "page": "https://github.com/DCMLab/grieg_lyric_pieces/blob/main/MS3/op43n03.mscx"
+    "license": "CC BY-NC-SA 4.0",
+    "page": "https://github.com/DCMLab/grieg_lyric_pieces/blob/main/MS3/op43n03.mscx",
+    "owner": [
+      "Johannes Hentschel",
+      "Yannis Rammos",
+      "Markus Neuwirth",
+      "Fabian C. Moss",
+      "Martin Rohrmeier"
+    ]
   },
   "grieg-leaping-dance-op38-no5": {
     "source": "dcml-grieg_lyric_pieces",
-    "page": "https://github.com/DCMLab/grieg_lyric_pieces/blob/main/MS3/op38n05.mscx"
+    "license": "CC BY-NC-SA 4.0",
+    "page": "https://github.com/DCMLab/grieg_lyric_pieces/blob/main/MS3/op38n05.mscx",
+    "owner": [
+      "Johannes Hentschel",
+      "Yannis Rammos",
+      "Markus Neuwirth",
+      "Fabian C. Moss",
+      "Martin Rohrmeier"
+    ]
   },
   "grieg-leaping-dance-op47-no6": {
     "source": "dcml-grieg_lyric_pieces",
-    "page": "https://github.com/DCMLab/grieg_lyric_pieces/blob/main/MS3/op47n06.mscx"
+    "license": "CC BY-NC-SA 4.0",
+    "page": "https://github.com/DCMLab/grieg_lyric_pieces/blob/main/MS3/op47n06.mscx",
+    "owner": [
+      "Johannes Hentschel",
+      "Yannis Rammos",
+      "Markus Neuwirth",
+      "Fabian C. Moss",
+      "Martin Rohrmeier"
+    ]
   },
   "grieg-little-bird-op43-no4": {
     "source": "dcml-grieg_lyric_pieces",
-    "page": "https://github.com/DCMLab/grieg_lyric_pieces/blob/main/MS3/op43n04.mscx"
+    "license": "CC BY-NC-SA 4.0",
+    "page": "https://github.com/DCMLab/grieg_lyric_pieces/blob/main/MS3/op43n04.mscx",
+    "owner": [
+      "Johannes Hentschel",
+      "Yannis Rammos",
+      "Markus Neuwirth",
+      "Fabian C. Moss",
+      "Martin Rohrmeier"
+    ]
   },
   "grieg-lonely-wanderer-op43-no2": {
     "source": "dcml-grieg_lyric_pieces",
-    "page": "https://github.com/DCMLab/grieg_lyric_pieces/blob/main/MS3/op43n02.mscx"
+    "license": "CC BY-NC-SA 4.0",
+    "page": "https://github.com/DCMLab/grieg_lyric_pieces/blob/main/MS3/op43n02.mscx",
+    "owner": [
+      "Johannes Hentschel",
+      "Yannis Rammos",
+      "Markus Neuwirth",
+      "Fabian C. Moss",
+      "Martin Rohrmeier"
+    ]
   },
   "grieg-march-of-the-trolls-op54-no3": {
     "source": "dcml-grieg_lyric_pieces",
+    "license": "CC BY-NC-SA 4.0",
     "page": "https://github.com/DCMLab/grieg_lyric_pieces/blob/main/MS3/op54n03.mscx",
-    "typed_from": "https://musescore.com/score/165208"
+    "typed_from": "https://musescore.com/score/165208",
+    "owner": [
+      "Johannes Hentschel",
+      "Yannis Rammos",
+      "Markus Neuwirth",
+      "Fabian C. Moss",
+      "Martin Rohrmeier"
+    ]
   },
   "grieg-melancholy-op47-no5": {
     "source": "dcml-grieg_lyric_pieces",
-    "page": "https://github.com/DCMLab/grieg_lyric_pieces/blob/main/MS3/op47n05.mscx"
+    "license": "CC BY-NC-SA 4.0",
+    "page": "https://github.com/DCMLab/grieg_lyric_pieces/blob/main/MS3/op47n05.mscx",
+    "owner": [
+      "Johannes Hentschel",
+      "Yannis Rammos",
+      "Markus Neuwirth",
+      "Fabian C. Moss",
+      "Martin Rohrmeier"
+    ]
   },
   "grieg-melancholy-op65-no3": {
     "source": "dcml-grieg_lyric_pieces",
-    "page": "https://github.com/DCMLab/grieg_lyric_pieces/blob/main/MS3/op65n03.mscx"
+    "license": "CC BY-NC-SA 4.0",
+    "page": "https://github.com/DCMLab/grieg_lyric_pieces/blob/main/MS3/op65n03.mscx",
+    "owner": [
+      "Johannes Hentschel",
+      "Yannis Rammos",
+      "Markus Neuwirth",
+      "Fabian C. Moss",
+      "Martin Rohrmeier"
+    ]
   },
   "grieg-melody-op38-no3": {
     "source": "dcml-grieg_lyric_pieces",
-    "page": "https://github.com/DCMLab/grieg_lyric_pieces/blob/main/MS3/op38n03.mscx"
+    "license": "CC BY-NC-SA 4.0",
+    "page": "https://github.com/DCMLab/grieg_lyric_pieces/blob/main/MS3/op38n03.mscx",
+    "owner": [
+      "Johannes Hentschel",
+      "Yannis Rammos",
+      "Markus Neuwirth",
+      "Fabian C. Moss",
+      "Martin Rohrmeier"
+    ]
   },
   "grieg-melody-op47-no3": {
     "source": "dcml-grieg_lyric_pieces",
-    "page": "https://github.com/DCMLab/grieg_lyric_pieces/blob/main/MS3/op47n03.mscx"
+    "license": "CC BY-NC-SA 4.0",
+    "page": "https://github.com/DCMLab/grieg_lyric_pieces/blob/main/MS3/op47n03.mscx",
+    "owner": [
+      "Johannes Hentschel",
+      "Yannis Rammos",
+      "Markus Neuwirth",
+      "Fabian C. Moss",
+      "Martin Rohrmeier"
+    ]
+  },
+  "grieg-morning-mood-op46-no1": {
+    "source": "pdmx",
+    "license": "CC0"
+  },
+  "grieg-mountain-king-op46-no4": {
+    "source": "pdmx",
+    "license": "CC0"
   },
   "grieg-national-song-op12-no8": {
     "source": "dcml-grieg_lyric_pieces",
-    "page": "https://github.com/DCMLab/grieg_lyric_pieces/blob/main/MS3/op12n08.mscx"
+    "license": "CC BY-NC-SA 4.0",
+    "page": "https://github.com/DCMLab/grieg_lyric_pieces/blob/main/MS3/op12n08.mscx",
+    "owner": [
+      "Johannes Hentschel",
+      "Yannis Rammos",
+      "Markus Neuwirth",
+      "Fabian C. Moss",
+      "Martin Rohrmeier"
+    ]
   },
   "grieg-norwegian-melody-op12-no6": {
     "source": "dcml-grieg_lyric_pieces",
-    "page": "https://github.com/DCMLab/grieg_lyric_pieces/blob/main/MS3/op12n06.mscx"
+    "license": "CC BY-NC-SA 4.0",
+    "page": "https://github.com/DCMLab/grieg_lyric_pieces/blob/main/MS3/op12n06.mscx",
+    "owner": [
+      "Johannes Hentschel",
+      "Yannis Rammos",
+      "Markus Neuwirth",
+      "Fabian C. Moss",
+      "Martin Rohrmeier"
+    ]
   },
   "grieg-notturno-op54-no4": {
     "source": "dcml-grieg_lyric_pieces",
-    "page": "https://github.com/DCMLab/grieg_lyric_pieces/blob/main/MS3/op54n04.mscx"
+    "license": "CC BY-NC-SA 4.0",
+    "page": "https://github.com/DCMLab/grieg_lyric_pieces/blob/main/MS3/op54n04.mscx",
+    "owner": [
+      "Johannes Hentschel",
+      "Yannis Rammos",
+      "Markus Neuwirth",
+      "Fabian C. Moss",
+      "Martin Rohrmeier"
+    ]
   },
   "grieg-once-upon-a-time-op71-no1": {
     "source": "dcml-grieg_lyric_pieces",
-    "page": "https://github.com/DCMLab/grieg_lyric_pieces/blob/main/MS3/op71n01.mscx"
+    "license": "CC BY-NC-SA 4.0",
+    "page": "https://github.com/DCMLab/grieg_lyric_pieces/blob/main/MS3/op71n01.mscx",
+    "owner": [
+      "Johannes Hentschel",
+      "Yannis Rammos",
+      "Markus Neuwirth",
+      "Fabian C. Moss",
+      "Martin Rohrmeier"
+    ]
   },
   "grieg-peace-of-the-woods-op71-no4": {
     "source": "dcml-grieg_lyric_pieces",
-    "page": "https://github.com/DCMLab/grieg_lyric_pieces/blob/main/MS3/op71n04.mscx"
+    "license": "CC BY-NC-SA 4.0",
+    "page": "https://github.com/DCMLab/grieg_lyric_pieces/blob/main/MS3/op71n04.mscx",
+    "owner": [
+      "Johannes Hentschel",
+      "Yannis Rammos",
+      "Markus Neuwirth",
+      "Fabian C. Moss",
+      "Martin Rohrmeier"
+    ]
   },
   "grieg-peasants-song-op65-no2": {
     "source": "dcml-grieg_lyric_pieces",
-    "page": "https://github.com/DCMLab/grieg_lyric_pieces/blob/main/MS3/op65n02.mscx"
+    "license": "CC BY-NC-SA 4.0",
+    "page": "https://github.com/DCMLab/grieg_lyric_pieces/blob/main/MS3/op65n02.mscx",
+    "owner": [
+      "Johannes Hentschel",
+      "Yannis Rammos",
+      "Markus Neuwirth",
+      "Fabian C. Moss",
+      "Martin Rohrmeier"
+    ]
   },
   "grieg-phantom-op62-no5": {
     "source": "dcml-grieg_lyric_pieces",
-    "page": "https://github.com/DCMLab/grieg_lyric_pieces/blob/main/MS3/op62n05.mscx"
+    "license": "CC BY-NC-SA 4.0",
+    "page": "https://github.com/DCMLab/grieg_lyric_pieces/blob/main/MS3/op62n05.mscx",
+    "owner": [
+      "Johannes Hentschel",
+      "Yannis Rammos",
+      "Markus Neuwirth",
+      "Fabian C. Moss",
+      "Martin Rohrmeier"
+    ]
+  },
+  "grieg-piano-concerto-op16-1": {
+    "source": "pdmx",
+    "license": "CC0",
+    "page": "https://musescore.com/score/5759356"
+  },
+  "grieg-piano-concerto-op16-2": {
+    "source": "pdmx",
+    "license": "CC0"
   },
   "grieg-puck-op71-no3": {
     "source": "dcml-grieg_lyric_pieces",
-    "page": "https://github.com/DCMLab/grieg_lyric_pieces/blob/main/MS3/op71n03.mscx"
+    "license": "CC BY-NC-SA 4.0",
+    "page": "https://github.com/DCMLab/grieg_lyric_pieces/blob/main/MS3/op71n03.mscx",
+    "owner": [
+      "Johannes Hentschel",
+      "Yannis Rammos",
+      "Markus Neuwirth",
+      "Fabian C. Moss",
+      "Martin Rohrmeier"
+    ]
   },
   "grieg-remembrances-op71-no7": {
     "source": "dcml-grieg_lyric_pieces",
-    "page": "https://github.com/DCMLab/grieg_lyric_pieces/blob/main/MS3/op71n07.mscx"
+    "license": "CC BY-NC-SA 4.0",
+    "page": "https://github.com/DCMLab/grieg_lyric_pieces/blob/main/MS3/op71n07.mscx",
+    "owner": [
+      "Johannes Hentschel",
+      "Yannis Rammos",
+      "Markus Neuwirth",
+      "Fabian C. Moss",
+      "Martin Rohrmeier"
+    ]
   },
   "grieg-sailors-song-op68-no1": {
     "source": "dcml-grieg_lyric_pieces",
-    "page": "https://github.com/DCMLab/grieg_lyric_pieces/blob/main/MS3/op68n01.mscx"
+    "license": "CC BY-NC-SA 4.0",
+    "page": "https://github.com/DCMLab/grieg_lyric_pieces/blob/main/MS3/op68n01.mscx",
+    "owner": [
+      "Johannes Hentschel",
+      "Yannis Rammos",
+      "Markus Neuwirth",
+      "Fabian C. Moss",
+      "Martin Rohrmeier"
+    ]
   },
   "grieg-salon-op65-no4": {
     "source": "dcml-grieg_lyric_pieces",
-    "page": "https://github.com/DCMLab/grieg_lyric_pieces/blob/main/MS3/op65n04.mscx"
+    "license": "CC BY-NC-SA 4.0",
+    "page": "https://github.com/DCMLab/grieg_lyric_pieces/blob/main/MS3/op65n04.mscx",
+    "owner": [
+      "Johannes Hentschel",
+      "Yannis Rammos",
+      "Markus Neuwirth",
+      "Fabian C. Moss",
+      "Martin Rohrmeier"
+    ]
   },
   "grieg-scherzo-op54-no5": {
     "source": "dcml-grieg_lyric_pieces",
-    "page": "https://github.com/DCMLab/grieg_lyric_pieces/blob/main/MS3/op54n05.mscx"
+    "license": "CC BY-NC-SA 4.0",
+    "page": "https://github.com/DCMLab/grieg_lyric_pieces/blob/main/MS3/op54n05.mscx",
+    "owner": [
+      "Johannes Hentschel",
+      "Yannis Rammos",
+      "Markus Neuwirth",
+      "Fabian C. Moss",
+      "Martin Rohrmeier"
+    ]
   },
   "grieg-secret-op57-no4": {
     "source": "dcml-grieg_lyric_pieces",
-    "page": "https://github.com/DCMLab/grieg_lyric_pieces/blob/main/MS3/op57n04.mscx"
+    "license": "CC BY-NC-SA 4.0",
+    "page": "https://github.com/DCMLab/grieg_lyric_pieces/blob/main/MS3/op57n04.mscx",
+    "owner": [
+      "Johannes Hentschel",
+      "Yannis Rammos",
+      "Markus Neuwirth",
+      "Fabian C. Moss",
+      "Martin Rohrmeier"
+    ]
   },
   "grieg-she-dances-op57-no5": {
     "source": "dcml-grieg_lyric_pieces",
-    "page": "https://github.com/DCMLab/grieg_lyric_pieces/blob/main/MS3/op57n05.mscx"
+    "license": "CC BY-NC-SA 4.0",
+    "page": "https://github.com/DCMLab/grieg_lyric_pieces/blob/main/MS3/op57n05.mscx",
+    "owner": [
+      "Johannes Hentschel",
+      "Yannis Rammos",
+      "Markus Neuwirth",
+      "Fabian C. Moss",
+      "Martin Rohrmeier"
+    ]
   },
   "grieg-shepherds-boy-op54-no1": {
     "source": "dcml-grieg_lyric_pieces",
-    "page": "https://github.com/DCMLab/grieg_lyric_pieces/blob/main/MS3/op54n01.mscx"
+    "license": "CC BY-NC-SA 4.0",
+    "page": "https://github.com/DCMLab/grieg_lyric_pieces/blob/main/MS3/op54n01.mscx",
+    "owner": [
+      "Johannes Hentschel",
+      "Yannis Rammos",
+      "Markus Neuwirth",
+      "Fabian C. Moss",
+      "Martin Rohrmeier"
+    ]
+  },
+  "grieg-solveigs-song-op55-no4": {
+    "source": "pdmx",
+    "license": "CC0",
+    "page": "https://musescore.com/score/5222772"
   },
   "grieg-summer-evening-op71-no2": {
     "source": "dcml-grieg_lyric_pieces",
-    "page": "https://github.com/DCMLab/grieg_lyric_pieces/blob/main/MS3/op71n02.mscx"
+    "license": "CC BY-NC-SA 4.0",
+    "page": "https://github.com/DCMLab/grieg_lyric_pieces/blob/main/MS3/op71n02.mscx",
+    "owner": [
+      "Johannes Hentschel",
+      "Yannis Rammos",
+      "Markus Neuwirth",
+      "Fabian C. Moss",
+      "Martin Rohrmeier"
+    ]
   },
   "grieg-sylph-op62-no1": {
     "source": "dcml-grieg_lyric_pieces",
-    "page": "https://github.com/DCMLab/grieg_lyric_pieces/blob/main/MS3/op62n01.mscx"
+    "license": "CC BY-NC-SA 4.0",
+    "page": "https://github.com/DCMLab/grieg_lyric_pieces/blob/main/MS3/op62n01.mscx",
+    "owner": [
+      "Johannes Hentschel",
+      "Yannis Rammos",
+      "Markus Neuwirth",
+      "Fabian C. Moss",
+      "Martin Rohrmeier"
+    ]
   },
   "grieg-to-spring-op43-no6": {
     "source": "dcml-grieg_lyric_pieces",
-    "page": "https://github.com/DCMLab/grieg_lyric_pieces/blob/main/MS3/op43n06.mscx"
+    "license": "CC BY-NC-SA 4.0",
+    "page": "https://github.com/DCMLab/grieg_lyric_pieces/blob/main/MS3/op43n06.mscx",
+    "owner": [
+      "Johannes Hentschel",
+      "Yannis Rammos",
+      "Markus Neuwirth",
+      "Fabian C. Moss",
+      "Martin Rohrmeier"
+    ]
   },
   "grieg-valse-impromptu-op47-no1": {
     "source": "dcml-grieg_lyric_pieces",
-    "page": "https://github.com/DCMLab/grieg_lyric_pieces/blob/main/MS3/op47n01.mscx"
+    "license": "CC BY-NC-SA 4.0",
+    "page": "https://github.com/DCMLab/grieg_lyric_pieces/blob/main/MS3/op47n01.mscx",
+    "owner": [
+      "Johannes Hentschel",
+      "Yannis Rammos",
+      "Markus Neuwirth",
+      "Fabian C. Moss",
+      "Martin Rohrmeier"
+    ]
   },
   "grieg-valse-melancolique-op68-no6": {
     "source": "dcml-grieg_lyric_pieces",
-    "page": "https://github.com/DCMLab/grieg_lyric_pieces/blob/main/MS3/op68n06.mscx"
+    "license": "CC BY-NC-SA 4.0",
+    "page": "https://github.com/DCMLab/grieg_lyric_pieces/blob/main/MS3/op68n06.mscx",
+    "owner": [
+      "Johannes Hentschel",
+      "Yannis Rammos",
+      "Markus Neuwirth",
+      "Fabian C. Moss",
+      "Martin Rohrmeier"
+    ]
   },
   "grieg-vanished-days-op57-no1": {
     "source": "dcml-grieg_lyric_pieces",
-    "page": "https://github.com/DCMLab/grieg_lyric_pieces/blob/main/MS3/op57n01.mscx"
+    "license": "CC BY-NC-SA 4.0",
+    "page": "https://github.com/DCMLab/grieg_lyric_pieces/blob/main/MS3/op57n01.mscx",
+    "owner": [
+      "Johannes Hentschel",
+      "Yannis Rammos",
+      "Markus Neuwirth",
+      "Fabian C. Moss",
+      "Martin Rohrmeier"
+    ]
   },
   "grieg-waltz-op12-no2": {
     "source": "dcml-grieg_lyric_pieces",
-    "page": "https://github.com/DCMLab/grieg_lyric_pieces/blob/main/MS3/op12n02.mscx"
+    "license": "CC BY-NC-SA 4.0",
+    "page": "https://github.com/DCMLab/grieg_lyric_pieces/blob/main/MS3/op12n02.mscx",
+    "owner": [
+      "Johannes Hentschel",
+      "Yannis Rammos",
+      "Markus Neuwirth",
+      "Fabian C. Moss",
+      "Martin Rohrmeier"
+    ]
   },
   "grieg-waltz-op38-no7": {
     "source": "dcml-grieg_lyric_pieces",
-    "page": "https://github.com/DCMLab/grieg_lyric_pieces/blob/main/MS3/op38n07.mscx"
+    "license": "CC BY-NC-SA 4.0",
+    "page": "https://github.com/DCMLab/grieg_lyric_pieces/blob/main/MS3/op38n07.mscx",
+    "owner": [
+      "Johannes Hentschel",
+      "Yannis Rammos",
+      "Markus Neuwirth",
+      "Fabian C. Moss",
+      "Martin Rohrmeier"
+    ]
   },
   "grieg-watchmans-song-op12-no3": {
     "source": "dcml-grieg_lyric_pieces",
-    "page": "https://github.com/DCMLab/grieg_lyric_pieces/blob/main/MS3/op12n03.mscx"
+    "license": "CC BY-NC-SA 4.0",
+    "page": "https://github.com/DCMLab/grieg_lyric_pieces/blob/main/MS3/op12n03.mscx",
+    "owner": [
+      "Johannes Hentschel",
+      "Yannis Rammos",
+      "Markus Neuwirth",
+      "Fabian C. Moss",
+      "Martin Rohrmeier"
+    ]
   },
   "grieg-wedding-day-at-troldhaugen-op65-no6": {
     "source": "dcml-grieg_lyric_pieces",
+    "license": "CC BY-NC-SA 4.0",
     "page": "https://github.com/DCMLab/grieg_lyric_pieces/blob/main/MS3/op65n06.mscx",
-    "typed_from": "https://musescore.com/score/118616"
+    "typed_from": "https://musescore.com/score/118616",
+    "owner": [
+      "Johannes Hentschel",
+      "Yannis Rammos",
+      "Markus Neuwirth",
+      "Fabian C. Moss",
+      "Martin Rohrmeier"
+    ]
+  },
+  "humperdinck-evening-prayer": {
+    "source": "pdmx",
+    "license": "CC0",
+    "page": "https://musescore.com/score/5978189"
+  },
+  "johann-strauss-i-radetzky-march": {
+    "source": "pdmx",
+    "license": "CC0",
+    "page": "https://musescore.com/score/5962167"
+  },
+  "liszt-consolation-no-4": {
+    "source": "pdmx",
+    "license": "CC0",
+    "page": "https://musescore.com/score/6346858"
+  },
+  "liszt-hungarian-rhapsody-no-6": {
+    "source": "pdmx",
+    "license": "CC0",
+    "page": "https://musescore.com/score/6095381"
+  },
+  "liszt-la-campanella": {
+    "source": "pdmx",
+    "license": "CC0",
+    "page": "https://musescore.com/score/6225893"
+  },
+  "liszt-liebestraum-no-3": {
+    "source": "pdmx",
+    "license": "CC0",
+    "page": "https://musescore.com/score/1578986"
+  },
+  "liszt-paysage": {
+    "source": "pdmx",
+    "license": "CC0",
+    "page": "https://musescore.com/score/2204471"
+  },
+  "lyadov-prelude-in-b-minor": {
+    "source": "pdmx",
+    "license": "CC0",
+    "page": "https://musescore.com/score/6297970"
+  },
+  "mahler-ich-bin-der-welt-abhanden-gekommen": {
+    "source": "pdmx",
+    "license": "CC0",
+    "page": "https://musescore.com/score/5684898"
+  },
+  "mascagni-intermezzo-from-cavalleria-rusticana": {
+    "source": "pdmx",
+    "license": "CC0",
+    "page": "https://musescore.com/score/5174503"
   },
   "medtner-dancing-tale-op48-no1": {
     "source": "dcml-medtner_tales",
-    "page": "https://github.com/DCMLab/medtner_tales/blob/main/MS3/op48n01.mscx"
+    "license": "CC BY-NC-SA 4.0",
+    "page": "https://github.com/DCMLab/medtner_tales/blob/main/MS3/op48n01.mscx",
+    "owner": [
+      "Johannes Hentschel",
+      "Yannis Rammos",
+      "Markus Neuwirth",
+      "Fabian C. Moss",
+      "Martin Rohrmeier"
+    ]
   },
   "medtner-elven-tale-op48-no2": {
     "source": "dcml-medtner_tales",
-    "page": "https://github.com/DCMLab/medtner_tales/blob/main/MS3/op48n02.mscx"
+    "license": "CC BY-NC-SA 4.0",
+    "page": "https://github.com/DCMLab/medtner_tales/blob/main/MS3/op48n02.mscx",
+    "owner": [
+      "Johannes Hentschel",
+      "Yannis Rammos",
+      "Markus Neuwirth",
+      "Fabian C. Moss",
+      "Martin Rohrmeier"
+    ]
   },
   "medtner-ophelias-song-op14-no1": {
     "source": "dcml-medtner_tales",
-    "page": "https://github.com/DCMLab/medtner_tales/blob/main/MS3/op14n01.mscx"
+    "license": "CC BY-NC-SA 4.0",
+    "page": "https://github.com/DCMLab/medtner_tales/blob/main/MS3/op14n01.mscx",
+    "owner": [
+      "Johannes Hentschel",
+      "Yannis Rammos",
+      "Markus Neuwirth",
+      "Fabian C. Moss",
+      "Martin Rohrmeier"
+    ]
   },
   "medtner-russian-tale-op42-no1": {
     "source": "dcml-medtner_tales",
-    "page": "https://github.com/DCMLab/medtner_tales/blob/main/MS3/op42n01.mscx"
+    "license": "CC BY-NC-SA 4.0",
+    "page": "https://github.com/DCMLab/medtner_tales/blob/main/MS3/op42n01.mscx",
+    "owner": [
+      "Johannes Hentschel",
+      "Yannis Rammos",
+      "Markus Neuwirth",
+      "Fabian C. Moss",
+      "Martin Rohrmeier"
+    ]
   },
   "medtner-tale-in-a-minor-op35-no3": {
     "source": "dcml-medtner_tales",
-    "page": "https://github.com/DCMLab/medtner_tales/blob/main/MS3/op35n03.mscx"
+    "license": "CC BY-NC-SA 4.0",
+    "page": "https://github.com/DCMLab/medtner_tales/blob/main/MS3/op35n03.mscx",
+    "owner": [
+      "Johannes Hentschel",
+      "Yannis Rammos",
+      "Markus Neuwirth",
+      "Fabian C. Moss",
+      "Martin Rohrmeier"
+    ]
   },
   "medtner-tale-in-c-major-op35-no1": {
     "source": "dcml-medtner_tales",
-    "page": "https://github.com/DCMLab/medtner_tales/blob/main/MS3/op35n01.mscx"
+    "license": "CC BY-NC-SA 4.0",
+    "page": "https://github.com/DCMLab/medtner_tales/blob/main/MS3/op35n01.mscx",
+    "owner": [
+      "Johannes Hentschel",
+      "Yannis Rammos",
+      "Markus Neuwirth",
+      "Fabian C. Moss",
+      "Martin Rohrmeier"
+    ]
   },
   "medtner-tale-in-c-minor-op42-no2": {
     "source": "dcml-medtner_tales",
-    "page": "https://github.com/DCMLab/medtner_tales/blob/main/MS3/op42n02.mscx"
+    "license": "CC BY-NC-SA 4.0",
+    "page": "https://github.com/DCMLab/medtner_tales/blob/main/MS3/op42n02.mscx",
+    "owner": [
+      "Johannes Hentschel",
+      "Yannis Rammos",
+      "Markus Neuwirth",
+      "Fabian C. Moss",
+      "Martin Rohrmeier"
+    ]
   },
   "medtner-tale-in-c-minor-op8-no1": {
     "source": "dcml-medtner_tales",
-    "page": "https://github.com/DCMLab/medtner_tales/blob/main/MS3/op08n01.mscx"
+    "license": "CC BY-NC-SA 4.0",
+    "page": "https://github.com/DCMLab/medtner_tales/blob/main/MS3/op08n01.mscx",
+    "owner": [
+      "Johannes Hentschel",
+      "Yannis Rammos",
+      "Markus Neuwirth",
+      "Fabian C. Moss",
+      "Martin Rohrmeier"
+    ]
   },
   "medtner-tale-in-c-sharp-minor-op35-no4": {
     "source": "dcml-medtner_tales",
-    "page": "https://github.com/DCMLab/medtner_tales/blob/main/MS3/op35n04.mscx"
+    "license": "CC BY-NC-SA 4.0",
+    "page": "https://github.com/DCMLab/medtner_tales/blob/main/MS3/op35n04.mscx",
+    "owner": [
+      "Johannes Hentschel",
+      "Yannis Rammos",
+      "Markus Neuwirth",
+      "Fabian C. Moss",
+      "Martin Rohrmeier"
+    ]
   },
   "medtner-tale-in-d-minor-op34-no4": {
     "source": "dcml-medtner_tales",
-    "page": "https://github.com/DCMLab/medtner_tales/blob/main/MS3/op34n04.mscx"
+    "license": "CC BY-NC-SA 4.0",
+    "page": "https://github.com/DCMLab/medtner_tales/blob/main/MS3/op34n04.mscx",
+    "owner": [
+      "Johannes Hentschel",
+      "Yannis Rammos",
+      "Markus Neuwirth",
+      "Fabian C. Moss",
+      "Martin Rohrmeier"
+    ]
   },
   "medtner-tale-in-e-flat-major-op26-no1": {
     "source": "dcml-medtner_tales",
-    "page": "https://github.com/DCMLab/medtner_tales/blob/main/MS3/op26n01.mscx"
+    "license": "CC BY-NC-SA 4.0",
+    "page": "https://github.com/DCMLab/medtner_tales/blob/main/MS3/op26n01.mscx",
+    "owner": [
+      "Johannes Hentschel",
+      "Yannis Rammos",
+      "Markus Neuwirth",
+      "Fabian C. Moss",
+      "Martin Rohrmeier"
+    ]
   },
   "medtner-tale-in-e-flat-major-op26-no2": {
     "source": "dcml-medtner_tales",
-    "page": "https://github.com/DCMLab/medtner_tales/blob/main/MS3/op26n02.mscx"
+    "license": "CC BY-NC-SA 4.0",
+    "page": "https://github.com/DCMLab/medtner_tales/blob/main/MS3/op26n02.mscx",
+    "owner": [
+      "Johannes Hentschel",
+      "Yannis Rammos",
+      "Markus Neuwirth",
+      "Fabian C. Moss",
+      "Martin Rohrmeier"
+    ]
   },
   "medtner-tale-in-e-minor-op34-no2": {
     "source": "dcml-medtner_tales",
-    "page": "https://github.com/DCMLab/medtner_tales/blob/main/MS3/op34n02.mscx"
+    "license": "CC BY-NC-SA 4.0",
+    "page": "https://github.com/DCMLab/medtner_tales/blob/main/MS3/op34n02.mscx",
+    "owner": [
+      "Johannes Hentschel",
+      "Yannis Rammos",
+      "Markus Neuwirth",
+      "Fabian C. Moss",
+      "Martin Rohrmeier"
+    ]
   },
   "medtner-tale-in-f-sharp-minor-op26-no4": {
     "source": "dcml-medtner_tales",
-    "page": "https://github.com/DCMLab/medtner_tales/blob/main/MS3/op26n04.mscx"
+    "license": "CC BY-NC-SA 4.0",
+    "page": "https://github.com/DCMLab/medtner_tales/blob/main/MS3/op26n04.mscx",
+    "owner": [
+      "Johannes Hentschel",
+      "Yannis Rammos",
+      "Markus Neuwirth",
+      "Fabian C. Moss",
+      "Martin Rohrmeier"
+    ]
   },
   "medtner-tale-in-g-major-op35-no2": {
     "source": "dcml-medtner_tales",
-    "page": "https://github.com/DCMLab/medtner_tales/blob/main/MS3/op35n02.mscx"
+    "license": "CC BY-NC-SA 4.0",
+    "page": "https://github.com/DCMLab/medtner_tales/blob/main/MS3/op35n02.mscx",
+    "owner": [
+      "Johannes Hentschel",
+      "Yannis Rammos",
+      "Markus Neuwirth",
+      "Fabian C. Moss",
+      "Martin Rohrmeier"
+    ]
   },
   "medtner-tale-in-g-sharp-minor-op42-no3": {
     "source": "dcml-medtner_tales",
-    "page": "https://github.com/DCMLab/medtner_tales/blob/main/MS3/op42n03.mscx"
+    "license": "CC BY-NC-SA 4.0",
+    "page": "https://github.com/DCMLab/medtner_tales/blob/main/MS3/op42n03.mscx",
+    "owner": [
+      "Johannes Hentschel",
+      "Yannis Rammos",
+      "Markus Neuwirth",
+      "Fabian C. Moss",
+      "Martin Rohrmeier"
+    ]
   },
   "medtner-tale-op26-no3": {
     "source": "dcml-medtner_tales",
-    "page": "https://github.com/DCMLab/medtner_tales/blob/main/MS3/op26n03.mscx"
+    "license": "CC BY-NC-SA 4.0",
+    "page": "https://github.com/DCMLab/medtner_tales/blob/main/MS3/op26n03.mscx",
+    "owner": [
+      "Johannes Hentschel",
+      "Yannis Rammos",
+      "Markus Neuwirth",
+      "Fabian C. Moss",
+      "Martin Rohrmeier"
+    ]
   },
   "medtner-the-magic-violin-op34-no1": {
     "source": "dcml-medtner_tales",
-    "page": "https://github.com/DCMLab/medtner_tales/blob/main/MS3/op34n01.mscx"
+    "license": "CC BY-NC-SA 4.0",
+    "page": "https://github.com/DCMLab/medtner_tales/blob/main/MS3/op34n01.mscx",
+    "owner": [
+      "Johannes Hentschel",
+      "Yannis Rammos",
+      "Markus Neuwirth",
+      "Fabian C. Moss",
+      "Martin Rohrmeier"
+    ]
   },
   "medtner-wood-spirit-op34-no3": {
     "source": "dcml-medtner_tales",
-    "page": "https://github.com/DCMLab/medtner_tales/blob/main/MS3/op34n03.mscx"
+    "license": "CC BY-NC-SA 4.0",
+    "page": "https://github.com/DCMLab/medtner_tales/blob/main/MS3/op34n03.mscx",
+    "owner": [
+      "Johannes Hentschel",
+      "Yannis Rammos",
+      "Markus Neuwirth",
+      "Fabian C. Moss",
+      "Martin Rohrmeier"
+    ]
+  },
+  "mendelssohn-contemplation-op30-no1": {
+    "source": "pdmx",
+    "license": "CC0",
+    "page": "https://musescore.com/score/5911734"
+  },
+  "mendelssohn-hunting-song-op19-no3": {
+    "source": "pdmx",
+    "license": "CC0",
+    "page": "https://musescore.com/score/5361920"
+  },
+  "mendelssohn-sweet-remembrance": {
+    "source": "pdmx",
+    "license": "CC0",
+    "page": "https://musescore.com/score/4889297"
+  },
+  "mendelssohn-venetian-boat-song": {
+    "source": "pdmx",
+    "license": "CC0",
+    "page": "https://musescore.com/score/5367027"
+  },
+  "mendelssohn-wedding-march": {
+    "source": "pdmx",
+    "license": "CC0",
+    "page": "https://musescore.com/score/6038688"
+  },
+  "mussorgsky-promenade": {
+    "source": "pdmx",
+    "license": "CC0",
+    "page": "https://musescore.com/score/5939228"
+  },
+  "offenbach-can-can": {
+    "source": "pdmx",
+    "license": "CC0",
+    "page": "https://musescore.com/score/5262237"
+  },
+  "puccini-nessun-dorma": {
+    "source": "pdmx",
+    "license": "CC0",
+    "page": "https://musescore.com/score/5974472"
+  },
+  "puccini-o-mio-babbino-caro": {
+    "source": "pdmx",
+    "license": "CC0",
+    "page": "https://musescore.com/score/4416311"
+  },
+  "rachmaninoff-elegie-op3-no1": {
+    "source": "pdmx",
+    "license": "CC0",
+    "page": "https://musescore.com/score/5045949"
+  },
+  "rachmaninoff-etude-tableau-in-a-minor-op39-no2": {
+    "source": "pdmx",
+    "license": "CC0",
+    "page": "https://musescore.com/score/5923006"
+  },
+  "rachmaninoff-etude-tableau-in-c-minor-op39-no1": {
+    "source": "pdmx",
+    "license": "CC0",
+    "page": "https://musescore.com/score/6249454"
+  },
+  "rachmaninoff-moment-musical-in-b-flat-minor-op16-no1": {
+    "source": "pdmx",
+    "license": "CC0",
+    "page": "https://musescore.com/score/6306799"
+  },
+  "rachmaninoff-moment-musical-in-b-minor-op16-no3": {
+    "source": "pdmx",
+    "license": "CC0",
+    "page": "https://musescore.com/score/6261344"
+  },
+  "rachmaninoff-moment-musical-in-d-flat-major-op16-no5": {
+    "source": "pdmx",
+    "license": "CC0",
+    "page": "https://musescore.com/score/6210276"
+  },
+  "rachmaninoff-moment-musical-in-e-flat-minor-op16-no2": {
+    "source": "pdmx",
+    "license": "CC0",
+    "page": "https://musescore.com/score/6309999"
+  },
+  "rachmaninoff-moment-musical-in-e-minor-op16-no4": {
+    "source": "pdmx",
+    "license": "CC0",
+    "page": "https://musescore.com/score/6058350"
   },
   "rachmaninoff-piano-concerto-no-2-1st-movement": {
     "source": "tirol",
+    "license": "CC BY-NC-SA 2.1 JP",
     "page": "https://tirolmusic.blogspot.com",
-    "editors": [
+    "owner": [
       "Tirol"
     ]
   },
   "rachmaninoff-piano-concerto-no-2-2nd-movement": {
     "source": "tirol",
+    "license": "CC BY-NC-SA 2.1 JP",
     "page": "https://tirolmusic.blogspot.com",
-    "editors": [
+    "owner": [
       "Tirol"
     ]
   },
   "rachmaninoff-piano-concerto-no-2-3rd-movement": {
     "source": "tirol",
+    "license": "CC BY-NC-SA 2.1 JP",
     "page": "https://tirolmusic.blogspot.com",
-    "editors": [
+    "owner": [
       "Tirol"
     ]
   },
+  "rachmaninoff-piano-concerto-no-2-opening": {
+    "source": "pdmx",
+    "license": "CC0",
+    "page": "https://musescore.com/score/4101031"
+  },
+  "rachmaninoff-piano-concerto-no-3-1st-movement": {
+    "source": "pdmx",
+    "license": "CC0",
+    "page": "https://musescore.com/score/1844011"
+  },
   "rachmaninoff-prelude-in-a-flat-major-op23-no8": {
     "source": "mutopia",
+    "license": "CC BY-SA 4.0",
     "page": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=2057",
-    "editors": [
+    "owner": [
       "Glen Larsen"
     ]
   },
   "rachmaninoff-prelude-in-b-flat-major-op23-no2": {
     "source": "mutopia",
+    "license": "CC BY-SA 4.0",
     "page": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1960",
-    "editors": [
+    "owner": [
       "Abel Cheung"
     ]
   },
+  "rachmaninoff-prelude-in-b-minor-op32-no10": {
+    "source": "pdmx",
+    "license": "public domain",
+    "page": "https://musescore.com/score/2425281"
+  },
   "rachmaninoff-prelude-in-c-sharp-minor-op3-no2": {
     "source": "mutopia",
+    "license": "CC BY-SA 4.0",
     "page": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=2033",
-    "editors": [
+    "owner": [
       "Petro Kostandy"
     ]
   },
   "rachmaninoff-prelude-in-d-minor-op23-no3": {
     "source": "mutopia",
+    "license": "CC BY-SA 4.0",
     "page": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1990",
-    "editors": [
+    "owner": [
       "Abel Cheung"
     ]
   },
   "rachmaninoff-prelude-in-e-flat-major-op23-no6": {
     "source": "mutopia",
+    "license": "CC BY-SA 4.0",
     "page": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1996",
-    "editors": [
+    "owner": [
       "Abel Cheung"
     ]
   },
   "rachmaninoff-prelude-in-e-flat-minor-op23-no9": {
     "source": "mutopia",
+    "license": "CC BY-SA 4.0",
     "page": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=2052",
-    "editors": [
+    "owner": [
       "Joram Berger"
     ]
   },
   "rachmaninoff-prelude-in-f-sharp-minor-op23-no1": {
     "source": "mutopia",
+    "license": "CC BY-SA 4.0",
     "page": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1958",
-    "editors": [
+    "owner": [
       "Abel Cheung"
     ]
   },
   "rachmaninoff-prelude-in-g-flat-major-op23-no10": {
     "source": "mutopia",
+    "license": "CC BY-SA 4.0",
     "page": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=2058",
-    "editors": [
+    "owner": [
       "Joshua Nichols"
     ]
   },
   "rachmaninoff-prelude-in-g-minor-op23-no5": {
     "source": "mutopia",
+    "license": "CC BY-SA 4.0",
     "page": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=2001",
-    "editors": [
+    "owner": [
       "Joram Berger"
     ]
   },
   "rachmaninoff-prelude-op23-no4": {
     "source": "mutopia",
+    "license": "CC BY-SA 4.0",
     "page": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1993",
-    "editors": [
+    "owner": [
       "Abel Cheung"
     ]
   },
   "rachmaninoff-prelude-op32-no5": {
     "source": "asap",
+    "license": "CC BY-NC-SA 4.0",
     "page": "https://github.com/fosfrancesco/asap-dataset",
-    "typed_from": "https://musescore.com/user/201415/scores/4144836"
+    "typed_from": "https://musescore.com/user/201415/scores/4144836",
+    "owner": [
+      "Francesco Foscarin",
+      "Andrew McLeod",
+      "Philippe Rigaux",
+      "Florent Jacquemard",
+      "Masahiko Sakai"
+    ]
+  },
+  "rachmaninoff-vocalise": {
+    "source": "pdmx",
+    "license": "CC0",
+    "page": "https://musescore.com/score/5902544"
+  },
+  "reger-the-virgin-s-slumber-song": {
+    "source": "pdmx",
+    "license": "CC0",
+    "page": "https://musescore.com/score/5258213"
+  },
+  "rimsky-korsakov-flight-of-the-bumblebee": {
+    "source": "pdmx",
+    "license": "CC0",
+    "page": "https://musescore.com/score/4413561"
+  },
+  "rimsky-korsakov-scheherazade-1st-movement": {
+    "source": "pdmx",
+    "license": "CC0",
+    "page": "https://musescore.com/score/175132"
+  },
+  "rubinstein-romance": {
+    "source": "pdmx",
+    "license": "CC0",
+    "page": "https://musescore.com/score/5907763"
+  },
+  "saint-saens-aquarium": {
+    "source": "pdmx",
+    "license": "CC0",
+    "page": "https://musescore.com/score/5878465"
+  },
+  "saint-saens-danse-macabre": {
+    "source": "pdmx",
+    "license": "CC0",
+    "page": "https://musescore.com/score/90702"
+  },
+  "saint-saens-introduction-and-rondo-capriccioso": {
+    "source": "pdmx",
+    "license": "CC0",
+    "page": "https://musescore.com/score/5465232"
+  },
+  "saint-saens-the-elephant": {
+    "source": "pdmx",
+    "license": "public domain",
+    "page": "https://musescore.com/score/188368"
+  },
+  "saint-saens-the-swan": {
+    "source": "pdmx",
+    "license": "CC0",
+    "page": "https://musescore.com/score/2180726"
+  },
+  "schubert-auf-dem-wasser-zu-singen": {
+    "source": "pdmx",
+    "license": "CC0",
+    "page": "https://musescore.com/score/5054181"
+  },
+  "schubert-death-and-the-maiden": {
+    "source": "pdmx",
+    "license": "CC0",
+    "page": "https://musescore.com/score/6318699"
+  },
+  "schubert-der-leiermann": {
+    "source": "pdmx",
+    "license": "CC0",
+    "page": "https://musescore.com/score/5981232"
+  },
+  "schubert-erlkonig": {
+    "source": "pdmx",
+    "license": "CC0",
+    "page": "https://musescore.com/score/5291038"
+  },
+  "schubert-gute-nacht": {
+    "source": "pdmx",
+    "license": "public domain",
+    "page": "https://musescore.com/score/1015651"
+  },
+  "schubert-impromptu-in-c-minor": {
+    "source": "pdmx",
+    "license": "CC0",
+    "page": "https://musescore.com/score/5556151"
+  },
+  "schubert-nacht-und-traume": {
+    "source": "pdmx",
+    "license": "CC0",
+    "page": "https://musescore.com/score/5882990"
+  },
+  "schubert-piano-trio-no-2-andante": {
+    "source": "pdmx",
+    "license": "CC0",
+    "page": "https://musescore.com/score/407991"
+  },
+  "schubert-serenade-arr-mertz": {
+    "source": "pdmx",
+    "license": "public domain",
+    "page": "https://musescore.com/score/2926641"
+  },
+  "schubert-the-trout": {
+    "source": "pdmx",
+    "license": "public domain",
+    "page": "https://musescore.com/score/1936551"
   },
   "schumann-a-curious-story-op15-no2": {
     "source": "dcml-schumann_kinderszenen",
+    "license": "CC BY-NC-SA 4.0",
     "page": "https://github.com/DCMLab/schumann_kinderszenen/blob/main/MS3/n02.mscx",
-    "typed_from": "https://musescore.com/user/22249306/scores/4778176"
+    "typed_from": "https://musescore.com/user/22249306/scores/4778176",
+    "owner": [
+      "Johannes Hentschel",
+      "Yannis Rammos",
+      "Markus Neuwirth",
+      "Fabian C. Moss",
+      "Martin Rohrmeier"
+    ]
   },
   "schumann-almost-too-serious-op15-no10": {
     "source": "dcml-schumann_kinderszenen",
+    "license": "CC BY-NC-SA 4.0",
     "page": "https://github.com/DCMLab/schumann_kinderszenen/blob/main/MS3/n10.mscx",
-    "typed_from": "https://musescore.com/user/22249306/scores/4778176"
+    "typed_from": "https://musescore.com/user/22249306/scores/4778176",
+    "owner": [
+      "Johannes Hentschel",
+      "Yannis Rammos",
+      "Markus Neuwirth",
+      "Fabian C. Moss",
+      "Martin Rohrmeier"
+    ]
   },
   "schumann-an-important-event-op15-no6": {
     "source": "dcml-schumann_kinderszenen",
+    "license": "CC BY-NC-SA 4.0",
     "page": "https://github.com/DCMLab/schumann_kinderszenen/blob/main/MS3/n06.mscx",
-    "typed_from": "https://musescore.com/user/22249306/scores/4778176"
+    "typed_from": "https://musescore.com/user/22249306/scores/4778176",
+    "owner": [
+      "Johannes Hentschel",
+      "Yannis Rammos",
+      "Markus Neuwirth",
+      "Fabian C. Moss",
+      "Martin Rohrmeier"
+    ]
   },
   "schumann-at-the-fireside-op15-no8": {
     "source": "dcml-schumann_kinderszenen",
+    "license": "CC BY-NC-SA 4.0",
     "page": "https://github.com/DCMLab/schumann_kinderszenen/blob/main/MS3/n08.mscx",
-    "typed_from": "https://musescore.com/user/22249306/scores/4778176"
+    "typed_from": "https://musescore.com/user/22249306/scores/4778176",
+    "owner": [
+      "Johannes Hentschel",
+      "Yannis Rammos",
+      "Markus Neuwirth",
+      "Fabian C. Moss",
+      "Martin Rohrmeier"
+    ]
   },
   "schumann-blind-mans-buff-op15-no3": {
     "source": "dcml-schumann_kinderszenen",
+    "license": "CC BY-NC-SA 4.0",
     "page": "https://github.com/DCMLab/schumann_kinderszenen/blob/main/MS3/n03.mscx",
-    "typed_from": "https://musescore.com/user/22249306/scores/4778176"
+    "typed_from": "https://musescore.com/user/22249306/scores/4778176",
+    "owner": [
+      "Johannes Hentschel",
+      "Yannis Rammos",
+      "Markus Neuwirth",
+      "Fabian C. Moss",
+      "Martin Rohrmeier"
+    ]
   },
   "schumann-child-falling-asleep-op15-no12": {
     "source": "dcml-schumann_kinderszenen",
+    "license": "CC BY-NC-SA 4.0",
     "page": "https://github.com/DCMLab/schumann_kinderszenen/blob/main/MS3/n12.mscx",
-    "typed_from": "https://musescore.com/user/22249306/scores/4778176"
+    "typed_from": "https://musescore.com/user/22249306/scores/4778176",
+    "owner": [
+      "Johannes Hentschel",
+      "Yannis Rammos",
+      "Markus Neuwirth",
+      "Fabian C. Moss",
+      "Martin Rohrmeier"
+    ]
   },
   "schumann-frightening-op15-no11": {
     "source": "dcml-schumann_kinderszenen",
+    "license": "CC BY-NC-SA 4.0",
     "page": "https://github.com/DCMLab/schumann_kinderszenen/blob/main/MS3/n11.mscx",
-    "typed_from": "https://musescore.com/user/22249306/scores/4778176"
+    "typed_from": "https://musescore.com/user/22249306/scores/4778176",
+    "owner": [
+      "Johannes Hentschel",
+      "Yannis Rammos",
+      "Markus Neuwirth",
+      "Fabian C. Moss",
+      "Martin Rohrmeier"
+    ]
   },
   "schumann-happy-enough-op15-no5": {
     "source": "dcml-schumann_kinderszenen",
+    "license": "CC BY-NC-SA 4.0",
     "page": "https://github.com/DCMLab/schumann_kinderszenen/blob/main/MS3/n05.mscx",
-    "typed_from": "https://musescore.com/user/22249306/scores/4778176"
+    "typed_from": "https://musescore.com/user/22249306/scores/4778176",
+    "owner": [
+      "Johannes Hentschel",
+      "Yannis Rammos",
+      "Markus Neuwirth",
+      "Fabian C. Moss",
+      "Martin Rohrmeier"
+    ]
   },
   "schumann-knight-of-the-hobbyhorse-op15-no9": {
     "source": "dcml-schumann_kinderszenen",
+    "license": "CC BY-NC-SA 4.0",
     "page": "https://github.com/DCMLab/schumann_kinderszenen/blob/main/MS3/n09.mscx",
-    "typed_from": "https://musescore.com/user/22249306/scores/4778176"
+    "typed_from": "https://musescore.com/user/22249306/scores/4778176",
+    "owner": [
+      "Johannes Hentschel",
+      "Yannis Rammos",
+      "Markus Neuwirth",
+      "Fabian C. Moss",
+      "Martin Rohrmeier"
+    ]
   },
   "schumann-of-foreign-lands-op15-no1": {
     "source": "mutopia",
+    "license": "public domain",
     "page": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=354",
-    "editors": [
+    "owner": [
       "Ying-Chun Liu"
     ]
   },
   "schumann-pleading-child-op15-no4": {
     "source": "dcml-schumann_kinderszenen",
+    "license": "CC BY-NC-SA 4.0",
     "page": "https://github.com/DCMLab/schumann_kinderszenen/blob/main/MS3/n04.mscx",
-    "typed_from": "https://musescore.com/user/22249306/scores/4778176"
+    "typed_from": "https://musescore.com/user/22249306/scores/4778176",
+    "owner": [
+      "Johannes Hentschel",
+      "Yannis Rammos",
+      "Markus Neuwirth",
+      "Fabian C. Moss",
+      "Martin Rohrmeier"
+    ]
+  },
+  "schumann-slumber-song": {
+    "source": "pdmx",
+    "license": "CC0",
+    "page": "https://musescore.com/score/6065101"
+  },
+  "schumann-the-happy-farmer": {
+    "source": "pdmx",
+    "license": "CC0",
+    "page": "https://musescore.com/score/5843892"
   },
   "schumann-the-poet-speaks-op15-no13": {
     "source": "dcml-schumann_kinderszenen",
+    "license": "CC BY-NC-SA 4.0",
     "page": "https://github.com/DCMLab/schumann_kinderszenen/blob/main/MS3/n13.mscx",
-    "typed_from": "https://musescore.com/user/22249306/scores/4778176"
+    "typed_from": "https://musescore.com/user/22249306/scores/4778176",
+    "owner": [
+      "Johannes Hentschel",
+      "Yannis Rammos",
+      "Markus Neuwirth",
+      "Fabian C. Moss",
+      "Martin Rohrmeier"
+    ]
   },
   "schumann-traumerei-op15-no7": {
     "source": "mutopia",
+    "license": "public domain",
     "page": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=504",
-    "editors": [
+    "owner": [
       "Ying-Chun Liu"
     ]
   },
+  "scriabin-etude-in-c-sharp-minor": {
+    "source": "pdmx",
+    "license": "CC0",
+    "page": "https://musescore.com/score/6053837"
+  },
+  "scriabin-etude-in-d-sharp-minor": {
+    "source": "pdmx",
+    "license": "CC0",
+    "page": "https://musescore.com/score/6325171"
+  },
   "scriabin-etude-op8-no11": {
     "source": "snortum",
+    "license": "CC BY-SA 4.0",
     "page": "https://github.com/ksnortum/scriabin-opus-8",
-    "editors": [
+    "owner": [
       "Knute Snortum"
     ]
   },
+  "scriabin-nocturne-for-the-left-hand": {
+    "source": "pdmx",
+    "license": "public domain",
+    "page": "https://musescore.com/score/2590311"
+  },
+  "smetana-the-moldau": {
+    "source": "pdmx",
+    "license": "CC0",
+    "page": "https://musescore.com/score/5911315"
+  },
+  "tarrega-carnival-of-venice": {
+    "source": "pdmx",
+    "license": "CC0",
+    "page": "https://musescore.com/score/5340222"
+  },
+  "tarrega-gran-vals": {
+    "source": "pdmx",
+    "license": "CC0",
+    "page": "https://musescore.com/score/5911915"
+  },
+  "tarrega-lagrima": {
+    "source": "pdmx",
+    "license": "CC0",
+    "page": "https://musescore.com/score/1514336"
+  },
+  "tarrega-mazurka-in-g": {
+    "source": "pdmx",
+    "license": "CC0",
+    "page": "https://musescore.com/score/5737658"
+  },
+  "tarrega-recuerdos-de-la-alhambra": {
+    "source": "pdmx",
+    "license": "public domain",
+    "page": "https://musescore.com/score/2925681"
+  },
   "tchaikovsky-april-op37a-no4": {
     "source": "dcml-tchaikovsky_seasons",
-    "page": "https://github.com/DCMLab/tchaikovsky_seasons/blob/main/MS3/op37a04.mscx"
+    "license": "CC BY-NC-SA 4.0",
+    "page": "https://github.com/DCMLab/tchaikovsky_seasons/blob/main/MS3/op37a04.mscx",
+    "owner": [
+      "Johannes Hentschel",
+      "Yannis Rammos",
+      "Markus Neuwirth",
+      "Fabian C. Moss",
+      "Martin Rohrmeier"
+    ]
   },
   "tchaikovsky-august-harvest-op37a-no8": {
     "source": "dcml-tchaikovsky_seasons",
-    "page": "https://github.com/DCMLab/tchaikovsky_seasons/blob/main/MS3/op37a08.mscx"
+    "license": "CC BY-NC-SA 4.0",
+    "page": "https://github.com/DCMLab/tchaikovsky_seasons/blob/main/MS3/op37a08.mscx",
+    "owner": [
+      "Johannes Hentschel",
+      "Yannis Rammos",
+      "Markus Neuwirth",
+      "Fabian C. Moss",
+      "Martin Rohrmeier"
+    ]
+  },
+  "tchaikovsky-chinese-dance": {
+    "source": "pdmx",
+    "license": "CC0",
+    "page": "https://musescore.com/score/6147156"
+  },
+  "tchaikovsky-dance-of-the-little-swans": {
+    "source": "pdmx",
+    "license": "CC0",
+    "page": "https://musescore.com/score/3737981"
+  },
+  "tchaikovsky-dance-of-the-reed-flutes": {
+    "source": "pdmx",
+    "license": "CC0",
+    "page": "https://musescore.com/score/6150930"
+  },
+  "tchaikovsky-dance-of-the-sugar-plum-fairy": {
+    "source": "pdmx",
+    "license": "public domain",
+    "page": "https://musescore.com/score/1270291"
   },
   "tchaikovsky-december-op37a-no12": {
     "source": "dcml-tchaikovsky_seasons",
-    "page": "https://github.com/DCMLab/tchaikovsky_seasons/blob/main/MS3/op37a12.mscx"
+    "license": "CC BY-NC-SA 4.0",
+    "page": "https://github.com/DCMLab/tchaikovsky_seasons/blob/main/MS3/op37a12.mscx",
+    "owner": [
+      "Johannes Hentschel",
+      "Yannis Rammos",
+      "Markus Neuwirth",
+      "Fabian C. Moss",
+      "Martin Rohrmeier"
+    ]
   },
   "tchaikovsky-february-carnival-op37a-no2": {
     "source": "dcml-tchaikovsky_seasons",
+    "license": "CC BY-NC-SA 4.0",
     "page": "https://github.com/DCMLab/tchaikovsky_seasons/blob/main/MS3/op37a02.mscx",
-    "typed_from": "https://musescore.com/user/12839876/scores/3448281"
+    "typed_from": "https://musescore.com/user/12839876/scores/3448281",
+    "owner": [
+      "Johannes Hentschel",
+      "Yannis Rammos",
+      "Markus Neuwirth",
+      "Fabian C. Moss",
+      "Martin Rohrmeier"
+    ]
   },
   "tchaikovsky-january-at-the-fireside-op37a-no1": {
     "source": "dcml-tchaikovsky_seasons",
+    "license": "CC BY-NC-SA 4.0",
     "page": "https://github.com/DCMLab/tchaikovsky_seasons/blob/main/MS3/op37a01.mscx",
-    "typed_from": "https://musescore.com/user/12839876/scores/3444321"
+    "typed_from": "https://musescore.com/user/12839876/scores/3444321",
+    "owner": [
+      "Johannes Hentschel",
+      "Yannis Rammos",
+      "Markus Neuwirth",
+      "Fabian C. Moss",
+      "Martin Rohrmeier"
+    ]
   },
   "tchaikovsky-july-song-of-the-reaper-op37a-no7": {
     "source": "dcml-tchaikovsky_seasons",
-    "page": "https://github.com/DCMLab/tchaikovsky_seasons/blob/main/MS3/op37a07.mscx"
+    "license": "CC BY-NC-SA 4.0",
+    "page": "https://github.com/DCMLab/tchaikovsky_seasons/blob/main/MS3/op37a07.mscx",
+    "owner": [
+      "Johannes Hentschel",
+      "Yannis Rammos",
+      "Markus Neuwirth",
+      "Fabian C. Moss",
+      "Martin Rohrmeier"
+    ]
   },
   "tchaikovsky-june-barcarolle-op37a-no6": {
     "source": "dcml-tchaikovsky_seasons",
+    "license": "CC BY-NC-SA 4.0",
     "page": "https://github.com/DCMLab/tchaikovsky_seasons/blob/main/MS3/op37a06.mscx",
-    "typed_from": "https://musescore.com/user/5891891/scores/3057501"
+    "typed_from": "https://musescore.com/user/5891891/scores/3057501",
+    "owner": [
+      "Johannes Hentschel",
+      "Yannis Rammos",
+      "Markus Neuwirth",
+      "Fabian C. Moss",
+      "Martin Rohrmeier"
+    ]
+  },
+  "tchaikovsky-march-from-the-nutcracker": {
+    "source": "pdmx",
+    "license": "CC0",
+    "page": "https://musescore.com/score/6135431"
   },
   "tchaikovsky-march-song-of-the-lark-op37a-no3": {
     "source": "dcml-tchaikovsky_seasons",
+    "license": "CC BY-NC-SA 4.0",
     "page": "https://github.com/DCMLab/tchaikovsky_seasons/blob/main/MS3/op37a03.mscx",
-    "typed_from": "https://musescore.com/user/12839876/scores/3462386"
+    "typed_from": "https://musescore.com/user/12839876/scores/3462386",
+    "owner": [
+      "Johannes Hentschel",
+      "Yannis Rammos",
+      "Markus Neuwirth",
+      "Fabian C. Moss",
+      "Martin Rohrmeier"
+    ]
   },
   "tchaikovsky-may-op37a-no5": {
     "source": "dcml-tchaikovsky_seasons",
-    "page": "https://github.com/DCMLab/tchaikovsky_seasons/blob/main/MS3/op37a05.mscx"
+    "license": "CC BY-NC-SA 4.0",
+    "page": "https://github.com/DCMLab/tchaikovsky_seasons/blob/main/MS3/op37a05.mscx",
+    "owner": [
+      "Johannes Hentschel",
+      "Yannis Rammos",
+      "Markus Neuwirth",
+      "Fabian C. Moss",
+      "Martin Rohrmeier"
+    ]
   },
   "tchaikovsky-november-op37a-no11": {
     "source": "dcml-tchaikovsky_seasons",
-    "page": "https://github.com/DCMLab/tchaikovsky_seasons/blob/main/MS3/op37a11.mscx"
+    "license": "CC BY-NC-SA 4.0",
+    "page": "https://github.com/DCMLab/tchaikovsky_seasons/blob/main/MS3/op37a11.mscx",
+    "owner": [
+      "Johannes Hentschel",
+      "Yannis Rammos",
+      "Markus Neuwirth",
+      "Fabian C. Moss",
+      "Martin Rohrmeier"
+    ]
+  },
+  "tchaikovsky-nutcracker-overture": {
+    "source": "pdmx",
+    "license": "CC0",
+    "page": "https://musescore.com/score/6132452"
+  },
+  "tchaikovsky-nutcracker-pas-de-deux": {
+    "source": "pdmx",
+    "license": "CC0",
+    "page": "https://musescore.com/score/6184713"
   },
   "tchaikovsky-october-op37a-no10": {
     "source": "dcml-tchaikovsky_seasons",
+    "license": "CC BY-NC-SA 4.0",
     "page": "https://github.com/DCMLab/tchaikovsky_seasons/blob/main/MS3/op37a10.mscx",
-    "typed_from": "https://musescore.com/user/20994881/scores/5333841"
+    "typed_from": "https://musescore.com/user/20994881/scores/5333841",
+    "owner": [
+      "Johannes Hentschel",
+      "Yannis Rammos",
+      "Markus Neuwirth",
+      "Fabian C. Moss",
+      "Martin Rohrmeier"
+    ]
+  },
+  "tchaikovsky-pathetique-symphony-finale": {
+    "source": "pdmx",
+    "license": "CC0",
+    "page": "https://musescore.com/score/1035276"
   },
   "tchaikovsky-september-the-hunt-op37a-no9": {
     "source": "dcml-tchaikovsky_seasons",
-    "page": "https://github.com/DCMLab/tchaikovsky_seasons/blob/main/MS3/op37a09.mscx"
+    "license": "CC BY-NC-SA 4.0",
+    "page": "https://github.com/DCMLab/tchaikovsky_seasons/blob/main/MS3/op37a09.mscx",
+    "owner": [
+      "Johannes Hentschel",
+      "Yannis Rammos",
+      "Markus Neuwirth",
+      "Fabian C. Moss",
+      "Martin Rohrmeier"
+    ]
+  },
+  "tchaikovsky-spanish-dance": {
+    "source": "pdmx",
+    "license": "CC0",
+    "page": "https://musescore.com/score/6142765"
+  },
+  "tchaikovsky-swan-lake": {
+    "source": "pdmx",
+    "license": "CC0",
+    "page": "https://musescore.com/score/4811958"
+  },
+  "tchaikovsky-symphony-no-5-waltz": {
+    "source": "pdmx",
+    "license": "CC0",
+    "page": "https://musescore.com/score/5623928"
+  },
+  "tchaikovsky-trepak-russian-dance": {
+    "source": "pdmx",
+    "license": "CC0",
+    "page": "https://musescore.com/score/6149012"
+  },
+  "tchaikovsky-waltz-of-the-flowers": {
+    "source": "pdmx",
+    "license": "CC0",
+    "page": "https://musescore.com/score/6159042"
+  },
+  "verdi-la-donna-e-mobile": {
+    "source": "pdmx",
+    "license": "CC0",
+    "page": "https://musescore.com/score/5861778"
+  },
+  "wagner-elsa-s-procession-to-the-cathedral": {
+    "source": "pdmx",
+    "license": "CC0",
+    "page": "https://musescore.com/score/4682626"
+  },
+  "wagner-liebestod": {
+    "source": "pdmx",
+    "license": "CC0",
+    "page": "https://musescore.com/score/846481"
+  },
+  "wagner-lohengrin-prelude": {
+    "source": "pdmx",
+    "license": "CC0",
+    "page": "https://musescore.com/score/5014249"
+  },
+  "wagner-ride-of-the-valkyries": {
+    "source": "pdmx",
+    "license": "CC0",
+    "page": "https://musescore.com/score/951686"
+  },
+  "wagner-siegfried-s-funeral-march": {
+    "source": "pdmx",
+    "license": "CC0",
+    "page": "https://musescore.com/score/1172966"
   }
 }

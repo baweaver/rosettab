@@ -3,11 +3,33 @@
   "composer": "pyotr-ilyich-tchaikovsky",
   "opus": "Op. 37a No. 2",
   "key": "D major",
-  "tuning": "Drop D",
   "demand": {
     "level": 9.6,
     "grade": 8.4,
     "ceiling": 5.4
+  },
+  "tuning": {
+    "name": "Drop D",
+    "strings": [
+      "D2",
+      "A2",
+      "D3",
+      "G3",
+      "B3",
+      "E4"
+    ]
+  },
+  "owner": {
+    "score": [
+      "Johannes Hentschel",
+      "Yannis Rammos",
+      "Markus Neuwirth",
+      "Fabian C. Moss",
+      "Martin Rohrmeier"
+    ],
+    "arrangement": [
+      "Brandon Weaver"
+    ]
   },
   "source": {
     "id": "dcml-tchaikovsky_seasons",

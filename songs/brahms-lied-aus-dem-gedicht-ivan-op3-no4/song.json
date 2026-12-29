@@ -3,15 +3,34 @@
   "composer": "johannes-brahms",
   "opus": "Op. 3 No. 4",
   "key": "E minor",
-  "tuning": "Standard",
   "original": "Lied aus dem Gedicht „Ivan“",
   "demand": {
     "level": 8.3,
     "grade": 7.4,
     "ceiling": 5.1
   },
+  "tuning": {
+    "name": "Standard",
+    "strings": [
+      "E2",
+      "A2",
+      "D3",
+      "G3",
+      "B3",
+      "E4"
+    ]
+  },
+  "owner": {
+    "score": [
+      "fredipi"
+    ],
+    "arrangement": [
+      "Brandon Weaver"
+    ]
+  },
   "source": {
     "id": "openscore",
-    "license": "CC0"
+    "license": "CC0",
+    "page": "https://github.com/OpenScore/Lieder/tree/main/scores/Brahms%2C_Johannes/6_Songs%2C_Op.3/4_Lied_aus_dem_Gedicht_%E2%80%9EIvan%E2%80%9C"
   }
 }

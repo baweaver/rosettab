@@ -1,6 +1,6 @@
 ---
 name: remove-songs
-description: Take songs off the site, whether one piece, everything by an editor, or everything from a source or website. Use for a takedown request, when somebody withdraws their consent, or when a license turns out to be wrong.
+description: Take songs off the site, whether one piece, everything of an owner, or everything from a source or website. Use for a takedown request, when somebody withdraws their consent, or when a license turns out to be wrong.
 ---
 
 # Remove songs
@@ -16,7 +16,7 @@ npm run withdraw -- source mutopia --dry-run
 | To remove | Command |
 |---|---|
 | All from a source in `sources.json` | `npm run withdraw -- source mutopia` |
-| All by one editor | `npm run withdraw -- editor "Name"` |
+| All of one owner | `npm run withdraw -- owner "Name"` |
 | All that came from a website | `npm run withdraw -- site example.com` |
 | One piece | `npm run withdraw -- piece grieg-arietta-op12-no1` |
 

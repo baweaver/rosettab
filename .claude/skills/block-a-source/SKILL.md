@@ -1,6 +1,6 @@
 ---
 name: block-a-source
-description: Blacklist a website, source, editor or piece so that nothing from it is ever added, or allow it again. Use when an owner says no in advance, a site forbids reuse, or a source has proved unreliable about its licenses.
+description: Blacklist a website, source, owner or piece so that nothing from it is ever added, or allow it again. Use when an owner says no in advance, a site forbids reuse, or a source has proved unreliable about its licenses.
 ---
 
 # Block a source
@@ -11,7 +11,7 @@ This is the same command as for [removing songs](../remove-songs/SKILL.md). It a
 npm run withdraw -- site example.com --why "The terms forbid reuse"
 ```
 
-`site` includes its subdomains, and it looks at a score's own page and at the site it was first typed on. `editor` and `piece` can be blocked in advance too. A `source` has to be in `sources.json`.
+`site` includes its subdomains, and it looks at a score's own page and at the site it was first typed on. `owner` and `piece` can be blocked in advance too. A `source` has to be in `sources.json`.
 
 `withdrawn.json` is public, so `--why` has to be fair and short, with nothing private in it.
 

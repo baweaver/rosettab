@@ -3,14 +3,33 @@
   "composer": "sergei-rachmaninoff",
   "opus": "Op. 32 No. 10",
   "key": "A minor",
-  "tuning": "Drop D",
   "demand": {
     "level": 11,
     "grade": 9.5,
     "ceiling": 5.8
   },
+  "tuning": {
+    "name": "Drop D",
+    "strings": [
+      "D2",
+      "A2",
+      "D3",
+      "G3",
+      "B3",
+      "E4"
+    ]
+  },
+  "owner": {
+    "score": [
+      "a MuseScore user whom PDMX doesn’t name"
+    ],
+    "arrangement": [
+      "Brandon Weaver"
+    ]
+  },
   "source": {
     "id": "pdmx",
-    "license": "CC0"
+    "license": "public domain",
+    "page": "https://musescore.com/score/2425281"
   }
 }

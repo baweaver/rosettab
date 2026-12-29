@@ -3,14 +3,33 @@
   "composer": "gabriel-faure",
   "opus": "Op. 58 No. 2",
   "key": "D major",
-  "tuning": "Standard",
   "demand": {
     "level": 9.2,
     "grade": 8.1,
     "ceiling": 5.3
   },
+  "tuning": {
+    "name": "Standard",
+    "strings": [
+      "E2",
+      "A2",
+      "D3",
+      "G3",
+      "B3",
+      "E4"
+    ]
+  },
+  "owner": {
+    "score": [
+      "Vinckenbosch"
+    ],
+    "arrangement": [
+      "Brandon Weaver"
+    ]
+  },
   "source": {
     "id": "openscore",
-    "license": "CC0"
+    "license": "CC0",
+    "page": "https://github.com/OpenScore/Lieder/tree/main/scores/Faur%C3%A9%2C_Gabriel/Cinq_M%C3%A9lodies%2C_Op.58/2_En_sourdine"
   }
 }

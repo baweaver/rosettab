@@ -3,14 +3,33 @@
   "composer": "friedrich-burgmuller",
   "opus": "Op. 100 No. 2",
   "key": "A minor",
-  "tuning": "Standard",
   "demand": {
     "level": 6.2,
     "grade": 5.8,
     "ceiling": 4.1
   },
+  "tuning": {
+    "name": "Standard",
+    "strings": [
+      "E2",
+      "A2",
+      "D3",
+      "G3",
+      "B3",
+      "E4"
+    ]
+  },
+  "owner": {
+    "score": [
+      "a MuseScore user whom PDMX doesn’t name"
+    ],
+    "arrangement": [
+      "Brandon Weaver"
+    ]
+  },
   "source": {
     "id": "pdmx",
-    "license": "CC0"
+    "license": "CC0",
+    "page": "https://musescore.com/score/5849868"
   }
 }

@@ -3,15 +3,34 @@
   "composer": "johannes-brahms",
   "opus": "Op. 22 No. 7",
   "key": "G major",
-  "tuning": "Drop D",
   "original": "Marias Lob",
   "demand": {
     "level": 6,
     "grade": 5.6,
     "ceiling": 4
   },
+  "tuning": {
+    "name": "Drop D",
+    "strings": [
+      "D2",
+      "A2",
+      "D3",
+      "G3",
+      "B3",
+      "E4"
+    ]
+  },
+  "owner": {
+    "score": [
+      "pental"
+    ],
+    "arrangement": [
+      "Brandon Weaver"
+    ]
+  },
   "source": {
     "id": "openscore",
-    "license": "CC0"
+    "license": "CC0",
+    "page": "https://github.com/OpenScore/Lieder/tree/main/scores/Brahms%2C_Johannes/Marienlieder%2C_Op.22/7_Marias_Lob"
   }
 }

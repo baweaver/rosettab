@@ -3,18 +3,33 @@
   "composer": "alexander-scriabin",
   "opus": "Op. 8 No. 11",
   "key": "G minor",
-  "tuning": "Standard",
   "demand": {
     "level": 9.9,
     "grade": 8.7,
     "ceiling": 5.5
   },
+  "tuning": {
+    "name": "Standard",
+    "strings": [
+      "E2",
+      "A2",
+      "D3",
+      "G3",
+      "B3",
+      "E4"
+    ]
+  },
+  "owner": {
+    "score": [
+      "Knute Snortum"
+    ],
+    "arrangement": [
+      "Brandon Weaver"
+    ]
+  },
   "source": {
     "id": "snortum",
     "license": "CC BY-SA 4.0",
-    "page": "https://github.com/ksnortum/scriabin-opus-8",
-    "editors": [
-      "Knute Snortum"
-    ]
+    "page": "https://github.com/ksnortum/scriabin-opus-8"
   }
 }

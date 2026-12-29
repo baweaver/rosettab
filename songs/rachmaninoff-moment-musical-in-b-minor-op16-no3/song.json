@@ -3,14 +3,33 @@
   "composer": "sergei-rachmaninoff",
   "opus": "Op. 16 No. 3",
   "key": "E minor",
-  "tuning": "Drop D",
   "demand": {
     "level": 9.7,
     "grade": 8.5,
     "ceiling": 5.5
   },
+  "tuning": {
+    "name": "Drop D",
+    "strings": [
+      "D2",
+      "A2",
+      "D3",
+      "G3",
+      "B3",
+      "E4"
+    ]
+  },
+  "owner": {
+    "score": [
+      "a MuseScore user whom PDMX doesn’t name"
+    ],
+    "arrangement": [
+      "Brandon Weaver"
+    ]
+  },
   "source": {
     "id": "pdmx",
-    "license": "CC0"
+    "license": "CC0",
+    "page": "https://musescore.com/score/6261344"
   }
 }

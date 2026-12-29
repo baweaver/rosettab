@@ -3,15 +3,34 @@
   "composer": "johannes-brahms",
   "opus": "Op. 14 No. 5",
   "key": "G major",
-  "tuning": "Standard",
   "original": "Trennung",
   "demand": {
     "level": 8.5,
     "grade": 7.6,
     "ceiling": 5.2
   },
+  "tuning": {
+    "name": "Standard",
+    "strings": [
+      "E2",
+      "A2",
+      "D3",
+      "G3",
+      "B3",
+      "E4"
+    ]
+  },
+  "owner": {
+    "score": [
+      "fredipi"
+    ],
+    "arrangement": [
+      "Brandon Weaver"
+    ]
+  },
   "source": {
     "id": "openscore",
-    "license": "CC0"
+    "license": "CC0",
+    "page": "https://github.com/OpenScore/Lieder/tree/main/scores/Brahms%2C_Johannes/8_Lieder_and_Romances%2C_Op.14/5_Trennung"
   }
 }

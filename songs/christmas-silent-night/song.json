@@ -2,14 +2,33 @@
   "title": "Silent Night",
   "composer": "franz-xaver-gruber",
   "key": "D major",
-  "tuning": "Drop D",
   "demand": {
     "level": 5.7,
     "grade": 5.4,
     "ceiling": 3.9
   },
+  "tuning": {
+    "name": "Drop D",
+    "strings": [
+      "D2",
+      "A2",
+      "D3",
+      "G3",
+      "B3",
+      "E4"
+    ]
+  },
+  "owner": {
+    "score": [
+      "Steve Dunlop"
+    ],
+    "arrangement": [
+      "Brandon Weaver"
+    ]
+  },
   "source": {
-    "id": "pdmx",
-    "license": "CC0"
+    "id": "mutopia",
+    "license": "public domain",
+    "page": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1295"
   }
 }

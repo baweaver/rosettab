@@ -14,7 +14,7 @@ const groupsOf = (pieces: Piece[]) => {
   return Array.from(groups.values()).sort((one, other) => other.length - one.length);
 };
 
-const everybody = (pieces: Piece[]) => Array.from(new Set(pieces.flatMap((piece) => piece.source.editors || [])));
+const everybody = (pieces: Piece[]) => Array.from(new Set(pieces.flatMap((piece) => piece.source.owner)));
 
 const CreditsPage: React.FC = () => {
   const [library, setLibrary] = useState<LibraryIndex | null>(null);
@@ -82,7 +82,7 @@ const CreditsPage: React.FC = () => {
                               <a href={piece.source.page} className="underline">
                                 score
                               </a>
-                              {everybody(group).length > 1 && source.id === 'mutopia' && ` by ${people(piece.source.editors || [])}`}
+                              {['mutopia', 'openscore'].includes(source.id || '') && ` by ${people(piece.source.owner)}`}
                             </>
                           )}
                           {piece.source.typed_from && (

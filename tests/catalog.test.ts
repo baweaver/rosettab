@@ -13,8 +13,9 @@ const temporary = () => mkdtempSync(join(tmpdir(), 'rosettab-'));
 
 const song = (folder: string, slug: string, facts: Partial<SongFacts> = {}) => {
   mkdirSync(join(folder, slug), { recursive: true });
-  const source = { id: 'mutopia', license: 'CC BY 4.0', editors: ['Klaus Rettinghaus'] };
-  writeFileSync(join(folder, slug, 'song.json'), JSON.stringify({ title: slug, composer: 'johannes-brahms', source, ...facts }));
+  const source = { id: 'mutopia', license: 'CC BY 4.0' };
+  const owner = { score: ['Klaus Rettinghaus'], arrangement: ['Brandon Weaver'] };
+  writeFileSync(join(folder, slug, 'song.json'), JSON.stringify({ title: slug, composer: 'johannes-brahms', owner, source, ...facts }));
   writeFileSync(join(folder, slug, 'main.json'), JSON.stringify(tab));
 };
 
@@ -24,18 +25,25 @@ test('finds a new song without an index', () => {
   const folder = temporary();
   song(folder, 'lullaby');
   const { pieces, composers } = read(folder);
-  expect(pieces).toMatchObject([{ slug: 'lullaby', measures: 2, seconds: 12, tuning: 'Standard', use: 'any' }]);
+  expect(pieces).toMatchObject([{ slug: 'lullaby', measures: 2, seconds: 12, tuning: { name: 'Standard' }, use: 'any' }]);
   expect(composers[0].name).toBe('Johannes Brahms');
+});
+
+test('says when a song and its tab are tuned differently', () => {
+  const folder = temporary();
+  song(folder, 'low', { tuning: { name: 'Drop D', strings: ['D2', 'A2', 'D3', 'G3', 'B3', 'E4'] } });
+  expect(() => read(folder)).toThrow(/low: song.json says D2 .* but the tab is for E2/);
 });
 
 test('says what keeps a song from being public', () => {
   const folder = temporary();
   song(folder, 'mine', { source: { id: 'mutopia', license: 'all rights reserved' } });
-  song(folder, 'nobody', { source: { id: 'mutopia', license: 'CC BY 4.0', editors: [] } });
+  song(folder, 'nobody', { owner: { score: [], arrangement: [] } });
   song(folder, 'unknown', { source: { id: 'somewhere', license: 'CC0' } });
   const found = problems(read(folder), sources).join('\n');
   expect(found).toMatch(/mine: “all rights reserved” isn’t a license/);
-  expect(found).toMatch(/nobody: CC BY 4.0 needs a name/);
+  expect(found).toMatch(/nobody: owner.score doesn’t say/);
+  expect(found).toMatch(/nobody: owner.arrangement doesn’t say/);
   expect(found).toMatch(/unknown: its source “somewhere”/);
 });
 
@@ -50,12 +58,12 @@ test('has private songs only when it is asked for them, and never as free', () =
   expect(both.pieces.map((piece) => [piece.slug, piece.use])).toEqual([['open', 'any'], ['secret', 'personal'], ['own-my-song', 'personal']]);
 });
 
-test('takes down a source, an editor or a piece', () => {
+test('takes down a source, an owner, a site or a piece', () => {
   const folder = temporary();
   song(folder, 'one');
-  song(folder, 'two', { source: { id: 'openscore', license: 'CC0' } });
+  song(folder, 'two', { owner: { score: ['fredipi'], arrangement: ['Brandon Weaver'] }, source: { id: 'openscore', license: 'CC0' } });
   const slugs = (withdrawn: Withdrawal[], from = sources) => read(folder, withdrawn, undefined, from).pieces.map((piece) => piece.slug);
-  expect(slugs([{ editor: 'Klaus Rettinghaus', on: '' }])).toEqual(['two']);
+  expect(slugs([{ owner: 'Klaus Rettinghaus', on: '' }])).toEqual(['two']);
   expect(slugs([{ piece: 'two', on: '' }])).toEqual(['one']);
   expect(slugs([{ site: 'mutopiaproject.org', on: '' }])).toEqual(['two']);
   expect(slugs([{ site: 'project.org', on: '' }])).toEqual(['one', 'two']);
@@ -68,7 +76,7 @@ test('every song here may be public, and names the people whose license asks for
   expect(problems(library, sources)).toEqual([]);
   library.pieces.filter((piece) => needsCredit(piece.source.license)).forEach((piece) => {
     const credit = creditLines(piece, 'Somebody').join('\n');
-    [...piece.source.editors!, piece.source.license, 'https://creativecommons.org/', 'Changes:'].forEach((part) => expect(credit).toContain(part));
+    [...piece.source.owner, piece.source.license, 'https://creativecommons.org/', 'Changes:'].forEach((part) => expect(credit).toContain(part));
   });
   expect(library.pieces.flatMap(filesOf).filter((file) => file.endsWith('.pdf'))).toEqual([]);
 });
@@ -93,7 +101,7 @@ test('writes a tab as text', () => {
   song(folder, 'lullaby');
   const { pieces } = read(folder);
   const text = textTab(tab, pieces[0], 'Johannes Brahms');
-  expect(text).toContain('Tuning: E A D G B e (standard)');
+  expect(text).toContain('Tuning: E A D G B e (Standard)');
   expect(text).toMatch(/^e\|-+10--10---10-+\|/m);
   expect(text).toContain('Klaus Rettinghaus, Mutopia');
   expect(text).toContain('1 Q=60');

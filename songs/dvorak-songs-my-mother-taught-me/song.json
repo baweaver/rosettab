@@ -3,14 +3,33 @@
   "composer": "antonin-dvorak",
   "opus": "Op. 55 No. 4",
   "key": "D major",
-  "tuning": "Drop D",
   "demand": {
     "level": 8.2,
     "grade": 7.3,
     "ceiling": 5.1
   },
+  "tuning": {
+    "name": "Drop D",
+    "strings": [
+      "D2",
+      "A2",
+      "D3",
+      "G3",
+      "B3",
+      "E4"
+    ]
+  },
+  "owner": {
+    "score": [
+      "a MuseScore user whom PDMX doesn’t name"
+    ],
+    "arrangement": [
+      "Brandon Weaver"
+    ]
+  },
   "source": {
     "id": "pdmx",
-    "license": "CC0"
+    "license": "CC0",
+    "page": "https://musescore.com/score/147487"
   }
 }

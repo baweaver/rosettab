@@ -3,11 +3,33 @@
   "composer": "robert-schumann",
   "opus": "Op. 15 No. 4",
   "key": "A major",
-  "tuning": "Standard",
   "demand": {
     "level": 5.9,
     "grade": 5.6,
     "ceiling": 4
+  },
+  "tuning": {
+    "name": "Standard",
+    "strings": [
+      "E2",
+      "A2",
+      "D3",
+      "G3",
+      "B3",
+      "E4"
+    ]
+  },
+  "owner": {
+    "score": [
+      "Johannes Hentschel",
+      "Yannis Rammos",
+      "Markus Neuwirth",
+      "Fabian C. Moss",
+      "Martin Rohrmeier"
+    ],
+    "arrangement": [
+      "Brandon Weaver"
+    ]
   },
   "source": {
     "id": "dcml-schumann_kinderszenen",

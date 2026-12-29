@@ -1,8 +1,8 @@
-// Takes down everything from a source, an editor, a website or a single piece, and keeps later imports
+// Takes down everything from a source, an owner, a website or a single piece, and keeps later imports
 // from bringing it back. It can also block something before anything was taken from it.
 //
 //   npm run withdraw -- source mutopia
-//   npm run withdraw -- editor "Abel Cheung"
+//   npm run withdraw -- owner "Abel Cheung"
 //   npm run withdraw -- site musescore.com
 //   npm run withdraw -- piece grieg-arietta-op12-no1
 //
@@ -12,7 +12,7 @@ import { join } from 'node:path';
 import { parseArgs } from 'node:util';
 import { isWithdrawn, readJson, readLibrary, SONGS, type Sources, type Withdrawal } from './catalog.ts';
 
-const KINDS = ['source', 'editor', 'site', 'piece'] as const;
+const KINDS = ['source', 'owner', 'site', 'piece'] as const;
 type Kind = (typeof KINDS)[number];
 
 const { values, positionals } = parseArgs({

@@ -2,13 +2,13 @@ import type { Measure, Note, Piece, Step, TabData } from './types.ts';
 import { creditLines, fullTitle } from './credits.ts';
 import { slursOf } from './slurs.ts';
 import { temposOf } from './tempos.ts';
+import { noteName, tuningOf } from './tuning.ts';
 
 // A tab as plain text, for an email, a forum or a text editor. Notes that last longer get more room,
 // and the letters above them are their lengths.
 
 const WIDTH = 88;
 const STANDARD = [40, 45, 50, 55, 59, 64];
-const NAMES = ['C', 'C#', 'D', 'Eb', 'E', 'F', 'F#', 'G', 'G#', 'A', 'Bb', 'B'];
 
 // In quarters.
 const LENGTHS: [number, string][] = [
@@ -28,7 +28,7 @@ export const lengthName = (quarters: number): string => {
 };
 
 const stringNames = (tab: TabData) =>
-  tab.tuning.map((pitch, index) => (index === tab.tuning.length - 1 && pitch === STANDARD[index] ? 'e' : NAMES[pitch % 12]));
+  tab.tuning.map((pitch, index) => (index === tab.tuning.length - 1 && pitch === STANDARD[index] ? 'e' : noteName(pitch)));
 
 interface Column {
   frets: Map<number, string>;
@@ -89,13 +89,13 @@ const wordsOf = (tab: TabData, measure: Measure) => {
 
 const header = (tab: TabData, piece: Piece, composer: string, version: string) => {
   const names = stringNames(tab);
-  const standard = tab.tuning.every((pitch, index) => pitch === STANDARD[index]);
+  const { name } = tuningOf(tab);
   return [
     fullTitle(piece),
     composer,
     '',
     `Version: ${version}`,
-    `Tuning: ${names.join(' ')}${standard ? ' (standard)' : ''}, from the lowest string to the highest`,
+    `Tuning: ${names.join(' ')} (${name}), from the lowest string to the highest`,
     tab.capo > 0 && `Capo: fret ${tab.capo}`,
     Boolean(piece.key) && `Key: ${piece.key}`,
     '',

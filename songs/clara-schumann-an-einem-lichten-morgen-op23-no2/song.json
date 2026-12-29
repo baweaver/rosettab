@@ -3,15 +3,36 @@
   "composer": "clara-schumann",
   "opus": "Op. 23 No. 2",
   "key": "D major",
-  "tuning": "Standard",
   "original": "An einem lichten Morgen",
   "demand": {
     "level": 9.4,
     "grade": 8.3,
     "ceiling": 5.4
   },
+  "tuning": {
+    "name": "Standard",
+    "strings": [
+      "E2",
+      "A2",
+      "D3",
+      "G3",
+      "B3",
+      "E4"
+    ]
+  },
+  "owner": {
+    "score": [
+      "Mark Gotham",
+      "Peter Jonas",
+      "the OpenScore volunteers"
+    ],
+    "arrangement": [
+      "Brandon Weaver"
+    ]
+  },
   "source": {
     "id": "openscore",
-    "license": "CC0"
+    "license": "CC0",
+    "page": "https://github.com/OpenScore/Lieder/tree/main/scores/Schumann%2C_Clara/6_Lieder%2C_Op.23/2_An_einem_lichten_Morgen"
   }
 }

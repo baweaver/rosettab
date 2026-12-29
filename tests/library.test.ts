@@ -17,12 +17,12 @@ const index: LibraryIndex = {
     title: at === 0 ? 'Träumerei' : 'Arietta',
     composer,
     key: 'C major',
-    tuning: 'Drop D',
+    tuning: { name: 'Drop D', strings: ['D2', 'A2', 'D3', 'G3', 'B3', 'E4'] },
     measures: 24,
     seconds: 100,
     use: 'any',
     versions: [{ id: 'main', label: 'Main', difficulty: 4, grade: at === 0 ? 6 : 2, data: '', files: {} }],
-    source: { name: '', url: '', license: 'CC0', arrangement: 'CC BY 4.0' },
+    source: { name: '', url: '', owner: ['Somebody'], arranger: ['Somebody'], license: 'CC0', arrangement: 'CC BY 4.0' },
   })),
 };
 

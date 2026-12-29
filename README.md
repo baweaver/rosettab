@@ -27,21 +27,33 @@ Each song has a folder in [songs](songs). To add one, make a folder with two fil
 
 ```json
 {
-  "title": "Arietta",
-  "composer": "edvard-grieg",
-  "opus": "Op. 12 No. 1",
-  "key": "D major",
+  "title": "In the Silent Night",
+  "original": "In stiller Nacht",
+  "composer": "johannes-brahms",
+  "key": "G major",
+  "tuning": {
+    "name": "Standard",
+    "strings": ["E2", "A2", "D3", "G3", "B3", "E4"]
+  },
+  "owner": {
+    "score": ["Klaus Rettinghaus"],
+    "arrangement": ["Brandon Weaver"]
+  },
   "source": {
-    "id": "dcml-grieg_lyric_pieces",
-    "license": "CC BY-NC-SA 4.0",
-    "page": "https://github.com/DCMLab/grieg_lyric_pieces/blob/main/MS3/op12n01.mscx"
+    "id": "mutopia",
+    "license": "CC BY 4.0",
+    "page": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1709"
   }
 }
 ```
 
+- `tuning` has the strings from the lowest to the highest, and a `capo` if there is one.
+- `owner` names who made the score and who made the tab. With CC0 and the public domain, that is who gave it away.
+- `source` is where the score came from. Its `license` is the one of the score, and the one of the tab follows from it.
+
 There is no list to update. Every build reads the folders and makes the index, the grades, the credits and a page for each song. If there are other versions, name them `easy.json`, `full.json` or `practice.json`. Put a `main.mid` or `main.mxl` next to a tab to offer it as a download. A new composer goes into [composers.json](composers.json), and a new source into [sources.json](sources.json).
 
-A build stops if a song has a license that doesn't allow a public page, or if a Creative Commons score has nobody to credit.
+A build stops if a song has a license that doesn't allow a public page, if nobody is named as its owner, or if the tuning isn't the one of the tab.
 
 To bring in everything that Mertz arranged at once, give the folder of a Mertz library. Free songs that are at most Grade 8 go to `songs/`, and the rest that only you may have go to `private/`:
 
@@ -49,7 +61,7 @@ To bring in everything that Mertz arranged at once, give the folder of a Mertz l
 npm run import -- path/to/library
 ```
 
-The names and pages behind the Creative Commons scores come from [credits.json](credits.json). An import stops if it doesn't know a source.
+Whose score each one is, its page and its license come from [credits.json](credits.json). An import stops if a free song isn't in it.
 
 ## Songs that only you may have
 
@@ -57,7 +69,7 @@ Put them in a folder called `private/`, either as song folders like the ones abo
 
 ## Take songs down
 
-If somebody doesn't want their scores here, one command takes down everything that came from them. It takes a `source` in [sources.json](sources.json), an `editor`, a `site` or a single `piece`:
+If somebody doesn't want their scores here, one command takes down everything that came from them. It takes a `source` in [sources.json](sources.json), an `owner`, a `site` or a single `piece`:
 
 ```bash
 npm run withdraw -- source mutopia

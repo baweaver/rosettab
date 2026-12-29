@@ -3,15 +3,36 @@
   "composer": "johannes-brahms",
   "opus": "Op. 3 No. 2",
   "key": "G major",
-  "tuning": "Standard",
   "original": "Liebe und Frühling I",
   "demand": {
     "level": 8.3,
     "grade": 7.4,
     "ceiling": 5.1
   },
+  "tuning": {
+    "name": "Standard",
+    "strings": [
+      "E2",
+      "A2",
+      "D3",
+      "G3",
+      "B3",
+      "E4"
+    ]
+  },
+  "owner": {
+    "score": [
+      "Mark Gotham",
+      "Peter Jonas",
+      "the OpenScore volunteers"
+    ],
+    "arrangement": [
+      "Brandon Weaver"
+    ]
+  },
   "source": {
     "id": "openscore",
-    "license": "CC0"
+    "license": "CC0",
+    "page": "https://github.com/OpenScore/Lieder/tree/main/scores/Brahms%2C_Johannes/6_Songs%2C_Op.3/2_Liebe_und_Fr%C3%BChling_I"
   }
 }

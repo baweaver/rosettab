@@ -3,14 +3,33 @@
   "composer": "cesar-franck",
   "opus": "Op. 12",
   "key": "G major",
-  "tuning": "Drop D",
   "demand": {
     "level": 9,
     "grade": 7.9,
     "ceiling": 5.3
   },
+  "tuning": {
+    "name": "Drop D",
+    "strings": [
+      "D2",
+      "A2",
+      "D3",
+      "G3",
+      "B3",
+      "E4"
+    ]
+  },
+  "owner": {
+    "score": [
+      "a MuseScore user whom PDMX doesn’t name"
+    ],
+    "arrangement": [
+      "Brandon Weaver"
+    ]
+  },
   "source": {
     "id": "pdmx",
-    "license": "CC0"
+    "license": "public domain",
+    "page": "https://musescore.com/score/5783438"
   }
 }

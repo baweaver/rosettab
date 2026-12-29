@@ -3,14 +3,33 @@
   "composer": "sergei-rachmaninoff",
   "opus": "Op. 18",
   "key": "D minor",
-  "tuning": "Drop D",
   "demand": {
     "level": 8,
     "grade": 7.1,
     "ceiling": 5.1
   },
+  "tuning": {
+    "name": "Drop D",
+    "strings": [
+      "D2",
+      "A2",
+      "D3",
+      "G3",
+      "B3",
+      "E4"
+    ]
+  },
+  "owner": {
+    "score": [
+      "a MuseScore user whom PDMX doesn’t name"
+    ],
+    "arrangement": [
+      "Brandon Weaver"
+    ]
+  },
   "source": {
     "id": "pdmx",
-    "license": "CC0"
+    "license": "CC0",
+    "page": "https://musescore.com/score/4101031"
   }
 }

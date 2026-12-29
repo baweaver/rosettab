@@ -2,14 +2,33 @@
   "title": "What Child Is This (Greensleeves)",
   "composer": "traditional",
   "key": "E minor",
-  "tuning": "Standard",
   "demand": {
     "level": 6.2,
     "grade": 5.7,
     "ceiling": 4
   },
+  "tuning": {
+    "name": "Standard",
+    "strings": [
+      "E2",
+      "A2",
+      "D3",
+      "G3",
+      "B3",
+      "E4"
+    ]
+  },
+  "owner": {
+    "score": [
+      "Steve Dunlop"
+    ],
+    "arrangement": [
+      "Brandon Weaver"
+    ]
+  },
   "source": {
-    "id": "pdmx",
-    "license": "CC0"
+    "id": "mutopia",
+    "license": "public domain",
+    "page": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1247"
   }
 }

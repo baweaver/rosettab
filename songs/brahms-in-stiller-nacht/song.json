@@ -2,19 +2,34 @@
   "title": "In the Silent Night",
   "composer": "johannes-brahms",
   "key": "G major",
-  "tuning": "Standard",
   "original": "In stiller Nacht",
   "demand": {
     "level": 6.8,
     "grade": 6.2,
     "ceiling": 4.2
   },
+  "tuning": {
+    "name": "Standard",
+    "strings": [
+      "E2",
+      "A2",
+      "D3",
+      "G3",
+      "B3",
+      "E4"
+    ]
+  },
+  "owner": {
+    "score": [
+      "Klaus Rettinghaus"
+    ],
+    "arrangement": [
+      "Brandon Weaver"
+    ]
+  },
   "source": {
     "id": "mutopia",
     "license": "CC BY 4.0",
-    "page": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1709",
-    "editors": [
-      "Klaus Rettinghaus"
-    ]
+    "page": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1709"
   }
 }

@@ -3,15 +3,34 @@
   "composer": "johannes-brahms",
   "opus": "Op. 7 No. 5",
   "key": "D minor",
-  "tuning": "Standard",
   "original": "Die Trauernde",
   "demand": {
     "level": 6.2,
     "grade": 5.8,
     "ceiling": 4
   },
+  "tuning": {
+    "name": "Standard",
+    "strings": [
+      "E2",
+      "A2",
+      "D3",
+      "G3",
+      "B3",
+      "E4"
+    ]
+  },
+  "owner": {
+    "score": [
+      "fredipi"
+    ],
+    "arrangement": [
+      "Brandon Weaver"
+    ]
+  },
   "source": {
     "id": "openscore",
-    "license": "CC0"
+    "license": "CC0",
+    "page": "https://github.com/OpenScore/Lieder/tree/main/scores/Brahms%2C_Johannes/6_Songs%2C_Op.7/5_Die_Trauernde"
   }
 }

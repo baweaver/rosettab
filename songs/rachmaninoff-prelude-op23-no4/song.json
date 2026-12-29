@@ -3,18 +3,33 @@
   "composer": "sergei-rachmaninoff",
   "opus": "Op. 23 No. 4",
   "key": "D major",
-  "tuning": "Drop D",
   "demand": {
     "level": 10,
     "grade": 8.7,
     "ceiling": 5.5
   },
+  "tuning": {
+    "name": "Drop D",
+    "strings": [
+      "D2",
+      "A2",
+      "D3",
+      "G3",
+      "B3",
+      "E4"
+    ]
+  },
+  "owner": {
+    "score": [
+      "Abel Cheung"
+    ],
+    "arrangement": [
+      "Brandon Weaver"
+    ]
+  },
   "source": {
     "id": "mutopia",
     "license": "CC BY-SA 4.0",
-    "page": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1993",
-    "editors": [
-      "Abel Cheung"
-    ]
+    "page": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1993"
   }
 }

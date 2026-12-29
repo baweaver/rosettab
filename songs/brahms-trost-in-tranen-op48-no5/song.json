@@ -3,15 +3,36 @@
   "composer": "johannes-brahms",
   "opus": "Op. 48 No. 5",
   "key": "E major",
-  "tuning": "Standard",
   "original": "Trost in Tränen",
   "demand": {
     "level": 8.1,
     "grade": 7.2,
     "ceiling": 5.1
   },
+  "tuning": {
+    "name": "Standard",
+    "strings": [
+      "E2",
+      "A2",
+      "D3",
+      "G3",
+      "B3",
+      "E4"
+    ]
+  },
+  "owner": {
+    "score": [
+      "Mark Gotham",
+      "Peter Jonas",
+      "the OpenScore volunteers"
+    ],
+    "arrangement": [
+      "Brandon Weaver"
+    ]
+  },
   "source": {
     "id": "openscore",
-    "license": "CC0"
+    "license": "CC0",
+    "page": "https://github.com/OpenScore/Lieder/tree/main/scores/Brahms%2C_Johannes/7_Lieder%2C_Op.48/5_Trost_in_Tr%C3%A4nen"
   }
 }

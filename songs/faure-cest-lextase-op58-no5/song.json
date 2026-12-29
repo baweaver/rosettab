@@ -3,14 +3,33 @@
   "composer": "gabriel-faure",
   "opus": "Op. 58 No. 5",
   "key": "A major",
-  "tuning": "Standard",
   "demand": {
     "level": 10.1,
     "grade": 8.8,
     "ceiling": 5.6
   },
+  "tuning": {
+    "name": "Standard",
+    "strings": [
+      "E2",
+      "A2",
+      "D3",
+      "G3",
+      "B3",
+      "E4"
+    ]
+  },
+  "owner": {
+    "score": [
+      "Vinckenbosch"
+    ],
+    "arrangement": [
+      "Brandon Weaver"
+    ]
+  },
   "source": {
     "id": "openscore",
-    "license": "CC0"
+    "license": "CC0",
+    "page": "https://github.com/OpenScore/Lieder/tree/main/scores/Faur%C3%A9%2C_Gabriel/Cinq_M%C3%A9lodies%2C_Op.58/5_C%E2%80%99est_l%E2%80%99extase"
   }
 }

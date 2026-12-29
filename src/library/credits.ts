@@ -21,9 +21,9 @@ export const creditLines = (piece: Piece, composer: string): string[] => {
   const { source } = piece;
   if (piece.use === 'personal') return [`${fullTitle(piece)}, by ${composer}.`, `${source.license}. Only for you: please don’t pass it on.`];
   return [
-    `${fullTitle(piece)}, by ${composer}. Arranged for guitar by ${ARRANGER} with Mertz (${MERTZ}).`,
+    `${fullTitle(piece)}, by ${composer}. Arranged for guitar by ${people(source.arranger)} with Mertz (${MERTZ}).`,
     `Arrangement: ${licensed(source.arrangement)}`,
-    `Score: ${people(source.editors || [])}, ${source.name}, ${source.page || source.url}`,
+    `Score: ${people(source.owner)}, ${source.name}, ${source.page || source.url}`,
     `Score license: ${licensed(source.license)}`,
     `Changes: ${CHANGES}`,
   ];

@@ -3,15 +3,34 @@
   "composer": "franz-schubert",
   "opus": "D. 774",
   "key": "A major",
-  "tuning": "Standard",
   "original": "Auf dem Wasser zu singen",
   "demand": {
     "level": 9.3,
     "grade": 8.2,
     "ceiling": 5.4
   },
+  "tuning": {
+    "name": "Standard",
+    "strings": [
+      "E2",
+      "A2",
+      "D3",
+      "G3",
+      "B3",
+      "E4"
+    ]
+  },
+  "owner": {
+    "score": [
+      "a MuseScore user whom PDMX doesn’t name"
+    ],
+    "arrangement": [
+      "Brandon Weaver"
+    ]
+  },
   "source": {
     "id": "pdmx",
-    "license": "CC0"
+    "license": "CC0",
+    "page": "https://musescore.com/score/5054181"
   }
 }

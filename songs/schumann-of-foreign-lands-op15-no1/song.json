@@ -3,18 +3,33 @@
   "composer": "robert-schumann",
   "opus": "Op. 15 No. 1",
   "key": "D major",
-  "tuning": "Drop D",
   "demand": {
     "level": 5.9,
     "grade": 5.5,
     "ceiling": 4
   },
+  "tuning": {
+    "name": "Drop D",
+    "strings": [
+      "D2",
+      "A2",
+      "D3",
+      "G3",
+      "B3",
+      "E4"
+    ]
+  },
+  "owner": {
+    "score": [
+      "Ying-Chun Liu"
+    ],
+    "arrangement": [
+      "Brandon Weaver"
+    ]
+  },
   "source": {
     "id": "mutopia",
     "license": "public domain",
-    "page": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=354",
-    "editors": [
-      "Ying-Chun Liu"
-    ]
+    "page": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=354"
   }
 }

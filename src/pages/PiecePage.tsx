@@ -1,6 +1,6 @@
 import React, { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import { Link, useParams, useSearchParams } from 'react-router-dom';
-import { ARRANGER, creditLines, MERTZ, people } from '../library/credits';
+import { creditLines, MERTZ, people } from '../library/credits';
 import { composerOf, duration, fileUrl, gradeName, loadIndex, loadTab, reasonFor, strainName, USES } from '../library/library';
 import { textTab } from '../library/text';
 import { Player, secondsAt } from '../library/player';
@@ -248,7 +248,7 @@ const PiecePage: React.FC = () => {
             ['Exam grade', gradeName(version.grade), 'About which ABRSM guitar grade it matches. Mostly how many different notes there are to learn.'],
             ['Physical effort', strainName(version.difficulty), `${version.difficulty.toFixed(1)} of 10: stretches, barres, jumps between chords, and speed.`],
             ['Key', piece.key, ''],
-            ['Tuning', piece.tuning, ''],
+            ['Tuning', piece.tuning.name, `${piece.tuning.strings.join(' ')}, from the lowest string to the highest`],
             ['Length', duration(total || piece.seconds), ''],
           ].map(([name, value, about]) => (
             <div key={name} title={about || undefined}>
@@ -437,14 +437,14 @@ const PiecePage: React.FC = () => {
             ) : (
               <>
                 <p>
-                  Arranged by {ARRANGER} with{' '}
+                  Arranged by {people(piece.source.arranger)} with{' '}
                   <a href={MERTZ} className="underline">
                     Mertz
                   </a>
                   . This tab is <License name={piece.source.arrangement} />. {USES[piece.use].about}
                 </p>
                 <p className="mt-1">
-                  From the score by {people(piece.source.editors || [])} (
+                  From the score by {people(piece.source.owner)} (
                   <a href={piece.source.page || piece.source.url} className="underline">
                     {piece.source.name}
                   </a>

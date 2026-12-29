@@ -6,18 +6,23 @@
 //
 import { copyFileSync, existsSync, mkdirSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
-import type { LibraryIndex, Piece, Version } from '../src/library/types.ts';
+import type { LibraryIndex, Piece, TabData, Version } from '../src/library/types.ts';
+import { ARRANGER } from '../src/library/credits.ts';
 import { licenseOf } from '../src/library/licenses.ts';
+import { tuningOf } from '../src/library/tuning.ts';
 import { isWithdrawn, readJson, SONGS, type People, type SongFacts, type Sources, type Withdrawal } from './catalog.ts';
 
-type Credit = Omit<SongFacts['source'], 'id' | 'license'> & { source: string; license?: string };
+type Credit = Omit<SongFacts['source'], 'id'> & { source: string; owner?: string[] };
+
+// PDMX has the number of each score on MuseScore, but not the name of whoever uploaded it.
+const UNNAMED = ['a MuseScore user whom PDMX doesn’t name'];
+const YOU = ['Only for you'];
 
 // Past the end of Grade 8, where the exams stop.
 const HARDEST = 8.5;
 const DUET = ['duet-1', 'duet-2'];
 const WITH_OTHERS = ['practice', ...DUET];
 const OWN = 'private';
-const SOURCES_BY_NAME: Record<string, string> = { 'OpenScore Lieder': 'openscore', PDMX: 'pdmx' };
 
 const [from] = process.argv.slice(2);
 if (!from) throw new Error('Say where the library is: npm run import -- ~/dev/mertz/tmp/site/library');
@@ -30,12 +35,16 @@ const keeping = join(OWN, 'keep-private.txt');
 const kept = existsSync(keeping) ? readFileSync(keeping, 'utf8').split('\n').filter(Boolean) : [];
 
 const factsOf = (piece: Piece): SongFacts => {
-  const { slug, measures, seconds, versions, use, source, ...facts } = piece;
-  if (use === 'personal') return { ...facts, source: { name: source.name, license: source.license } };
-
-  const { source: named, license, ...credit } = credits[slug] || { source: SOURCES_BY_NAME[source.name] };
-  if (!sources[named]) throw new Error(`${slug} is from ${source.name}, which isn’t in sources.json`);
-  return { ...facts, source: { id: named, license: license || source.license, ...credit } };
+  const { slug, measures, seconds, versions, use, source, tuning, ...facts } = piece;
+  const tab = readJson<TabData>(join(from, (versions.find((one) => one.id === 'main') || versions[0]).data));
+  const known = { ...facts, tuning: tuningOf(tab) };
+  if (use === 'personal') {
+    return { ...known, owner: { score: YOU, arrangement: YOU }, source: { name: source.name, license: source.license } };
+  }
+  const credit = credits[slug];
+  if (!credit) throw new Error(`${slug} is from ${source.name}, and credits.json doesn’t say whose score it is`);
+  const { source: id, owner, ...origin } = credit;
+  return { ...known, owner: { score: owner || UNNAMED, arrangement: [ARRANGER] }, source: { id, ...origin } };
 };
 
 // The versions that people can play. Practice goes with the main one, and a duet needs both players.
@@ -70,7 +79,7 @@ index.pieces.forEach((piece) => {
   const facts = factsOf(piece);
   if (!licenseOf(facts.source.license)) throw new Error(`${piece.slug}: “${facts.source.license}” isn’t a license for a public page`);
   const versions = playable(piece);
-  if (isWithdrawn({ slug: piece.slug, source: facts.source }, sources, withdrawn)) count.gone += 1;
+  if (isWithdrawn({ slug: piece.slug, source: { ...facts.source, owner: facts.owner.score } }, sources, withdrawn)) count.gone += 1;
   else if (versions.every((one) => WITH_OTHERS.includes(one.id))) count.hard += 1;
   else {
     write(SONGS, piece, versions);

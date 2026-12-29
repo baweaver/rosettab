@@ -3,11 +3,33 @@
   "composer": "edvard-grieg",
   "opus": "Op. 65 No. 5",
   "key": "E minor",
-  "tuning": "Standard",
   "demand": {
     "level": 8.5,
     "grade": 7.5,
     "ceiling": 5.2
+  },
+  "tuning": {
+    "name": "Standard",
+    "strings": [
+      "E2",
+      "A2",
+      "D3",
+      "G3",
+      "B3",
+      "E4"
+    ]
+  },
+  "owner": {
+    "score": [
+      "Johannes Hentschel",
+      "Yannis Rammos",
+      "Markus Neuwirth",
+      "Fabian C. Moss",
+      "Martin Rohrmeier"
+    ],
+    "arrangement": [
+      "Brandon Weaver"
+    ]
   },
   "source": {
     "id": "dcml-grieg_lyric_pieces",

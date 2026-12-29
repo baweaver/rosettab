@@ -3,15 +3,34 @@
   "composer": "franz-schubert",
   "opus": "D. 911 No. 1",
   "key": "D minor",
-  "tuning": "Drop D",
   "original": "Gute Nacht",
   "demand": {
     "level": 9.8,
     "grade": 8.6,
     "ceiling": 5.5
   },
+  "tuning": {
+    "name": "Drop D",
+    "strings": [
+      "D2",
+      "A2",
+      "D3",
+      "G3",
+      "B3",
+      "E4"
+    ]
+  },
+  "owner": {
+    "score": [
+      "a MuseScore user whom PDMX doesn’t name"
+    ],
+    "arrangement": [
+      "Brandon Weaver"
+    ]
+  },
   "source": {
     "id": "pdmx",
-    "license": "CC0"
+    "license": "public domain",
+    "page": "https://musescore.com/score/1015651"
   }
 }

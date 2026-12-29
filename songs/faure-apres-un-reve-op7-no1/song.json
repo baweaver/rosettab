@@ -3,14 +3,33 @@
   "composer": "gabriel-faure",
   "opus": "Op. 7 No. 1",
   "key": "E minor",
-  "tuning": "Standard",
   "demand": {
     "level": 9.5,
     "grade": 8.3,
     "ceiling": 5.4
   },
+  "tuning": {
+    "name": "Standard",
+    "strings": [
+      "E2",
+      "A2",
+      "D3",
+      "G3",
+      "B3",
+      "E4"
+    ]
+  },
+  "owner": {
+    "score": [
+      "ashmoggs"
+    ],
+    "arrangement": [
+      "Brandon Weaver"
+    ]
+  },
   "source": {
     "id": "openscore",
-    "license": "CC0"
+    "license": "CC0",
+    "page": "https://github.com/OpenScore/Lieder/tree/main/scores/Faur%C3%A9%2C_Gabriel/3_Songs%2C_Op.7/1_Apr%C3%A8s_un_r%C3%AAve"
   }
 }

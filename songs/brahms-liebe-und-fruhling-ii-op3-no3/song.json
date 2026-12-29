@@ -3,15 +3,34 @@
   "composer": "johannes-brahms",
   "opus": "Op. 3 No. 3",
   "key": "A major",
-  "tuning": "Standard",
   "original": "Liebe und Frühling II",
   "demand": {
     "level": 8.6,
     "grade": 7.7,
     "ceiling": 5.2
   },
+  "tuning": {
+    "name": "Standard",
+    "strings": [
+      "E2",
+      "A2",
+      "D3",
+      "G3",
+      "B3",
+      "E4"
+    ]
+  },
+  "owner": {
+    "score": [
+      "mike320"
+    ],
+    "arrangement": [
+      "Brandon Weaver"
+    ]
+  },
   "source": {
     "id": "openscore",
-    "license": "CC0"
+    "license": "CC0",
+    "page": "https://github.com/OpenScore/Lieder/tree/main/scores/Brahms%2C_Johannes/6_Songs%2C_Op.3/3_Liebe_und_Fr%C3%BChling_II"
   }
 }

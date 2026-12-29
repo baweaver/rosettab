@@ -1,6 +1,8 @@
 // What the site knows: an index of every piece, which scripts/catalog.ts works out from songs/, and the
 // tabs that Mertz wrote.
 
+import type { Tuning } from './tuning.ts';
+
 export interface Version {
   id: string;
   label: string;
@@ -22,7 +24,7 @@ export interface Piece {
   composer: string;
   opus?: string;
   key: string;
-  tuning: string;
+  tuning: Tuning;
   // Something a player should know, such as where the frets come from.
   note?: string;
   measures: number;
@@ -42,7 +44,9 @@ export interface Source {
   url?: string;
   // The score itself, if it has a page of its own.
   page?: string;
-  editors?: string[];
+  // Who made the score, and who made the tab.
+  owner: string[];
+  arranger: string[];
   // The copy on another site that the score was made from.
   typed_from?: string;
   license: string;

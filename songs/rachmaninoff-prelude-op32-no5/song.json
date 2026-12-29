@@ -3,11 +3,33 @@
   "composer": "sergei-rachmaninoff",
   "opus": "Op. 32 No. 5",
   "key": "G major",
-  "tuning": "Drop D",
   "demand": {
     "level": 9,
     "grade": 8,
     "ceiling": 5.3
+  },
+  "tuning": {
+    "name": "Drop D",
+    "strings": [
+      "D2",
+      "A2",
+      "D3",
+      "G3",
+      "B3",
+      "E4"
+    ]
+  },
+  "owner": {
+    "score": [
+      "Francesco Foscarin",
+      "Andrew McLeod",
+      "Philippe Rigaux",
+      "Florent Jacquemard",
+      "Masahiko Sakai"
+    ],
+    "arrangement": [
+      "Brandon Weaver"
+    ]
   },
   "source": {
     "id": "asap",

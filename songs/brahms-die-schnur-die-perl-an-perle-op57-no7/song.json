@@ -3,15 +3,34 @@
   "composer": "johannes-brahms",
   "opus": "Op. 57 No. 7",
   "key": "A major",
-  "tuning": "Standard",
   "original": "Die Schnur, die Perl an Perle",
   "demand": {
     "level": 9.6,
     "grade": 8.4,
     "ceiling": 5.4
   },
+  "tuning": {
+    "name": "Standard",
+    "strings": [
+      "E2",
+      "A2",
+      "D3",
+      "G3",
+      "B3",
+      "E4"
+    ]
+  },
+  "owner": {
+    "score": [
+      "Eloge"
+    ],
+    "arrangement": [
+      "Brandon Weaver"
+    ]
+  },
   "source": {
     "id": "openscore",
-    "license": "CC0"
+    "license": "CC0",
+    "page": "https://github.com/OpenScore/Lieder/tree/main/scores/Brahms%2C_Johannes/8_Lieder_und_Ges%C3%A4nge%2C_Op.57/7_Die_Schnur%2C_die_Perl_an_Perle"
   }
 }

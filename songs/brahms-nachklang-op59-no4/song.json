@@ -3,15 +3,34 @@
   "composer": "johannes-brahms",
   "opus": "Op. 59 No. 4",
   "key": "G minor",
-  "tuning": "Standard",
   "original": "Nachklang",
   "demand": {
     "level": 8,
     "grade": 7.2,
     "ceiling": 5.1
   },
+  "tuning": {
+    "name": "Standard",
+    "strings": [
+      "E2",
+      "A2",
+      "D3",
+      "G3",
+      "B3",
+      "E4"
+    ]
+  },
+  "owner": {
+    "score": [
+      "pental"
+    ],
+    "arrangement": [
+      "Brandon Weaver"
+    ]
+  },
   "source": {
     "id": "openscore",
-    "license": "CC0"
+    "license": "CC0",
+    "page": "https://github.com/OpenScore/Lieder/tree/main/scores/Brahms%2C_Johannes/8_Lieder_und_Ges%C3%A4nge%2C_Op.59/4_Nachklang"
   }
 }

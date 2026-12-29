@@ -3,15 +3,34 @@
   "composer": "johannes-brahms",
   "opus": "Op. 48 No. 1",
   "key": "A minor",
-  "tuning": "Standard",
   "original": "Der Gang zum Liebchen",
   "demand": {
     "level": 7.8,
     "grade": 7,
     "ceiling": 5
   },
+  "tuning": {
+    "name": "Standard",
+    "strings": [
+      "E2",
+      "A2",
+      "D3",
+      "G3",
+      "B3",
+      "E4"
+    ]
+  },
+  "owner": {
+    "score": [
+      "Vinckenbosch"
+    ],
+    "arrangement": [
+      "Brandon Weaver"
+    ]
+  },
   "source": {
     "id": "openscore",
-    "license": "CC0"
+    "license": "CC0",
+    "page": "https://github.com/OpenScore/Lieder/tree/main/scores/Brahms%2C_Johannes/7_Lieder%2C_Op.48/1_Der_Gang_zum_Liebchen"
   }
 }

@@ -3,15 +3,34 @@
   "composer": "franz-schubert",
   "opus": "D. 911 No. 24",
   "key": "D minor",
-  "tuning": "Drop D",
   "original": "Der Leiermann",
   "demand": {
     "level": 6.9,
     "grade": 6.3,
     "ceiling": 4.2
   },
+  "tuning": {
+    "name": "Drop D",
+    "strings": [
+      "D2",
+      "A2",
+      "D3",
+      "G3",
+      "B3",
+      "E4"
+    ]
+  },
+  "owner": {
+    "score": [
+      "a MuseScore user whom PDMX doesn’t name"
+    ],
+    "arrangement": [
+      "Brandon Weaver"
+    ]
+  },
   "source": {
     "id": "pdmx",
-    "license": "CC0"
+    "license": "CC0",
+    "page": "https://musescore.com/score/5981232"
   }
 }

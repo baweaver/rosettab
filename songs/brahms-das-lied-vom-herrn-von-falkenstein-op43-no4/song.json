@@ -3,15 +3,36 @@
   "composer": "johannes-brahms",
   "opus": "Op. 43 No. 4",
   "key": "D minor",
-  "tuning": "Standard",
   "original": "Das Lied vom Herrn von Falkenstein",
   "demand": {
     "level": 9.1,
     "grade": 8,
     "ceiling": 5.3
   },
+  "tuning": {
+    "name": "Standard",
+    "strings": [
+      "E2",
+      "A2",
+      "D3",
+      "G3",
+      "B3",
+      "E4"
+    ]
+  },
+  "owner": {
+    "score": [
+      "Mark Gotham",
+      "Peter Jonas",
+      "the OpenScore volunteers"
+    ],
+    "arrangement": [
+      "Brandon Weaver"
+    ]
+  },
   "source": {
     "id": "openscore",
-    "license": "CC0"
+    "license": "CC0",
+    "page": "https://github.com/OpenScore/Lieder/tree/main/scores/Brahms%2C_Johannes/4_Songs%2C_Op.43/4_Das_Lied_vom_Herrn_von_Falkenstein"
   }
 }

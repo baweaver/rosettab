@@ -3,14 +3,33 @@
   "composer": "gabriel-faure",
   "opus": "Op. 51 No. 3",
   "key": "A minor",
-  "tuning": "Standard",
   "demand": {
     "level": 8.9,
     "grade": 7.9,
     "ceiling": 5.3
   },
+  "tuning": {
+    "name": "Standard",
+    "strings": [
+      "E2",
+      "A2",
+      "D3",
+      "G3",
+      "B3",
+      "E4"
+    ]
+  },
+  "owner": {
+    "score": [
+      "pental"
+    ],
+    "arrangement": [
+      "Brandon Weaver"
+    ]
+  },
   "source": {
     "id": "openscore",
-    "license": "CC0"
+    "license": "CC0",
+    "page": "https://github.com/OpenScore/Lieder/tree/main/scores/Faur%C3%A9%2C_Gabriel/4_Songs%2C_Op.51/3_Spleen"
   }
 }

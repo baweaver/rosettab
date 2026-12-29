@@ -3,14 +3,33 @@
   "composer": "franz-schubert",
   "opus": "D. 957 No. 4",
   "key": "A minor",
-  "tuning": "Standard",
   "demand": {
     "level": 9.5,
     "grade": 8.3,
     "ceiling": 5.4
   },
+  "tuning": {
+    "name": "Standard",
+    "strings": [
+      "E2",
+      "A2",
+      "D3",
+      "G3",
+      "B3",
+      "E4"
+    ]
+  },
+  "owner": {
+    "score": [
+      "a MuseScore user whom PDMX doesn’t name"
+    ],
+    "arrangement": [
+      "Brandon Weaver"
+    ]
+  },
   "source": {
     "id": "pdmx",
-    "license": "CC0"
+    "license": "public domain",
+    "page": "https://musescore.com/score/2926641"
   }
 }

@@ -3,15 +3,36 @@
   "composer": "johannes-brahms",
   "opus": "Op. 63 No. 4",
   "key": "A major",
-  "tuning": "Standard",
   "original": "An die Tauben",
   "demand": {
     "level": 9.6,
     "grade": 8.4,
     "ceiling": 5.4
   },
+  "tuning": {
+    "name": "Standard",
+    "strings": [
+      "E2",
+      "A2",
+      "D3",
+      "G3",
+      "B3",
+      "E4"
+    ]
+  },
+  "owner": {
+    "score": [
+      "Mark Gotham",
+      "Peter Jonas",
+      "the OpenScore volunteers"
+    ],
+    "arrangement": [
+      "Brandon Weaver"
+    ]
+  },
   "source": {
     "id": "openscore",
-    "license": "CC0"
+    "license": "CC0",
+    "page": "https://github.com/OpenScore/Lieder/tree/main/scores/Brahms%2C_Johannes/9_Lieder_und_Ges%C3%A4nge%2C_Op.63/4_An_die_Tauben"
   }
 }

@@ -3,15 +3,34 @@
   "composer": "johannes-brahms",
   "opus": "Op. 22 No. 1",
   "key": "D major",
-  "tuning": "Standard",
   "original": "Der englische Gruss",
   "demand": {
     "level": 7.6,
     "grade": 6.8,
     "ceiling": 5
   },
+  "tuning": {
+    "name": "Standard",
+    "strings": [
+      "E2",
+      "A2",
+      "D3",
+      "G3",
+      "B3",
+      "E4"
+    ]
+  },
+  "owner": {
+    "score": [
+      "DanielR"
+    ],
+    "arrangement": [
+      "Brandon Weaver"
+    ]
+  },
   "source": {
     "id": "openscore",
-    "license": "CC0"
+    "license": "CC0",
+    "page": "https://github.com/OpenScore/Lieder"
   }
 }

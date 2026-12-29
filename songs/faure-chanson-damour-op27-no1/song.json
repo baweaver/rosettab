@@ -3,14 +3,35 @@
   "composer": "gabriel-faure",
   "opus": "Op. 27 No. 1",
   "key": "A major",
-  "tuning": "Standard",
   "demand": {
     "level": 7.7,
     "grade": 6.9,
     "ceiling": 5
   },
+  "tuning": {
+    "name": "Standard",
+    "strings": [
+      "E2",
+      "A2",
+      "D3",
+      "G3",
+      "B3",
+      "E4"
+    ]
+  },
+  "owner": {
+    "score": [
+      "Mark Gotham",
+      "Peter Jonas",
+      "the OpenScore volunteers"
+    ],
+    "arrangement": [
+      "Brandon Weaver"
+    ]
+  },
   "source": {
     "id": "openscore",
-    "license": "CC0"
+    "license": "CC0",
+    "page": "https://github.com/OpenScore/Lieder"
   }
 }

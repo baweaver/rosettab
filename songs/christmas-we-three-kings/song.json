@@ -2,14 +2,33 @@
   "title": "We Three Kings",
   "composer": "john-henry-hopkins-jr",
   "key": "G major",
-  "tuning": "Standard",
   "demand": {
     "level": 5.7,
     "grade": 5.4,
     "ceiling": 4
   },
+  "tuning": {
+    "name": "Standard",
+    "strings": [
+      "E2",
+      "A2",
+      "D3",
+      "G3",
+      "B3",
+      "E4"
+    ]
+  },
+  "owner": {
+    "score": [
+      "a MuseScore user whom PDMX doesn’t name"
+    ],
+    "arrangement": [
+      "Brandon Weaver"
+    ]
+  },
   "source": {
     "id": "pdmx",
-    "license": "CC0"
+    "license": "CC0",
+    "page": "https://musescore.com/score/5742350"
   }
 }

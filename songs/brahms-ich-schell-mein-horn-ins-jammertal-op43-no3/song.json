@@ -3,15 +3,36 @@
   "composer": "johannes-brahms",
   "opus": "Op. 43 No. 3",
   "key": "D major",
-  "tuning": "Standard",
   "original": "Ich schell mein Horn ins Jammertal",
   "demand": {
     "level": 6.1,
     "grade": 5.7,
     "ceiling": 4
   },
+  "tuning": {
+    "name": "Standard",
+    "strings": [
+      "E2",
+      "A2",
+      "D3",
+      "G3",
+      "B3",
+      "E4"
+    ]
+  },
+  "owner": {
+    "score": [
+      "Mark Gotham",
+      "Peter Jonas",
+      "the OpenScore volunteers"
+    ],
+    "arrangement": [
+      "Brandon Weaver"
+    ]
+  },
   "source": {
     "id": "openscore",
-    "license": "CC0"
+    "license": "CC0",
+    "page": "https://github.com/OpenScore/Lieder/tree/main/scores/Brahms%2C_Johannes/4_Songs%2C_Op.43/3_Ich_schell_mein_Horn_ins_Jammertal"
   }
 }
