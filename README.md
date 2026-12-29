@@ -57,13 +57,23 @@ Put them in a folder called `private/`, either as song folders like the ones abo
 
 ## Take songs down
 
-If somebody doesn't want their scores here, one command takes down everything that came from them. It works for a source in `sources.json`, for the name of an editor and for a single song:
+If somebody doesn't want their scores here, one command takes down everything that came from them. It takes a `source` in [sources.json](sources.json), an `editor`, a `site` or a single `piece`:
 
 ```bash
-npm run withdraw -- mutopia
+npm run withdraw -- source mutopia
 ```
 
-Add `--dry-run` to see what would go. Later imports leave those songs out too. `sources.json` also has where to reach each source and whether they said yes.
+Add `--dry-run` to see what would go. What was withdrawn stays out of later imports, and a site can be blocked before anything came from it. `sources.json` also has where to reach each source and whether they said yes.
+
+## Skills for Claude Code
+
+[.claude/skills](.claude/skills) has step by step guides, which [Claude Code](https://claude.com/claude-code) picks up by itself and people can read too:
+
+- [Index a tab site](.claude/skills/index-a-tab-site/SKILL.md): what a site has that could be here, and whom to ask
+- [Ask for permission](.claude/skills/ask-for-permission/SKILL.md), and record the answer
+- [Add songs](.claude/skills/add-songs/SKILL.md)
+- [Remove songs](.claude/skills/remove-songs/SKILL.md)
+- [Block a source](.claude/skills/block-a-source/SKILL.md), or allow it again
 
 ## Licenses
 

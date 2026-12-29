@@ -57,6 +57,8 @@ test('takes down a source, an editor or a piece', () => {
   const slugs = (withdrawn: Withdrawal[], from = sources) => read(folder, withdrawn, undefined, from).pieces.map((piece) => piece.slug);
   expect(slugs([{ editor: 'Klaus Rettinghaus', on: '' }])).toEqual(['two']);
   expect(slugs([{ piece: 'two', on: '' }])).toEqual(['one']);
+  expect(slugs([{ site: 'mutopiaproject.org', on: '' }])).toEqual(['two']);
+  expect(slugs([{ site: 'project.org', on: '' }])).toEqual(['one', 'two']);
   expect(slugs([], { ...sources, mutopia: { ...sources.mutopia, permission: 'withdrawn' } })).toEqual(['two']);
 });
 

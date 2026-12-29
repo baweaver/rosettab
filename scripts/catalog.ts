@@ -40,11 +40,14 @@ export interface SourceEntry {
 }
 export type Sources = Record<string, SourceEntry>;
 
-// One editor or one piece that has to go. A whole source says "withdrawn" in sources.json.
+// What has to stay out: everything by an editor, a piece, or all that came from a website. A whole source
+// says "withdrawn" in sources.json.
 export interface Withdrawal {
   editor?: string;
   piece?: string;
+  site?: string;
   on: string;
+  why?: string;
 }
 
 export const readJson = <T>(path: string, missing?: T): T => {
@@ -174,9 +177,25 @@ export interface People {
 const UNKNOWN: People = { composers: [], eras: [] };
 const YOU: LibraryComposer = { slug: 'your-own-songs', name: 'Your own songs', era: 'Your own', region: '' };
 
-export const isWithdrawn = (piece: Piece, sources: Sources, withdrawn: Withdrawal[]) =>
-  sources[piece.source.id || '']?.permission === 'withdrawn' ||
-  withdrawn.some((one) => one.piece === piece.slug || (one.editor && piece.source.editors?.includes(one.editor)));
+const hostOf = (url?: string) => (url && URL.canParse(url) ? new URL(url).hostname : '');
+
+const isFrom = (site: string, { url, page, typed_from }: { url?: string; page?: string; typed_from?: string }) =>
+  [url, page, typed_from].map(hostOf).some((host) => host === site || host.endsWith(`.${site}`));
+
+type Origin = Pick<SongFacts['source'], 'id' | 'editors' | 'page' | 'typed_from'>;
+
+export const isWithdrawn = ({ slug, source }: { slug: string; source: Origin }, sources: Sources, withdrawn: Withdrawal[]) => {
+  const known = sources[source.id || ''];
+  return (
+    known?.permission === 'withdrawn' ||
+    withdrawn.some(
+      (one) =>
+        one.piece === slug ||
+        (one.editor && source.editors?.includes(one.editor)) ||
+        (one.site && isFrom(one.site, { url: known?.url, page: source.page, typed_from: source.typed_from }))
+    )
+  );
+};
 
 export const filesOf = (piece: Piece) => piece.versions.flatMap((one) => [one.data, ...Object.values(one.files)]);
 

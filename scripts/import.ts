@@ -8,7 +8,7 @@ import { copyFileSync, existsSync, mkdirSync, readFileSync, rmSync, writeFileSyn
 import { join } from 'node:path';
 import type { LibraryIndex, Piece, Version } from '../src/library/types.ts';
 import { licenseOf } from '../src/library/licenses.ts';
-import { readJson, SONGS, type People, type SongFacts, type Sources, type Withdrawal } from './catalog.ts';
+import { isWithdrawn, readJson, SONGS, type People, type SongFacts, type Sources, type Withdrawal } from './catalog.ts';
 
 type Credit = Omit<SongFacts['source'], 'id' | 'license'> & { source: string; license?: string };
 
@@ -44,10 +44,6 @@ const playable = ({ versions }: Piece): Version[] => {
   return versions.filter(({ id }) => (id === 'practice' ? fits('main') : DUET.includes(id) ? DUET.every(fits) : fits(id)));
 };
 
-const isGone = (piece: Piece, facts: SongFacts) =>
-  sources[facts.source.id || '']?.permission === 'withdrawn' ||
-  withdrawn.some((one) => one.piece === piece.slug || (one.editor && facts.source.editors?.includes(one.editor)));
-
 const write = (folder: string, piece: Piece, versions: Version[]) => {
   const target = join(folder, piece.slug);
   rmSync(target, { recursive: true, force: true });
@@ -74,7 +70,7 @@ index.pieces.forEach((piece) => {
   const facts = factsOf(piece);
   if (!licenseOf(facts.source.license)) throw new Error(`${piece.slug}: “${facts.source.license}” isn’t a license for a public page`);
   const versions = playable(piece);
-  if (isGone(piece, facts)) count.gone += 1;
+  if (isWithdrawn({ slug: piece.slug, source: facts.source }, sources, withdrawn)) count.gone += 1;
   else if (versions.every((one) => WITH_OTHERS.includes(one.id))) count.hard += 1;
   else {
     write(SONGS, piece, versions);
