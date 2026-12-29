@@ -1,9 +1,9 @@
 {
-  "title": "Brahms’ Lullaby",
+  "title": "Wiegenlied",
   "composer": "johannes-brahms",
   "opus": "Op. 49 No. 4",
   "key": "A major",
-  "original": "Wiegenlied",
+  "translation": "Brahms’ Lullaby",
   "demand": {
     "level": 6.3,
     "grade": 5.8,

@@ -1,9 +1,9 @@
 {
-  "title": "Echoes",
+  "title": "Anklänge",
   "composer": "johannes-brahms",
   "opus": "Op. 7 No. 3",
   "key": "A minor",
-  "original": "Anklänge",
+  "translation": "Echoes",
   "demand": {
     "level": 7.8,
     "grade": 7,

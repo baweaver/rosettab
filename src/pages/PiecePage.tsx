@@ -224,7 +224,7 @@ const PiecePage: React.FC = () => {
               {composer?.name}
             </Link>
             {piece.opus && <span> · {piece.opus}</span>}
-            {piece.original && <i> · {piece.original}</i>} <UseBadge use={piece.use} />
+            {piece.translation && <i> · {piece.translation}</i>} <UseBadge use={piece.use} />
             {tab?.insights && version.id !== 'practice' && (
               <button
                 onClick={() => document.getElementById('insights')?.scrollIntoView({ behavior: 'smooth' })}

@@ -121,7 +121,7 @@ const LibraryPage: React.FC = () => {
           type="search"
           value={search}
           onChange={(event) => change('search', event.target.value)}
-          placeholder="Title, composer or opus"
+          placeholder="Title, translation or composer"
           aria-label="Search the library"
           className="flex-1 min-w-[14rem] px-4 py-2 rounded-md border border-gray-300 dark:border-gray-600 bg-white dark:bg-gray-800 text-gray-900 dark:text-white"
         />
@@ -223,7 +223,7 @@ const LibraryPage: React.FC = () => {
                     <span className="block text-sm text-gray-500 dark:text-gray-400">
                       {composerOf(library, piece)?.name}
                       {piece.opus && `, ${piece.opus}`}
-                      {piece.original && <i> · {piece.original}</i>} {piece.use !== 'any' && <UseBadge use={piece.use} />}
+                      {piece.translation && <i> · {piece.translation}</i>} {piece.use !== 'any' && <UseBadge use={piece.use} />}
                     </span>
                   </span>
                   <span className="hidden lg:block text-xs text-gray-500 dark:text-gray-400">{needs.join(' · ')}</span>

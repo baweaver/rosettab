@@ -1,9 +1,9 @@
 {
-  "title": "Sunday",
+  "title": "Sonntag",
   "composer": "johannes-brahms",
   "opus": "Op. 47 No. 3",
   "key": "A major",
-  "original": "Sonntag",
+  "translation": "Sunday",
   "demand": {
     "level": 7.4,
     "grade": 6.7,

@@ -1,9 +1,9 @@
 {
-  "title": "Hungarian Song",
+  "title": "Magyarisch",
   "composer": "johannes-brahms",
   "opus": "Op. 46 No. 2",
   "key": "G major",
-  "original": "Magyarisch",
+  "translation": "Hungarian Song",
   "demand": {
     "level": 8.5,
     "grade": 7.6,

@@ -1,9 +1,9 @@
 {
-  "title": "The Angel’s Greeting",
+  "title": "Der englische Gruss",
   "composer": "johannes-brahms",
   "opus": "Op. 22 No. 1",
   "key": "D major",
-  "original": "Der englische Gruss",
+  "translation": "The Angel’s Greeting",
   "demand": {
     "level": 7.6,
     "grade": 6.8,

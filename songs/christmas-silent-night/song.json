@@ -1,7 +1,8 @@
 {
-  "title": "Silent Night",
+  "title": "Stille Nacht",
   "composer": "franz-xaver-gruber",
   "key": "D major",
+  "translation": "Silent Night",
   "demand": {
     "level": 5.7,
     "grade": 5.4,

@@ -1,9 +1,9 @@
 {
-  "title": "A Sonnet",
+  "title": "Ein Sonett",
   "composer": "johannes-brahms",
   "opus": "Op. 14 No. 4",
   "key": "G major",
-  "original": "Ein Sonett",
+  "translation": "A Sonnet",
   "demand": {
     "level": 8.2,
     "grade": 7.3,

@@ -1,9 +1,9 @@
 {
-  "title": "Folk Song",
+  "title": "Volkslied",
   "composer": "johannes-brahms",
   "opus": "Op. 7 No. 4",
   "key": "G minor",
-  "original": "Volkslied",
+  "translation": "Folk Song",
   "demand": {
     "level": 7.2,
     "grade": 6.5,

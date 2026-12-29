@@ -1,8 +1,9 @@
 {
-  "title": "The Happy Farmer",
+  "title": "Fröhlicher Landmann",
   "composer": "robert-schumann",
   "opus": "Op. 68 No. 10",
   "key": "G major",
+  "translation": "The Happy Farmer",
   "demand": {
     "level": 7.3,
     "grade": 6.6,

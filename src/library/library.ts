@@ -47,7 +47,7 @@ export const composerOf = (library: LibraryIndex, piece: Piece): LibraryComposer
 
 // Letters without their accents, so that "Traumerei" finds "Träumerei".
 export const plain = (text: string) =>
-  text.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
+  text.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/ß/g, 'ss').replace(/[‘’]/g, "'");
 
 export const gradeName = (grade: number) => {
   if (grade < 8.5) return `Grade ${Math.max(1, Math.round(grade))}`;
@@ -88,6 +88,9 @@ export const USES = {
 export const duration = (seconds: number) =>
   `${Math.floor(seconds / 60)}:${String(Math.round(seconds % 60)).padStart(2, '0')}`;
 
+// German without its own letters: Erlkoenig for Erlkönig.
+const spelledOut = (text: string) => text.replace(/[äöüÄÖÜ]/g, (letter) => `${plain(letter)}e`);
+
 // What a search looks through.
 export const searchText = (piece: Piece, composer?: string) =>
-  plain([piece.title, piece.original, piece.opus, composer].filter(Boolean).join(' '));
+  plain([piece.title, spelledOut(piece.title), piece.translation, piece.opus, composer].filter(Boolean).join(' '));

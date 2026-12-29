@@ -22,7 +22,7 @@ export interface SongFacts {
   title: string;
   composer: string;
   opus?: string;
-  original?: string;
+  translation?: string;
   key?: string;
   // From the lowest string to the highest. The build checks it against the tabs.
   tuning?: Tuning;

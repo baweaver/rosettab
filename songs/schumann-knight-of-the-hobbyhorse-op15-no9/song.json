@@ -1,8 +1,9 @@
 {
-  "title": "Knight of the Hobbyhorse",
+  "title": "Ritter vom Steckenpferd",
   "composer": "robert-schumann",
   "opus": "Op. 15 No. 9",
   "key": "A major",
+  "translation": "Knight of the Hobbyhorse",
   "demand": {
     "level": 7,
     "grade": 6.4,

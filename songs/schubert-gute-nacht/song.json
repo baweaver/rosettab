@@ -1,9 +1,9 @@
 {
-  "title": "Good Night",
+  "title": "Gute Nacht",
   "composer": "franz-schubert",
   "opus": "D. 911 No. 1",
   "key": "D minor",
-  "original": "Gute Nacht",
+  "translation": "Good Night",
   "demand": {
     "level": 9.8,
     "grade": 8.6,

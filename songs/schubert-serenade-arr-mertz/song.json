@@ -1,8 +1,9 @@
 {
-  "title": "Serenade (arr. Mertz)",
+  "title": "Ständchen (arr. Mertz)",
   "composer": "franz-schubert",
   "opus": "D. 957 No. 4",
   "key": "A minor",
+  "translation": "Serenade",
   "demand": {
     "level": 9.5,
     "grade": 8.3,

@@ -1,9 +1,9 @@
 {
-  "title": "Rain Song",
+  "title": "Regenlied",
   "composer": "johannes-brahms",
   "opus": "Op. 59 No. 3",
   "key": "G minor",
-  "original": "Regenlied",
+  "translation": "Rain Song",
   "demand": {
     "level": 10,
     "grade": 8.8,

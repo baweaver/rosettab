@@ -1,8 +1,9 @@
 {
-  "title": "Pleading Child",
+  "title": "Bittendes Kind",
   "composer": "robert-schumann",
   "opus": "Op. 15 No. 4",
   "key": "A major",
+  "translation": "Pleading Child",
   "demand": {
     "level": 5.9,
     "grade": 5.6,

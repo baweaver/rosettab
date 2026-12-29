@@ -1,9 +1,9 @@
 {
-  "title": "Songs of Youth I",
+  "title": "Junge Lieder I",
   "composer": "johannes-brahms",
   "opus": "Op. 63 No. 5",
   "key": "G major",
-  "original": "Junge Lieder I",
+  "translation": "Songs of Youth I",
   "demand": {
     "level": 9,
     "grade": 8,

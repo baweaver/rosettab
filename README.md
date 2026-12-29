@@ -27,8 +27,8 @@ Each song has a folder in [songs](songs). To add one, make a folder with two fil
 
 ```json
 {
-  "title": "In the Silent Night",
-  "original": "In stiller Nacht",
+  "title": "In stiller Nacht",
+  "translation": "In the Silent Night",
   "composer": "johannes-brahms",
   "key": "G major",
   "tuning": {
@@ -47,6 +47,7 @@ Each song has a folder in [songs](songs). To add one, make a folder with two fil
 }
 ```
 
+- `title` is in the language of the piece. If that is German, `translation` has its English name. The site shows both, and a search finds either.
 - `tuning` has the strings from the lowest to the highest, and a `capo` if there is one.
 - `owner` names who made the score and who made the tab. With CC0 and the public domain, that is who gave it away.
 - `written_for_guitar` is `true` for music that a composer wrote for guitar, so that the credit doesn't call it an arrangement.

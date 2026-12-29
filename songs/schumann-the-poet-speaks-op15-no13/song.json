@@ -1,8 +1,9 @@
 {
-  "title": "The Poet Speaks",
+  "title": "Der Dichter spricht",
   "composer": "robert-schumann",
   "opus": "Op. 15 No. 13",
   "key": "A minor",
+  "translation": "The Poet Speaks",
   "demand": {
     "level": 6.5,
     "grade": 6,

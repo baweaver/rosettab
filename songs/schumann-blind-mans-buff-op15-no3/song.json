@@ -1,8 +1,9 @@
 {
-  "title": "Blind Man's Buff",
+  "title": "Hasche-Mann",
   "composer": "robert-schumann",
   "opus": "Op. 15 No. 3",
   "key": "D minor",
+  "translation": "Blind Man’s Buff",
   "demand": {
     "level": 6.6,
     "grade": 6.1,

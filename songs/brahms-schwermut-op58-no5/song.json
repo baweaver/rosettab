@@ -1,9 +1,9 @@
 {
-  "title": "Melancholy",
+  "title": "Schwermut",
   "composer": "johannes-brahms",
   "opus": "Op. 58 No. 5",
   "key": "G minor",
-  "original": "Schwermut",
+  "translation": "Melancholy",
   "demand": {
     "level": 7.8,
     "grade": 7,

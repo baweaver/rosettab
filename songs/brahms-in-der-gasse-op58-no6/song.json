@@ -1,9 +1,9 @@
 {
-  "title": "In the Street",
+  "title": "In der Gasse",
   "composer": "johannes-brahms",
   "opus": "Op. 58 No. 6",
   "key": "E minor",
-  "original": "In der Gasse",
+  "translation": "In the Street",
   "demand": {
     "level": 8,
     "grade": 7.1,

@@ -1,9 +1,9 @@
 {
-  "title": "The Hurdy-Gurdy Man",
+  "title": "Der Leiermann",
   "composer": "franz-schubert",
   "opus": "D. 911 No. 24",
   "key": "D minor",
-  "original": "Der Leiermann",
+  "translation": "The Hurdy-Gurdy Man",
   "demand": {
     "level": 6.9,
     "grade": 6.3,

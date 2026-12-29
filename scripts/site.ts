@@ -62,7 +62,7 @@ const pagesOf = (index: LibraryIndex): Page[] => {
     ...index.pieces.map((piece) => ({
       path: `tabs/${piece.slug}`,
       title: `${fullTitle(piece)} (${composer(piece)})`,
-      about: `Guitar tab of ${fullTitle(piece)} by ${composer(piece)}, ${piece.source.arrangement}.`,
+      about: `Guitar tab of ${fullTitle(piece)}${piece.translation ? ` (${piece.translation})` : ''} by ${composer(piece)}, ${piece.source.arrangement}.`,
       text: creditLines(piece, composer(piece)),
     })),
   ];

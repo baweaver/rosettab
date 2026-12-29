@@ -1,8 +1,9 @@
 {
-  "title": "Death and the Maiden",
+  "title": "Der Tod und das Mädchen",
   "composer": "franz-schubert",
   "opus": "D. 531",
   "key": "D minor",
+  "translation": "Death and the Maiden",
   "demand": {
     "level": 8.1,
     "grade": 7.3,

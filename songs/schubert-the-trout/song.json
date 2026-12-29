@@ -1,8 +1,9 @@
 {
-  "title": "The Trout",
+  "title": "Die Forelle",
   "composer": "franz-schubert",
   "opus": "D. 550",
   "key": "D major",
+  "translation": "The Trout",
   "demand": {
     "level": 8.5,
     "grade": 7.5,

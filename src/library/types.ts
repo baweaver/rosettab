@@ -20,7 +20,7 @@ export interface Piece {
   slug: string;
   title: string;
   // What its score calls it, if people know it by another name.
-  original?: string;
+  translation?: string;
   composer: string;
   opus?: string;
   key: string;

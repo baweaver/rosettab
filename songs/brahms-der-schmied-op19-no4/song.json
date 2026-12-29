@@ -1,9 +1,9 @@
 {
-  "title": "The Blacksmith",
+  "title": "Der Schmied",
   "composer": "johannes-brahms",
   "opus": "Op. 19 No. 4",
   "key": "D major",
-  "original": "Der Schmied",
+  "translation": "The Blacksmith",
   "demand": {
     "level": 6.7,
     "grade": 6.2,

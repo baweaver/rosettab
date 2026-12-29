@@ -1,9 +1,9 @@
 {
-  "title": "Remembrance",
+  "title": "Erinnerung",
   "composer": "johannes-brahms",
   "opus": "Op. 63 No. 2",
   "key": "D major",
-  "original": "Erinnerung",
+  "translation": "Remembrance",
   "demand": {
     "level": 8.8,
     "grade": 7.8,

@@ -1,8 +1,9 @@
 {
-  "title": "Ride of the Valkyries",
+  "title": "Walkürenritt",
   "composer": "richard-wagner",
   "opus": "Die Walküre",
   "key": "D minor",
+  "translation": "Ride of the Valkyries",
   "demand": {
     "level": 11,
     "grade": 9.5,

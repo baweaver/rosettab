@@ -1,8 +1,9 @@
 {
-  "title": "Evening Prayer",
+  "title": "Abendsegen",
   "composer": "engelbert-humperdinck",
   "opus": "Hansel and Gretel",
   "key": "G major",
+  "translation": "Evening Prayer",
   "demand": {
     "level": 7.2,
     "grade": 6.6,

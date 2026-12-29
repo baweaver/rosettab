@@ -1,9 +1,9 @@
 {
-  "title": "The Message",
+  "title": "Botschaft",
   "composer": "johannes-brahms",
   "opus": "Op. 47 No. 1",
   "key": "G major",
-  "original": "Botschaft",
+  "translation": "The Message",
   "demand": {
     "level": 9.2,
     "grade": 8.1,

@@ -1,9 +1,9 @@
 {
-  "title": "Song",
+  "title": "Lied",
   "composer": "johannes-brahms",
   "opus": "Op. 3 No. 6",
   "key": "G major",
-  "original": "Lied",
+  "translation": "Song",
   "demand": {
     "level": 8.8,
     "grade": 7.8,

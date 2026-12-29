@@ -1,9 +1,9 @@
 {
-  "title": "Call to Mary",
+  "title": "Ruf zur Maria",
   "composer": "johannes-brahms",
   "opus": "Op. 22 No. 5",
   "key": "D major",
-  "original": "Ruf zur Maria",
+  "translation": "Call to Mary",
   "demand": {
     "level": 7.8,
     "grade": 7,

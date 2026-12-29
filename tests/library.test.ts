@@ -73,8 +73,8 @@ test('says how hard a tab is for the hands in a word, and why its grade is high'
   expect(reasonFor(4, 2, 80)).toBeUndefined();
 });
 
-test('a search finds a piece by the name on its score too', () => {
-  const piece = { ...index.pieces[0], title: 'Brahms’ Lullaby', original: 'Wiegenlied', opus: 'Op. 49 No. 4' };
+test('a search finds a German piece by its name, its translation and a plain spelling', () => {
+  const piece = { ...index.pieces[0], title: 'Der Erlkönig', translation: 'The Children’s Erlking', opus: 'Op. 49 No. 4' };
   const text = searchText(piece, 'Johannes Brahms');
-  ['lullaby', 'wiegenlied', 'op. 49', 'johannes'].forEach((word) => expect(text).toContain(word));
+  ['erlkönig', 'erlkonig', 'Erlkoenig', 'children\'s', 'children’s', 'erlking', 'op. 49', 'johannes'].forEach((word) => expect(text).toContain(plain(word)));
 });

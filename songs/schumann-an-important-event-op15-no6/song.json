@@ -1,8 +1,9 @@
 {
-  "title": "An Important Event",
+  "title": "Wichtige Begebenheit",
   "composer": "robert-schumann",
   "opus": "Op. 15 No. 6",
   "key": "C major",
+  "translation": "An Important Event",
   "demand": {
     "level": 7.8,
     "grade": 7,

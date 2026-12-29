@@ -1,8 +1,9 @@
 {
-  "title": "Slumber Song",
+  "title": "Schlummerlied",
   "composer": "robert-schumann",
   "opus": "Op. 124 No. 16",
   "key": "D major",
+  "translation": "Slumber Song",
   "demand": {
     "level": 8.6,
     "grade": 7.6,

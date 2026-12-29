@@ -1,9 +1,9 @@
 {
-  "title": "The Erlking",
+  "title": "Erlkönig",
   "composer": "franz-schubert",
   "opus": "D. 328",
   "key": "E minor",
-  "original": "Erlkönig",
+  "translation": "The Erlking",
   "demand": {
     "level": 10.9,
     "grade": 9.4,

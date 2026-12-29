@@ -1,9 +1,9 @@
 {
-  "title": "The Kiss",
+  "title": "Der Kuss",
   "composer": "johannes-brahms",
   "opus": "Op. 19 No. 1",
   "key": "G major",
-  "original": "Der Kuss",
+  "translation": "The Kiss",
   "demand": {
     "level": 8,
     "grade": 7.2,

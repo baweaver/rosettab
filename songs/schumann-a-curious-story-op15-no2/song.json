@@ -1,8 +1,9 @@
 {
-  "title": "A Curious Story",
+  "title": "Kuriose Geschichte",
   "composer": "robert-schumann",
   "opus": "Op. 15 No. 2",
   "key": "D major",
+  "translation": "A Curious Story",
   "demand": {
     "level": 7.8,
     "grade": 7,

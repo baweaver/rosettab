@@ -1,9 +1,9 @@
 {
-  "title": "Sacred Lullaby",
+  "title": "Geistliches Wiegenlied",
   "composer": "johannes-brahms",
   "opus": "Op. 91 No. 2",
   "key": "G major",
-  "original": "Geistliches Wiegenlied",
+  "translation": "Sacred Lullaby",
   "demand": {
     "level": 9.7,
     "grade": 8.5,

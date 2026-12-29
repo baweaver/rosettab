@@ -1,8 +1,9 @@
 {
-  "title": "Siegfried’s Funeral March",
+  "title": "Siegfrieds Trauermarsch",
   "composer": "richard-wagner",
   "opus": "Götterdämmerung",
   "key": "A major",
+  "translation": "Siegfried’s Funeral March",
   "demand": {
     "level": 11,
     "grade": 9.5,

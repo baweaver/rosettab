@@ -1,9 +1,9 @@
 {
-  "title": "Serenade",
+  "title": "Ständchen",
   "composer": "johannes-brahms",
   "opus": "Op. 14 No. 7",
   "key": "E major",
-  "original": "Ständchen",
+  "translation": "Serenade",
   "demand": {
     "level": 8.4,
     "grade": 7.5,
