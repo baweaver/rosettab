@@ -1,0 +1,36 @@
+{
+  "title": "Norwegian Dance No. 3",
+  "composer": "edvard-grieg",
+  "opus": "Op. 35 No. 3",
+  "key": "G major",
+  "note": "Arranged by hand from Grieg's own version for piano. The tempo of the middle part is our choice.",
+  "demand": {
+    "level": 8.4,
+    "grade": 7.5,
+    "ceiling": 5.2
+  },
+  "tuning": {
+    "name": "Standard",
+    "strings": [
+      "E2",
+      "A2",
+      "D3",
+      "G3",
+      "B3",
+      "E4"
+    ]
+  },
+  "owner": {
+    "score": [
+      "Edvard Grieg"
+    ],
+    "arrangement": [
+      "Brandon Weaver"
+    ]
+  },
+  "source": {
+    "id": "imslp",
+    "license": "public domain",
+    "page": "https://imslp.org/wiki/4_Norwegian_Dances,_Op.35_(Grieg,_Edvard)"
+  }
+}

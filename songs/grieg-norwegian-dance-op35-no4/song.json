@@ -1,0 +1,36 @@
+{
+  "title": "Norwegian Dance No. 4",
+  "composer": "edvard-grieg",
+  "opus": "Op. 35 No. 4",
+  "key": "F major",
+  "note": "Arranged by hand from Grieg's own version for piano.",
+  "demand": {
+    "level": 10,
+    "grade": 8.7,
+    "ceiling": 5.5
+  },
+  "tuning": {
+    "name": "Drop D",
+    "strings": [
+      "D2",
+      "A2",
+      "D3",
+      "G3",
+      "B3",
+      "E4"
+    ]
+  },
+  "owner": {
+    "score": [
+      "Edvard Grieg"
+    ],
+    "arrangement": [
+      "Brandon Weaver"
+    ]
+  },
+  "source": {
+    "id": "imslp",
+    "license": "public domain",
+    "page": "https://imslp.org/wiki/4_Norwegian_Dances,_Op.35_(Grieg,_Edvard)"
+  }
+}

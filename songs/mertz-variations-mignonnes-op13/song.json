@@ -1,0 +1,32 @@
+{
+  "title": "Variations mignonnes",
+  "composer": "johann-kaspar-mertz",
+  "opus": "Op. 13, Book 7",
+  "key": "A minor",
+  "note": "Typed from the first edition, which has no metronome mark, so the tempo is our choice.",
+  "tuning": {
+    "name": "Standard",
+    "strings": [
+      "E2",
+      "A2",
+      "D3",
+      "G3",
+      "B3",
+      "E4"
+    ]
+  },
+  "written_for_guitar": true,
+  "owner": {
+    "score": [
+      "Johann Kaspar Mertz"
+    ],
+    "arrangement": [
+      "Brandon Weaver"
+    ]
+  },
+  "source": {
+    "id": "imslp",
+    "license": "public domain",
+    "page": "https://imslp.org/wiki/Bardenkl%C3%A4nge%2C_Op.13_(Mertz%2C_Johann_Kaspar)"
+  }
+}

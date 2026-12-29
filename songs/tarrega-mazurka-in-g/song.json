@@ -2,11 +2,6 @@
   "title": "Mazurka in G",
   "composer": "francisco-tarrega",
   "key": "G major",
-  "demand": {
-    "level": 8,
-    "grade": 7.2,
-    "ceiling": 5.1
-  },
   "tuning": {
     "name": "Standard",
     "strings": [
@@ -18,6 +13,7 @@
       "E4"
     ]
   },
+  "written_for_guitar": true,
   "owner": {
     "score": [
       "Emperoni"

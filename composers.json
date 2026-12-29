@@ -421,6 +421,14 @@
       "died": 1856,
       "era": "Romantic",
       "region": "Austria"
+    },
+    {
+      "slug": "micha-kleofas-oginski",
+      "name": "Michał Kleofas Ogiński",
+      "born": 1765,
+      "died": 1833,
+      "era": "Romantic",
+      "region": "Poland"
     }
   ],
   "eras": [

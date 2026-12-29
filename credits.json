@@ -2667,6 +2667,38 @@
       "Martin Rohrmeier"
     ]
   },
+  "grieg-norwegian-dance-op35-no1": {
+    "source": "imslp",
+    "license": "public domain",
+    "page": "https://imslp.org/wiki/4_Norwegian_Dances,_Op.35_(Grieg,_Edvard)",
+    "owner": [
+      "Edvard Grieg"
+    ]
+  },
+  "grieg-norwegian-dance-op35-no2": {
+    "source": "imslp",
+    "license": "public domain",
+    "page": "https://imslp.org/wiki/4_Norwegian_Dances,_Op.35_(Grieg,_Edvard)",
+    "owner": [
+      "Edvard Grieg"
+    ]
+  },
+  "grieg-norwegian-dance-op35-no3": {
+    "source": "imslp",
+    "license": "public domain",
+    "page": "https://imslp.org/wiki/4_Norwegian_Dances,_Op.35_(Grieg,_Edvard)",
+    "owner": [
+      "Edvard Grieg"
+    ]
+  },
+  "grieg-norwegian-dance-op35-no4": {
+    "source": "imslp",
+    "license": "public domain",
+    "page": "https://imslp.org/wiki/4_Norwegian_Dances,_Op.35_(Grieg,_Edvard)",
+    "owner": [
+      "Edvard Grieg"
+    ]
+  },
   "grieg-norwegian-melody-op12-no6": {
     "source": "dcml-grieg_lyric_pieces",
     "license": "CC BY-NC-SA 4.0",
@@ -3328,12 +3360,93 @@
       "Mattiuz"
     ]
   },
+  "mertz-abendlied-op13": {
+    "source": "imslp",
+    "license": "public domain",
+    "page": "https://imslp.org/wiki/Bardenkl%C3%A4nge%2C_Op.13_(Mertz%2C_Johann_Kaspar)",
+    "owner": [
+      "Johann Kaspar Mertz"
+    ],
+    "written_for_guitar": true
+  },
+  "mertz-an-die-entfernte-op13": {
+    "source": "imslp",
+    "license": "public domain",
+    "page": "https://imslp.org/wiki/Bardenkl%C3%A4nge%2C_Op.13_(Mertz%2C_Johann_Kaspar)",
+    "owner": [
+      "Johann Kaspar Mertz"
+    ],
+    "written_for_guitar": true
+  },
+  "mertz-an-malvina-op13": {
+    "source": "imslp",
+    "license": "public domain",
+    "page": "https://imslp.org/wiki/Bardenkl%C3%A4nge%2C_Op.13_(Mertz%2C_Johann_Kaspar)",
+    "owner": [
+      "Johann Kaspar Mertz"
+    ],
+    "written_for_guitar": true
+  },
+  "mertz-capriccio-op13": {
+    "source": "imslp",
+    "license": "public domain",
+    "page": "https://imslp.org/wiki/Bardenkl%C3%A4nge%2C_Op.13_(Mertz%2C_Johann_Kaspar)",
+    "owner": [
+      "Johann Kaspar Mertz"
+    ],
+    "written_for_guitar": true
+  },
   "mertz-elegie": {
     "source": "pdmx",
     "license": "CC0",
     "page": "https://musescore.com/score/4902710",
     "owner": [
       "a MuseScore user who has left (Unregistered_user)"
+    ],
+    "written_for_guitar": true
+  },
+  "mertz-elfenreigen-op13": {
+    "source": "imslp",
+    "license": "public domain",
+    "page": "https://imslp.org/wiki/Bardenkl%C3%A4nge%2C_Op.13_(Mertz%2C_Johann_Kaspar)",
+    "owner": [
+      "Johann Kaspar Mertz"
+    ],
+    "written_for_guitar": true
+  },
+  "mertz-etude-op13": {
+    "source": "imslp",
+    "license": "public domain",
+    "page": "https://imslp.org/wiki/Bardenkl%C3%A4nge%2C_Op.13_(Mertz%2C_Johann_Kaspar)",
+    "owner": [
+      "Johann Kaspar Mertz"
+    ],
+    "written_for_guitar": true
+  },
+  "mertz-fingals-hoehle-op13": {
+    "source": "imslp",
+    "license": "public domain",
+    "page": "https://imslp.org/wiki/Bardenkl%C3%A4nge%2C_Op.13_(Mertz%2C_Johann_Kaspar)",
+    "owner": [
+      "Johann Kaspar Mertz"
+    ],
+    "written_for_guitar": true
+  },
+  "mertz-gebeth-op13": {
+    "source": "imslp",
+    "license": "public domain",
+    "page": "https://imslp.org/wiki/Bardenkl%C3%A4nge%2C_Op.13_(Mertz%2C_Johann_Kaspar)",
+    "owner": [
+      "Johann Kaspar Mertz"
+    ],
+    "written_for_guitar": true
+  },
+  "mertz-gondoliera-op13": {
+    "source": "imslp",
+    "license": "public domain",
+    "page": "https://imslp.org/wiki/Bardenkl%C3%A4nge%2C_Op.13_(Mertz%2C_Johann_Kaspar)",
+    "owner": [
+      "Johann Kaspar Mertz"
     ],
     "written_for_guitar": true
   },
@@ -3391,6 +3504,15 @@
     ],
     "written_for_guitar": true
   },
+  "mertz-kindermaerchen-op13": {
+    "source": "imslp",
+    "license": "public domain",
+    "page": "https://imslp.org/wiki/Bardenkl%C3%A4nge%2C_Op.13_(Mertz%2C_Johann_Kaspar)",
+    "owner": [
+      "Johann Kaspar Mertz"
+    ],
+    "written_for_guitar": true
+  },
   "mertz-liebeslied-op13": {
     "source": "pdmx",
     "license": "CC0",
@@ -3400,12 +3522,129 @@
     ],
     "written_for_guitar": true
   },
+  "mertz-lied-ohne-worte-op13": {
+    "source": "imslp",
+    "license": "public domain",
+    "page": "https://imslp.org/wiki/Bardenkl%C3%A4nge%2C_Op.13_(Mertz%2C_Johann_Kaspar)",
+    "owner": [
+      "Johann Kaspar Mertz"
+    ],
+    "written_for_guitar": true
+  },
+  "mertz-mazurka-op13": {
+    "source": "imslp",
+    "license": "public domain",
+    "page": "https://imslp.org/wiki/Bardenkl%C3%A4nge%2C_Op.13_(Mertz%2C_Johann_Kaspar)",
+    "owner": [
+      "Johann Kaspar Mertz"
+    ],
+    "written_for_guitar": true
+  },
+  "mertz-oginski-polonaise-1-op13": {
+    "source": "imslp",
+    "license": "public domain",
+    "page": "https://imslp.org/wiki/Bardenkl%C3%A4nge%2C_Op.13_(Mertz%2C_Johann_Kaspar)",
+    "owner": [
+      "Johann Kaspar Mertz"
+    ],
+    "written_for_guitar": true
+  },
+  "mertz-oginski-polonaise-2-op13": {
+    "source": "imslp",
+    "license": "public domain",
+    "page": "https://imslp.org/wiki/Bardenkl%C3%A4nge%2C_Op.13_(Mertz%2C_Johann_Kaspar)",
+    "owner": [
+      "Johann Kaspar Mertz"
+    ],
+    "written_for_guitar": true
+  },
+  "mertz-oginski-polonaise-3-op13": {
+    "source": "imslp",
+    "license": "public domain",
+    "page": "https://imslp.org/wiki/Bardenkl%C3%A4nge%2C_Op.13_(Mertz%2C_Johann_Kaspar)",
+    "owner": [
+      "Johann Kaspar Mertz"
+    ],
+    "written_for_guitar": true
+  },
+  "mertz-oginski-polonaise-4-op13": {
+    "source": "imslp",
+    "license": "public domain",
+    "page": "https://imslp.org/wiki/Bardenkl%C3%A4nge%2C_Op.13_(Mertz%2C_Johann_Kaspar)",
+    "owner": [
+      "Johann Kaspar Mertz"
+    ],
+    "written_for_guitar": true
+  },
+  "mertz-oginski-polonaise-5-op13": {
+    "source": "imslp",
+    "license": "public domain",
+    "page": "https://imslp.org/wiki/Bardenkl%C3%A4nge%2C_Op.13_(Mertz%2C_Johann_Kaspar)",
+    "owner": [
+      "Johann Kaspar Mertz"
+    ],
+    "written_for_guitar": true
+  },
+  "mertz-oginski-polonaise-6-op13": {
+    "source": "imslp",
+    "license": "public domain",
+    "page": "https://imslp.org/wiki/Bardenkl%C3%A4nge%2C_Op.13_(Mertz%2C_Johann_Kaspar)",
+    "owner": [
+      "Johann Kaspar Mertz"
+    ],
+    "written_for_guitar": true
+  },
+  "mertz-oginski-polonaise-7-op13": {
+    "source": "imslp",
+    "license": "public domain",
+    "page": "https://imslp.org/wiki/Bardenkl%C3%A4nge%2C_Op.13_(Mertz%2C_Johann_Kaspar)",
+    "owner": [
+      "Johann Kaspar Mertz"
+    ],
+    "written_for_guitar": true
+  },
+  "mertz-romanze-10-op13": {
+    "source": "imslp",
+    "license": "public domain",
+    "page": "https://imslp.org/wiki/Bardenkl%C3%A4nge%2C_Op.13_(Mertz%2C_Johann_Kaspar)",
+    "owner": [
+      "Johann Kaspar Mertz"
+    ],
+    "written_for_guitar": true
+  },
   "mertz-romanze-op13": {
     "source": "pdmx",
     "license": "CC0",
     "page": "https://musescore.com/score/5096718",
     "owner": [
       "a MuseScore user who has left (Unregistered_user)"
+    ],
+    "written_for_guitar": true
+  },
+  "mertz-rondino-op13": {
+    "source": "imslp",
+    "license": "public domain",
+    "page": "https://imslp.org/wiki/Bardenkl%C3%A4nge%2C_Op.13_(Mertz%2C_Johann_Kaspar)",
+    "owner": [
+      "Johann Kaspar Mertz"
+    ],
+    "written_for_guitar": true
+  },
+  "mertz-scherzo-op13": {
+    "source": "imslp",
+    "license": "public domain",
+    "page": "https://imslp.org/wiki/Bardenkl%C3%A4nge%2C_Op.13_(Mertz%2C_Johann_Kaspar)",
+    "owner": [
+      "Johann Kaspar Mertz"
+    ],
+    "written_for_guitar": true
+  },
+  "mertz-sehnsucht-op13": {
+    "source": "imslp",
+    "license": "public domain",
+    "page": "https://imslp.org/wiki/Bardenkl%C3%A4nge%2C_Op.13_(Mertz%2C_Johann_Kaspar)",
+    "owner": [
+      "Johann Kaspar Mertz"
     ],
     "written_for_guitar": true
   },
@@ -3424,6 +3663,15 @@
     "page": "https://musescore.com/score/4979706",
     "owner": [
       "a MuseScore user who has left (Unregistered_user)"
+    ],
+    "written_for_guitar": true
+  },
+  "mertz-variations-mignonnes-op13": {
+    "source": "imslp",
+    "license": "public domain",
+    "page": "https://imslp.org/wiki/Bardenkl%C3%A4nge%2C_Op.13_(Mertz%2C_Johann_Kaspar)",
+    "owner": [
+      "Johann Kaspar Mertz"
     ],
     "written_for_guitar": true
   },
@@ -4053,7 +4301,8 @@
     "page": "https://musescore.com/score/5340222",
     "owner": [
       "Emperoni"
-    ]
+    ],
+    "written_for_guitar": true
   },
   "tarrega-gran-vals": {
     "source": "pdmx",
@@ -4077,7 +4326,8 @@
     "page": "https://musescore.com/score/5737658",
     "owner": [
       "Emperoni"
-    ]
+    ],
+    "written_for_guitar": true
   },
   "tarrega-recuerdos-de-la-alhambra": {
     "source": "pdmx",

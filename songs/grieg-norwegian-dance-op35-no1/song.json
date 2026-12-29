@@ -1,0 +1,36 @@
+{
+  "title": "Norwegian Dance No. 1",
+  "composer": "edvard-grieg",
+  "opus": "Op. 35 No. 1",
+  "key": "D minor",
+  "note": "Arranged by hand from Grieg's own version for piano. The tempo of the middle part is our choice.",
+  "demand": {
+    "level": 9.8,
+    "grade": 8.6,
+    "ceiling": 5.5
+  },
+  "tuning": {
+    "name": "Drop D",
+    "strings": [
+      "D2",
+      "A2",
+      "D3",
+      "G3",
+      "B3",
+      "E4"
+    ]
+  },
+  "owner": {
+    "score": [
+      "Edvard Grieg"
+    ],
+    "arrangement": [
+      "Brandon Weaver"
+    ]
+  },
+  "source": {
+    "id": "imslp",
+    "license": "public domain",
+    "page": "https://imslp.org/wiki/4_Norwegian_Dances,_Op.35_(Grieg,_Edvard)"
+  }
+}
