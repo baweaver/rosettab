@@ -1,0 +1,17 @@
+{
+  "title": "A Sonnet",
+  "composer": "johannes-brahms",
+  "opus": "Op. 14 No. 4",
+  "key": "G major",
+  "tuning": "Standard",
+  "original": "Ein Sonett",
+  "demand": {
+    "level": 8.2,
+    "grade": 7.3,
+    "ceiling": 5.1
+  },
+  "source": {
+    "id": "openscore",
+    "license": "CC0"
+  }
+}

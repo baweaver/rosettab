@@ -1,0 +1,16 @@
+{
+  "title": "Consolation No. 4",
+  "composer": "franz-liszt",
+  "opus": "S. 172 No. 4",
+  "key": "G major",
+  "tuning": "Standard",
+  "demand": {
+    "level": 8.3,
+    "grade": 7.4,
+    "ceiling": 5.1
+  },
+  "source": {
+    "id": "pdmx",
+    "license": "CC0"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "title": "Asturias (Leyenda)",
+  "composer": "isaac-albeniz",
+  "opus": "Op. 47 No. 5",
+  "key": "E minor",
+  "tuning": "Standard",
+  "demand": {
+    "level": 10,
+    "grade": 8.8,
+    "ceiling": 5.5
+  },
+  "source": {
+    "id": "pdmx",
+    "license": "CC0"
+  }
+}

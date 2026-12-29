@@ -1,0 +1,17 @@
+{
+  "title": "Folk Song",
+  "composer": "johannes-brahms",
+  "opus": "Op. 7 No. 4",
+  "key": "G minor",
+  "tuning": "Standard",
+  "original": "Volkslied",
+  "demand": {
+    "level": 7.2,
+    "grade": 6.5,
+    "ceiling": 4.9
+  },
+  "source": {
+    "id": "openscore",
+    "license": "CC0"
+  }
+}

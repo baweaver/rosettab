@@ -1,0 +1,15 @@
+{
+  "title": "The First Noel",
+  "composer": "traditional",
+  "key": "G major",
+  "tuning": "Standard",
+  "demand": {
+    "level": 6.5,
+    "grade": 6,
+    "ceiling": 4.1
+  },
+  "source": {
+    "id": "pdmx",
+    "license": "CC0"
+  }
+}

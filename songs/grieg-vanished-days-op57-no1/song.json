@@ -1,0 +1,17 @@
+{
+  "title": "Vanished Days",
+  "composer": "edvard-grieg",
+  "opus": "Op. 57 No. 1",
+  "key": "D minor",
+  "tuning": "Drop D",
+  "demand": {
+    "level": 10,
+    "grade": 8.7,
+    "ceiling": 5.5
+  },
+  "source": {
+    "id": "dcml-grieg_lyric_pieces",
+    "license": "CC BY-NC-SA 4.0",
+    "page": "https://github.com/DCMLab/grieg_lyric_pieces/blob/main/MS3/op57n01.mscx"
+  }
+}

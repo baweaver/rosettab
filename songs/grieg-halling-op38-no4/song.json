@@ -1,0 +1,17 @@
+{
+  "title": "Halling",
+  "composer": "edvard-grieg",
+  "opus": "Op. 38 No. 4",
+  "key": "E minor",
+  "tuning": "Standard",
+  "demand": {
+    "level": 6.9,
+    "grade": 6.3,
+    "ceiling": 4.2
+  },
+  "source": {
+    "id": "dcml-grieg_lyric_pieces",
+    "license": "CC BY-NC-SA 4.0",
+    "page": "https://github.com/DCMLab/grieg_lyric_pieces/blob/main/MS3/op38n04.mscx"
+  }
+}

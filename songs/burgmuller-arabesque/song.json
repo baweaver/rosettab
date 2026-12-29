@@ -1,0 +1,16 @@
+{
+  "title": "Arabesque",
+  "composer": "friedrich-burgmuller",
+  "opus": "Op. 100 No. 2",
+  "key": "A minor",
+  "tuning": "Standard",
+  "demand": {
+    "level": 6.2,
+    "grade": 5.8,
+    "ceiling": 4.1
+  },
+  "source": {
+    "id": "pdmx",
+    "license": "CC0"
+  }
+}

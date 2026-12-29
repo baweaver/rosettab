@@ -1,0 +1,17 @@
+{
+  "title": "To a Picture",
+  "composer": "johannes-brahms",
+  "opus": "Op. 63 No. 3",
+  "key": "G major",
+  "tuning": "Standard",
+  "original": "An ein Bild",
+  "demand": {
+    "level": 9.2,
+    "grade": 8.1,
+    "ceiling": 5.3
+  },
+  "source": {
+    "id": "openscore",
+    "license": "CC0"
+  }
+}

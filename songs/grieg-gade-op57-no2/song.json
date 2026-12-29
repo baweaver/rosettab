@@ -1,0 +1,17 @@
+{
+  "title": "Gade",
+  "composer": "edvard-grieg",
+  "opus": "Op. 57 No. 2",
+  "key": "A major",
+  "tuning": "Standard",
+  "demand": {
+    "level": 9.3,
+    "grade": 8.2,
+    "ceiling": 5.4
+  },
+  "source": {
+    "id": "dcml-grieg_lyric_pieces",
+    "license": "CC BY-NC-SA 4.0",
+    "page": "https://github.com/DCMLab/grieg_lyric_pieces/blob/main/MS3/op57n02.mscx"
+  }
+}

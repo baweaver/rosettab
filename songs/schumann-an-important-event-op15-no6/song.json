@@ -1,0 +1,18 @@
+{
+  "title": "An Important Event",
+  "composer": "robert-schumann",
+  "opus": "Op. 15 No. 6",
+  "key": "C major",
+  "tuning": "Standard",
+  "demand": {
+    "level": 7.8,
+    "grade": 7,
+    "ceiling": 5
+  },
+  "source": {
+    "id": "dcml-schumann_kinderszenen",
+    "license": "CC BY-NC-SA 4.0",
+    "page": "https://github.com/DCMLab/schumann_kinderszenen/blob/main/MS3/n06.mscx",
+    "typed_from": "https://musescore.com/user/22249306/scores/4778176"
+  }
+}

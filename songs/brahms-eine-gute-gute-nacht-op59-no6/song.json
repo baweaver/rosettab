@@ -1,0 +1,17 @@
+{
+  "title": "A Good, Good Night",
+  "composer": "johannes-brahms",
+  "opus": "Op. 59 No. 6",
+  "key": "A minor",
+  "tuning": "Standard",
+  "original": "Eine gute, gute Nacht",
+  "demand": {
+    "level": 8.4,
+    "grade": 7.5,
+    "ceiling": 5.2
+  },
+  "source": {
+    "id": "openscore",
+    "license": "CC0"
+  }
+}

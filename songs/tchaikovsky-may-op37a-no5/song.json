@@ -1,0 +1,17 @@
+{
+  "title": "May (Starlight Nights)",
+  "composer": "pyotr-ilyich-tchaikovsky",
+  "opus": "Op. 37a No. 5",
+  "key": "G major",
+  "tuning": "Standard",
+  "demand": {
+    "level": 8.8,
+    "grade": 7.8,
+    "ceiling": 5.2
+  },
+  "source": {
+    "id": "dcml-tchaikovsky_seasons",
+    "license": "CC BY-NC-SA 4.0",
+    "page": "https://github.com/DCMLab/tchaikovsky_seasons/blob/main/MS3/op37a05.mscx"
+  }
+}

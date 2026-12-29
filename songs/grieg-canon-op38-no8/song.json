@@ -1,0 +1,17 @@
+{
+  "title": "Canon",
+  "composer": "edvard-grieg",
+  "opus": "Op. 38 No. 8",
+  "key": "E major",
+  "tuning": "Drop D",
+  "demand": {
+    "level": 8.5,
+    "grade": 7.6,
+    "ceiling": 5.2
+  },
+  "source": {
+    "id": "dcml-grieg_lyric_pieces",
+    "license": "CC BY-NC-SA 4.0",
+    "page": "https://github.com/DCMLab/grieg_lyric_pieces/blob/main/MS3/op38n08.mscx"
+  }
+}

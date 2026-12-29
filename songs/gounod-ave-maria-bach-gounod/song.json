@@ -1,0 +1,15 @@
+{
+  "title": "Ave Maria (Bach/Gounod)",
+  "composer": "charles-gounod",
+  "key": "C major",
+  "tuning": "Drop D",
+  "demand": {
+    "level": 7.7,
+    "grade": 6.9,
+    "ceiling": 5
+  },
+  "source": {
+    "id": "pdmx",
+    "license": "CC0"
+  }
+}

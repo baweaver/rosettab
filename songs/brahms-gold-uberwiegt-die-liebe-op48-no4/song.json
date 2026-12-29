@@ -1,0 +1,17 @@
+{
+  "title": "Gold Outweighs Love",
+  "composer": "johannes-brahms",
+  "opus": "Op. 48 No. 4",
+  "key": "A minor",
+  "tuning": "Standard",
+  "original": "Gold überwiegt die Liebe",
+  "demand": {
+    "level": 7,
+    "grade": 6.4,
+    "ceiling": 4.8
+  },
+  "source": {
+    "id": "openscore",
+    "license": "CC0"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "title": "Spleen",
+  "composer": "gabriel-faure",
+  "opus": "Op. 51 No. 3",
+  "key": "A minor",
+  "tuning": "Standard",
+  "demand": {
+    "level": 8.9,
+    "grade": 7.9,
+    "ceiling": 5.3
+  },
+  "source": {
+    "id": "openscore",
+    "license": "CC0"
+  }
+}

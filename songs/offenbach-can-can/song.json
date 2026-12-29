@@ -1,0 +1,16 @@
+{
+  "title": "Can-Can",
+  "composer": "jacques-offenbach",
+  "opus": "Orpheus in the Underworld",
+  "key": "D major",
+  "tuning": "Drop D",
+  "demand": {
+    "level": 9,
+    "grade": 7.9,
+    "ceiling": 5.3
+  },
+  "source": {
+    "id": "pdmx",
+    "license": "CC0"
+  }
+}

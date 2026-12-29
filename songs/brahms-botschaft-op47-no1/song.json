@@ -1,0 +1,17 @@
+{
+  "title": "The Message",
+  "composer": "johannes-brahms",
+  "opus": "Op. 47 No. 1",
+  "key": "G major",
+  "tuning": "Standard",
+  "original": "Botschaft",
+  "demand": {
+    "level": 9.2,
+    "grade": 8.1,
+    "ceiling": 5.4
+  },
+  "source": {
+    "id": "openscore",
+    "license": "CC0"
+  }
+}

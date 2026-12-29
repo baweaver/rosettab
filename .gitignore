@@ -1,0 +1,6 @@
+node_modules/
+dist/
+.DS_Store
+
+# Songs that only you may have. `npm run dev` shows them, and no build reads them.
+/private/

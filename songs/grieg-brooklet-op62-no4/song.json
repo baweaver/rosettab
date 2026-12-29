@@ -1,0 +1,17 @@
+{
+  "title": "Brooklet",
+  "composer": "edvard-grieg",
+  "opus": "Op. 62 No. 4",
+  "key": "G minor",
+  "tuning": "Standard",
+  "demand": {
+    "level": 9.1,
+    "grade": 8,
+    "ceiling": 5.3
+  },
+  "source": {
+    "id": "dcml-grieg_lyric_pieces",
+    "license": "CC BY-NC-SA 4.0",
+    "page": "https://github.com/DCMLab/grieg_lyric_pieces/blob/main/MS3/op62n04.mscx"
+  }
+}

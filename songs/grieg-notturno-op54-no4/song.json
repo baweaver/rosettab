@@ -1,0 +1,17 @@
+{
+  "title": "Notturno",
+  "composer": "edvard-grieg",
+  "opus": "Op. 54 No. 4",
+  "key": "G major",
+  "tuning": "Standard",
+  "demand": {
+    "level": 9.3,
+    "grade": 8.2,
+    "ceiling": 5.4
+  },
+  "source": {
+    "id": "dcml-grieg_lyric_pieces",
+    "license": "CC BY-NC-SA 4.0",
+    "page": "https://github.com/DCMLab/grieg_lyric_pieces/blob/main/MS3/op54n04.mscx"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "title": "To an Aeolian Harp",
+  "composer": "johannes-brahms",
+  "opus": "Op. 19 No. 5",
+  "key": "D major",
+  "tuning": "Standard",
+  "original": "An eine Äolsharfe",
+  "demand": {
+    "level": 9.2,
+    "grade": 8.1,
+    "ceiling": 5.3
+  },
+  "source": {
+    "id": "openscore",
+    "license": "CC0"
+  }
+}

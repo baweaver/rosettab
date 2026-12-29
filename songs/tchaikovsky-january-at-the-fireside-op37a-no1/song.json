@@ -1,0 +1,18 @@
+{
+  "title": "January: At the Fireside",
+  "composer": "pyotr-ilyich-tchaikovsky",
+  "opus": "Op. 37a No. 1",
+  "key": "G major",
+  "tuning": "Standard",
+  "demand": {
+    "level": 9.4,
+    "grade": 8.3,
+    "ceiling": 5.4
+  },
+  "source": {
+    "id": "dcml-tchaikovsky_seasons",
+    "license": "CC BY-NC-SA 4.0",
+    "page": "https://github.com/DCMLab/tchaikovsky_seasons/blob/main/MS3/op37a01.mscx",
+    "typed_from": "https://musescore.com/user/12839876/scores/3444321"
+  }
+}

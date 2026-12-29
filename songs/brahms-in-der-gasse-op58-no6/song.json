@@ -1,0 +1,17 @@
+{
+  "title": "In the Street",
+  "composer": "johannes-brahms",
+  "opus": "Op. 58 No. 6",
+  "key": "E minor",
+  "tuning": "Standard",
+  "original": "In der Gasse",
+  "demand": {
+    "level": 8,
+    "grade": 7.1,
+    "ceiling": 5
+  },
+  "source": {
+    "id": "openscore",
+    "license": "CC0"
+  }
+}

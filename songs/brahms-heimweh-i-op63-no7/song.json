@@ -1,0 +1,17 @@
+{
+  "title": "Homesickness I",
+  "composer": "johannes-brahms",
+  "opus": "Op. 63 No. 7",
+  "key": "D major",
+  "tuning": "Standard",
+  "original": "Heimweh I",
+  "demand": {
+    "level": 8.7,
+    "grade": 7.8,
+    "ceiling": 5.2
+  },
+  "source": {
+    "id": "openscore",
+    "license": "CC0"
+  }
+}

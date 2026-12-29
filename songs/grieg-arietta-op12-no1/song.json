@@ -1,0 +1,17 @@
+{
+  "title": "Arietta",
+  "composer": "edvard-grieg",
+  "opus": "Op. 12 No. 1",
+  "key": "D major",
+  "tuning": "Standard",
+  "demand": {
+    "level": 6.3,
+    "grade": 5.8,
+    "ceiling": 4.1
+  },
+  "source": {
+    "id": "dcml-grieg_lyric_pieces",
+    "license": "CC BY-NC-SA 4.0",
+    "page": "https://github.com/DCMLab/grieg_lyric_pieces/blob/main/MS3/op12n01.mscx"
+  }
+}

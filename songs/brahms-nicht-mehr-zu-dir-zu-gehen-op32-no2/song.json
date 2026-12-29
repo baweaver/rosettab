@@ -1,0 +1,17 @@
+{
+  "title": "To Visit You No Longer",
+  "composer": "johannes-brahms",
+  "opus": "Op. 32 No. 2",
+  "key": "D minor",
+  "tuning": "Standard",
+  "original": "Nicht mehr zu dir zu gehen",
+  "demand": {
+    "level": 8.2,
+    "grade": 7.3,
+    "ceiling": 5.1
+  },
+  "source": {
+    "id": "openscore",
+    "license": "CC0"
+  }
+}

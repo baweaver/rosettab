@@ -1,0 +1,17 @@
+{
+  "title": "Joy and Happiness Have Left Me",
+  "composer": "johannes-brahms",
+  "opus": "Op. 48 No. 6",
+  "key": "E minor",
+  "tuning": "Standard",
+  "original": "Vergangen ist mir Glück und Heil",
+  "demand": {
+    "level": 7.2,
+    "grade": 6.5,
+    "ceiling": 4.9
+  },
+  "source": {
+    "id": "openscore",
+    "license": "CC0"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "title": "Longing",
+  "composer": "johannes-brahms",
+  "opus": "Op. 14 No. 8",
+  "key": "D major",
+  "tuning": "Standard",
+  "original": "Sehnsucht",
+  "demand": {
+    "level": 6.6,
+    "grade": 6.1,
+    "ceiling": 4.1
+  },
+  "source": {
+    "id": "openscore",
+    "license": "CC0"
+  }
+}

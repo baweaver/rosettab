@@ -1,0 +1,16 @@
+{
+  "title": "Waltz in E minor",
+  "composer": "frederic-chopin",
+  "opus": "B. 56",
+  "key": "E minor",
+  "tuning": "Standard",
+  "demand": {
+    "level": 9.1,
+    "grade": 8.1,
+    "ceiling": 5.3
+  },
+  "source": {
+    "id": "pdmx",
+    "license": "CC0"
+  }
+}

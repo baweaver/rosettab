@@ -1,0 +1,16 @@
+{
+  "title": "Mandoline",
+  "composer": "gabriel-faure",
+  "opus": "Op. 58 No. 1",
+  "key": "F# minor",
+  "tuning": "Standard",
+  "demand": {
+    "level": 9.2,
+    "grade": 8.1,
+    "ceiling": 5.3
+  },
+  "source": {
+    "id": "openscore",
+    "license": "CC0"
+  }
+}

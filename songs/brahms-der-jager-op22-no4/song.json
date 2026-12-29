@@ -1,0 +1,17 @@
+{
+  "title": "The Hunter",
+  "composer": "johannes-brahms",
+  "opus": "Op. 22 No. 4",
+  "key": "D major",
+  "tuning": "Standard",
+  "original": "Der Jäger",
+  "demand": {
+    "level": 8.2,
+    "grade": 7.4,
+    "ceiling": 5.1
+  },
+  "source": {
+    "id": "openscore",
+    "license": "CC0"
+  }
+}

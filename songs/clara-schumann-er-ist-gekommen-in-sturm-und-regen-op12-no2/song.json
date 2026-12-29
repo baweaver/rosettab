@@ -1,0 +1,17 @@
+{
+  "title": "He Came in Storm and Rain",
+  "composer": "clara-schumann",
+  "opus": "Op. 12 No. 2",
+  "key": "G major",
+  "tuning": "Standard",
+  "original": "Er ist gekommen in Sturm und Regen",
+  "demand": {
+    "level": 9.7,
+    "grade": 8.5,
+    "ceiling": 5.4
+  },
+  "source": {
+    "id": "openscore",
+    "license": "CC0"
+  }
+}

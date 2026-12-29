@@ -1,0 +1,17 @@
+{
+  "title": "On the Lake",
+  "composer": "johannes-brahms",
+  "opus": "Op. 59 No. 2",
+  "key": "G major",
+  "tuning": "Standard",
+  "original": "Auf dem See",
+  "demand": {
+    "level": 8.8,
+    "grade": 7.8,
+    "ceiling": 5.2
+  },
+  "source": {
+    "id": "openscore",
+    "license": "CC0"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "title": "Barcarolle",
+  "composer": "gabriel-faure",
+  "opus": "Op. 7 No. 3",
+  "key": "A minor",
+  "tuning": "Standard",
+  "demand": {
+    "level": 7.3,
+    "grade": 6.7,
+    "ceiling": 4.9
+  },
+  "source": {
+    "id": "openscore",
+    "license": "CC0"
+  }
+}

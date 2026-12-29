@@ -1,0 +1,16 @@
+{
+  "title": "Adieu",
+  "composer": "gabriel-faure",
+  "opus": "Op. 21 No. 3",
+  "key": "A major",
+  "tuning": "Standard",
+  "demand": {
+    "level": 8.3,
+    "grade": 7.4,
+    "ceiling": 5.1
+  },
+  "source": {
+    "id": "openscore",
+    "license": "CC0"
+  }
+}

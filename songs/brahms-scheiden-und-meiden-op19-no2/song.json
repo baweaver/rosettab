@@ -1,0 +1,17 @@
+{
+  "title": "Parting",
+  "composer": "johannes-brahms",
+  "opus": "Op. 19 No. 2",
+  "key": "E minor",
+  "tuning": "Standard",
+  "original": "Scheiden und Meiden",
+  "demand": {
+    "level": 6.4,
+    "grade": 5.9,
+    "ceiling": 4.1
+  },
+  "source": {
+    "id": "openscore",
+    "license": "CC0"
+  }
+}

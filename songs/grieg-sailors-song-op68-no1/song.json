@@ -1,0 +1,17 @@
+{
+  "title": "Sailors' Song",
+  "composer": "edvard-grieg",
+  "opus": "Op. 68 No. 1",
+  "key": "D major",
+  "tuning": "Standard",
+  "demand": {
+    "level": 7.7,
+    "grade": 6.9,
+    "ceiling": 5
+  },
+  "source": {
+    "id": "dcml-grieg_lyric_pieces",
+    "license": "CC BY-NC-SA 4.0",
+    "page": "https://github.com/DCMLab/grieg_lyric_pieces/blob/main/MS3/op68n01.mscx"
+  }
+}

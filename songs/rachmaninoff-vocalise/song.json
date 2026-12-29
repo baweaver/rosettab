@@ -1,0 +1,16 @@
+{
+  "title": "Vocalise",
+  "composer": "sergei-rachmaninoff",
+  "opus": "Op. 34 No. 14",
+  "key": "E minor",
+  "tuning": "Standard",
+  "demand": {
+    "level": 10.9,
+    "grade": 9.4,
+    "ceiling": 5.7
+  },
+  "source": {
+    "id": "pdmx",
+    "license": "CC0"
+  }
+}

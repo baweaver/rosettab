@@ -1,0 +1,16 @@
+{
+  "title": "Rencontre",
+  "composer": "gabriel-faure",
+  "opus": "Op. 21 No. 1",
+  "key": "G major",
+  "tuning": "Standard",
+  "demand": {
+    "level": 9.2,
+    "grade": 8.1,
+    "ceiling": 5.3
+  },
+  "source": {
+    "id": "openscore",
+    "license": "CC0"
+  }
+}

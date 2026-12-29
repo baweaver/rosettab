@@ -1,0 +1,17 @@
+{
+  "title": "Songs of Youth I",
+  "composer": "johannes-brahms",
+  "opus": "Op. 63 No. 5",
+  "key": "G major",
+  "tuning": "Standard",
+  "original": "Junge Lieder I",
+  "demand": {
+    "level": 9,
+    "grade": 8,
+    "ceiling": 5.3
+  },
+  "source": {
+    "id": "openscore",
+    "license": "CC0"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "title": "Sapphic Ode",
+  "composer": "johannes-brahms",
+  "opus": "Op. 94 No. 4",
+  "key": "A major",
+  "tuning": "Standard",
+  "original": "Sapphische Ode",
+  "demand": {
+    "level": 8.1,
+    "grade": 7.2,
+    "ceiling": 5.1
+  },
+  "source": {
+    "id": "mutopia",
+    "license": "public domain",
+    "page": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=580",
+    "editors": [
+      "Daniel Johnson"
+    ]
+  }
+}

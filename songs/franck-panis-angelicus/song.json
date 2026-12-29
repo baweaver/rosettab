@@ -1,0 +1,16 @@
+{
+  "title": "Panis Angelicus",
+  "composer": "cesar-franck",
+  "opus": "Op. 12",
+  "key": "G major",
+  "tuning": "Drop D",
+  "demand": {
+    "level": 9,
+    "grade": 7.9,
+    "ceiling": 5.3
+  },
+  "source": {
+    "id": "pdmx",
+    "license": "CC0"
+  }
+}

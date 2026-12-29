@@ -1,0 +1,16 @@
+{
+  "title": "Prelude in B minor",
+  "composer": "sergei-rachmaninoff",
+  "opus": "Op. 32 No. 10",
+  "key": "A minor",
+  "tuning": "Drop D",
+  "demand": {
+    "level": 11,
+    "grade": 9.5,
+    "ceiling": 5.8
+  },
+  "source": {
+    "id": "pdmx",
+    "license": "CC0"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "title": "Alas, Would You Once Again",
+  "composer": "johannes-brahms",
+  "opus": "Op. 32 No. 5",
+  "key": "G major",
+  "tuning": "Standard",
+  "original": "Wehe, so willst du mich wieder",
+  "demand": {
+    "level": 9.5,
+    "grade": 8.3,
+    "ceiling": 5.4
+  },
+  "source": {
+    "id": "openscore",
+    "license": "CC0"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "title": "Silhouette",
+  "composer": "antonin-dvorak",
+  "opus": "Op. 8 No. 10",
+  "key": "G major",
+  "tuning": "Standard",
+  "demand": {
+    "level": 8.9,
+    "grade": 7.9,
+    "ceiling": 5.3
+  },
+  "source": {
+    "id": "dcml-dvorak_silhouettes",
+    "license": "CC BY-NC-SA 4.0",
+    "page": "https://github.com/DCMLab/dvorak_silhouettes/blob/main/MS3/op08n10.mscx"
+  }
+}

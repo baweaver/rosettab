@@ -1,0 +1,17 @@
+{
+  "title": "Secret",
+  "composer": "edvard-grieg",
+  "opus": "Op. 57 No. 4",
+  "key": "G major",
+  "tuning": "Standard",
+  "demand": {
+    "level": 8.4,
+    "grade": 7.5,
+    "ceiling": 5.2
+  },
+  "source": {
+    "id": "dcml-grieg_lyric_pieces",
+    "license": "CC BY-NC-SA 4.0",
+    "page": "https://github.com/DCMLab/grieg_lyric_pieces/blob/main/MS3/op57n04.mscx"
+  }
+}

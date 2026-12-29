@@ -1,0 +1,17 @@
+{
+  "title": "The Silent Lotus Flower",
+  "composer": "clara-schumann",
+  "opus": "Op. 13 No. 6",
+  "key": "D major",
+  "tuning": "Standard",
+  "original": "Die stille Lotosblume",
+  "demand": {
+    "level": 9.5,
+    "grade": 8.3,
+    "ceiling": 5.4
+  },
+  "source": {
+    "id": "openscore",
+    "license": "CC0"
+  }
+}

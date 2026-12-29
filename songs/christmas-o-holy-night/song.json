@@ -1,0 +1,15 @@
+{
+  "title": "O Holy Night",
+  "composer": "adolphe-adam",
+  "key": "G major",
+  "tuning": "Standard",
+  "demand": {
+    "level": 8,
+    "grade": 7.2,
+    "ceiling": 5.1
+  },
+  "source": {
+    "id": "pdmx",
+    "license": "CC0"
+  }
+}

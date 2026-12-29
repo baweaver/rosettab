@@ -1,0 +1,17 @@
+{
+  "title": "In the Longing of My Nights",
+  "composer": "johannes-brahms",
+  "opus": "Op. 57 No. 5",
+  "key": "G minor",
+  "tuning": "Drop D",
+  "original": "In meiner Nächte Sehnen",
+  "demand": {
+    "level": 9,
+    "grade": 8,
+    "ceiling": 5.3
+  },
+  "source": {
+    "id": "openscore",
+    "license": "CC0"
+  }
+}

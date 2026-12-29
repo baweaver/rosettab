@@ -1,0 +1,17 @@
+{
+  "title": "On a Bright Morning",
+  "composer": "clara-schumann",
+  "opus": "Op. 23 No. 2",
+  "key": "D major",
+  "tuning": "Standard",
+  "original": "An einem lichten Morgen",
+  "demand": {
+    "level": 9.4,
+    "grade": 8.3,
+    "ceiling": 5.4
+  },
+  "source": {
+    "id": "openscore",
+    "license": "CC0"
+  }
+}

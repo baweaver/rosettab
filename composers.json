@@ -1,0 +1,402 @@
+{
+  "composers": [
+    {
+      "slug": "isaac-albeniz",
+      "name": "Isaac Albéniz",
+      "born": 1860,
+      "died": 1909,
+      "era": "Romantic",
+      "region": "Spain"
+    },
+    {
+      "slug": "georges-bizet",
+      "name": "Georges Bizet",
+      "born": 1838,
+      "died": 1875,
+      "era": "Romantic",
+      "region": "France"
+    },
+    {
+      "slug": "alexander-borodin",
+      "name": "Alexander Borodin",
+      "born": 1833,
+      "died": 1887,
+      "era": "Romantic",
+      "region": "Russia"
+    },
+    {
+      "slug": "johannes-brahms",
+      "name": "Johannes Brahms",
+      "born": 1833,
+      "died": 1897,
+      "era": "Romantic",
+      "region": "Germany"
+    },
+    {
+      "slug": "friedrich-burgmuller",
+      "name": "Friedrich Burgmüller",
+      "born": 1806,
+      "died": 1874,
+      "era": "Romantic",
+      "region": "Germany"
+    },
+    {
+      "slug": "frederic-chopin",
+      "name": "Frédéric Chopin",
+      "born": 1810,
+      "died": 1849,
+      "era": "Romantic",
+      "region": "Poland"
+    },
+    {
+      "slug": "john-francis-wade",
+      "name": "John Francis Wade",
+      "born": 1711,
+      "died": 1786,
+      "era": "Before 1800",
+      "region": "England"
+    },
+    {
+      "slug": "mykola-leontovych",
+      "name": "Mykola Leontovych",
+      "born": 1877,
+      "died": 1921,
+      "era": "Romantic",
+      "region": "Ukraine"
+    },
+    {
+      "slug": "traditional",
+      "name": "Traditional",
+      "era": "Before 1800",
+      "region": "Europe"
+    },
+    {
+      "slug": "peter-cornelius",
+      "name": "Peter Cornelius",
+      "born": 1824,
+      "died": 1874,
+      "era": "Romantic",
+      "region": "Germany"
+    },
+    {
+      "slug": "michael-praetorius",
+      "name": "Michael Praetorius",
+      "born": 1571,
+      "died": 1621,
+      "era": "Before 1800",
+      "region": "Germany"
+    },
+    {
+      "slug": "gustav-holst",
+      "name": "Gustav Holst",
+      "born": 1874,
+      "died": 1934,
+      "era": "Romantic",
+      "region": "England"
+    },
+    {
+      "slug": "richard-storrs-willis",
+      "name": "Richard Storrs Willis",
+      "born": 1819,
+      "died": 1900,
+      "era": "Romantic",
+      "region": "United States"
+    },
+    {
+      "slug": "adolphe-adam",
+      "name": "Adolphe Adam",
+      "born": 1803,
+      "died": 1856,
+      "era": "Romantic",
+      "region": "France"
+    },
+    {
+      "slug": "franz-xaver-gruber",
+      "name": "Franz Xaver Gruber",
+      "born": 1787,
+      "died": 1863,
+      "era": "Romantic",
+      "region": "Austria"
+    },
+    {
+      "slug": "john-henry-hopkins-jr",
+      "name": "John Henry Hopkins Jr.",
+      "born": 1820,
+      "died": 1891,
+      "era": "Romantic",
+      "region": "United States"
+    },
+    {
+      "slug": "clara-schumann",
+      "name": "Clara Schumann",
+      "born": 1819,
+      "died": 1896,
+      "era": "Romantic",
+      "region": "Germany"
+    },
+    {
+      "slug": "leo-delibes",
+      "name": "Léo Delibes",
+      "born": 1836,
+      "died": 1891,
+      "era": "Romantic",
+      "region": "France"
+    },
+    {
+      "slug": "gaetano-donizetti",
+      "name": "Gaetano Donizetti",
+      "born": 1797,
+      "died": 1848,
+      "era": "Romantic",
+      "region": "Italy"
+    },
+    {
+      "slug": "antonin-dvorak",
+      "name": "Antonín Dvořák",
+      "born": 1841,
+      "died": 1904,
+      "era": "Romantic",
+      "region": "Czech Republic"
+    },
+    {
+      "slug": "edward-elgar",
+      "name": "Edward Elgar",
+      "born": 1857,
+      "died": 1934,
+      "era": "Romantic",
+      "region": "England"
+    },
+    {
+      "slug": "gabriel-faure",
+      "name": "Gabriel Fauré",
+      "born": 1845,
+      "died": 1924,
+      "era": "Romantic",
+      "region": "France"
+    },
+    {
+      "slug": "john-field",
+      "name": "John Field",
+      "born": 1782,
+      "died": 1837,
+      "era": "Romantic",
+      "region": "Ireland"
+    },
+    {
+      "slug": "cesar-franck",
+      "name": "César Franck",
+      "born": 1822,
+      "died": 1890,
+      "era": "Romantic",
+      "region": "Belgium"
+    },
+    {
+      "slug": "benjamin-godard",
+      "name": "Benjamin Godard",
+      "born": 1849,
+      "died": 1895,
+      "era": "Romantic",
+      "region": "France"
+    },
+    {
+      "slug": "charles-gounod",
+      "name": "Charles Gounod",
+      "born": 1818,
+      "died": 1893,
+      "era": "Romantic",
+      "region": "France"
+    },
+    {
+      "slug": "edvard-grieg",
+      "name": "Edvard Grieg",
+      "born": 1843,
+      "died": 1907,
+      "era": "Romantic",
+      "region": "Norway"
+    },
+    {
+      "slug": "engelbert-humperdinck",
+      "name": "Engelbert Humperdinck",
+      "born": 1854,
+      "died": 1921,
+      "era": "Romantic",
+      "region": "Germany"
+    },
+    {
+      "slug": "johann-strauss-i",
+      "name": "Johann Strauss I",
+      "born": 1804,
+      "died": 1849,
+      "era": "Romantic",
+      "region": "Austria"
+    },
+    {
+      "slug": "franz-liszt",
+      "name": "Franz Liszt",
+      "born": 1811,
+      "died": 1886,
+      "era": "Romantic",
+      "region": "Hungary"
+    },
+    {
+      "slug": "anatoly-lyadov",
+      "name": "Anatoly Lyadov",
+      "born": 1855,
+      "died": 1914,
+      "era": "Romantic",
+      "region": "Russia"
+    },
+    {
+      "slug": "pietro-mascagni",
+      "name": "Pietro Mascagni",
+      "born": 1863,
+      "died": 1945,
+      "era": "Romantic",
+      "region": "Italy"
+    },
+    {
+      "slug": "nikolai-medtner",
+      "name": "Nikolai Medtner",
+      "born": 1880,
+      "died": 1951,
+      "era": "Romantic",
+      "region": "Russia"
+    },
+    {
+      "slug": "felix-mendelssohn",
+      "name": "Felix Mendelssohn",
+      "born": 1809,
+      "died": 1847,
+      "era": "Romantic",
+      "region": "Germany"
+    },
+    {
+      "slug": "modest-mussorgsky",
+      "name": "Modest Mussorgsky",
+      "born": 1839,
+      "died": 1881,
+      "era": "Romantic",
+      "region": "Russia"
+    },
+    {
+      "slug": "jacques-offenbach",
+      "name": "Jacques Offenbach",
+      "born": 1819,
+      "died": 1880,
+      "era": "Romantic",
+      "region": "France"
+    },
+    {
+      "slug": "giacomo-puccini",
+      "name": "Giacomo Puccini",
+      "born": 1858,
+      "died": 1924,
+      "era": "Romantic",
+      "region": "Italy"
+    },
+    {
+      "slug": "sergei-rachmaninoff",
+      "name": "Sergei Rachmaninoff",
+      "born": 1873,
+      "died": 1943,
+      "era": "Romantic",
+      "region": "Russia"
+    },
+    {
+      "slug": "max-reger",
+      "name": "Max Reger",
+      "born": 1873,
+      "died": 1916,
+      "era": "Romantic",
+      "region": "Germany"
+    },
+    {
+      "slug": "nikolai-rimsky-korsakov",
+      "name": "Nikolai Rimsky-Korsakov",
+      "born": 1844,
+      "died": 1908,
+      "era": "Romantic",
+      "region": "Russia"
+    },
+    {
+      "slug": "camille-saint-saens",
+      "name": "Camille Saint-Saëns",
+      "born": 1835,
+      "died": 1921,
+      "era": "Romantic",
+      "region": "France"
+    },
+    {
+      "slug": "franz-schubert",
+      "name": "Franz Schubert",
+      "born": 1797,
+      "died": 1828,
+      "era": "Romantic",
+      "region": "Austria"
+    },
+    {
+      "slug": "robert-schumann",
+      "name": "Robert Schumann",
+      "born": 1810,
+      "died": 1856,
+      "era": "Romantic",
+      "region": "Germany"
+    },
+    {
+      "slug": "alexander-scriabin",
+      "name": "Alexander Scriabin",
+      "born": 1872,
+      "died": 1915,
+      "era": "Romantic",
+      "region": "Russia"
+    },
+    {
+      "slug": "bedrich-smetana",
+      "name": "Bedřich Smetana",
+      "born": 1824,
+      "died": 1884,
+      "era": "Romantic",
+      "region": "Czech Republic"
+    },
+    {
+      "slug": "francisco-tarrega",
+      "name": "Francisco Tárrega",
+      "born": 1852,
+      "died": 1909,
+      "era": "Romantic",
+      "region": "Spain"
+    },
+    {
+      "slug": "pyotr-ilyich-tchaikovsky",
+      "name": "Pyotr Ilyich Tchaikovsky",
+      "born": 1840,
+      "died": 1893,
+      "era": "Romantic",
+      "region": "Russia"
+    },
+    {
+      "slug": "giuseppe-verdi",
+      "name": "Giuseppe Verdi",
+      "born": 1813,
+      "died": 1901,
+      "era": "Romantic",
+      "region": "Italy"
+    }
+  ],
+  "eras": [
+    {
+      "slug": "romantic",
+      "name": "Romantic",
+      "from": 1800,
+      "to": 1910,
+      "about": "Songs, piano pieces and dances, arranged from the original scores."
+    },
+    {
+      "slug": "before-1800",
+      "name": "Before 1800",
+      "from": 1500,
+      "to": 1800,
+      "about": "Carols and hymns that Romantic composers grew up with."
+    }
+  ]
+}

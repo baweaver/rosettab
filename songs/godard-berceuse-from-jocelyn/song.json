@@ -1,0 +1,16 @@
+{
+  "title": "Berceuse from Jocelyn",
+  "composer": "benjamin-godard",
+  "opus": "Op. 100",
+  "key": "A minor",
+  "tuning": "Standard",
+  "demand": {
+    "level": 7.2,
+    "grade": 6.5,
+    "ceiling": 4.9
+  },
+  "source": {
+    "id": "pdmx",
+    "license": "CC0"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "title": "Melancholy",
+  "composer": "johannes-brahms",
+  "opus": "Op. 58 No. 5",
+  "key": "G minor",
+  "tuning": "Standard",
+  "original": "Schwermut",
+  "demand": {
+    "level": 7.8,
+    "grade": 7,
+    "ceiling": 5
+  },
+  "source": {
+    "id": "openscore",
+    "license": "CC0"
+  }
+}

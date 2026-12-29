@@ -1,0 +1,17 @@
+{
+  "title": "Sylph",
+  "composer": "edvard-grieg",
+  "opus": "Op. 62 No. 1",
+  "key": "A minor",
+  "tuning": "Standard",
+  "demand": {
+    "level": 8.3,
+    "grade": 7.4,
+    "ceiling": 5.1
+  },
+  "source": {
+    "id": "dcml-grieg_lyric_pieces",
+    "license": "CC BY-NC-SA 4.0",
+    "page": "https://github.com/DCMLab/grieg_lyric_pieces/blob/main/MS3/op62n01.mscx"
+  }
+}

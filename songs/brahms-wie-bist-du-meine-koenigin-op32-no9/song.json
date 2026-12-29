@@ -1,0 +1,17 @@
+{
+  "title": "How Blissful You Are, My Queen",
+  "composer": "johannes-brahms",
+  "opus": "Op. 32 No. 9",
+  "key": "A major",
+  "tuning": "Standard",
+  "original": "Wie bist du, meine Königin",
+  "demand": {
+    "level": 8.4,
+    "grade": 7.5,
+    "ceiling": 5.2
+  },
+  "source": {
+    "id": "openscore",
+    "license": "CC0"
+  }
+}

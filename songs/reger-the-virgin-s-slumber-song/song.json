@@ -1,0 +1,16 @@
+{
+  "title": "The Virgin’s Slumber Song",
+  "composer": "max-reger",
+  "opus": "Op. 76 No. 52",
+  "key": "D major",
+  "tuning": "Drop D",
+  "demand": {
+    "level": 7.9,
+    "grade": 7.1,
+    "ceiling": 5
+  },
+  "source": {
+    "id": "pdmx",
+    "license": "CC0"
+  }
+}

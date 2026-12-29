@@ -1,0 +1,17 @@
+{
+  "title": "Longing",
+  "composer": "johannes-brahms",
+  "opus": "Op. 49 No. 3",
+  "key": "A major",
+  "tuning": "Standard",
+  "original": "Sehnsucht",
+  "demand": {
+    "level": 9.8,
+    "grade": 8.6,
+    "ceiling": 5.5
+  },
+  "source": {
+    "id": "openscore",
+    "license": "CC0"
+  }
+}

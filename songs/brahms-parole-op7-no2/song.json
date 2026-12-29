@@ -1,0 +1,17 @@
+{
+  "title": "The Password",
+  "composer": "johannes-brahms",
+  "opus": "Op. 7 No. 2",
+  "key": "D minor",
+  "tuning": "Standard",
+  "original": "Parole",
+  "demand": {
+    "level": 8.8,
+    "grade": 7.8,
+    "ceiling": 5.2
+  },
+  "source": {
+    "id": "openscore",
+    "license": "CC0"
+  }
+}

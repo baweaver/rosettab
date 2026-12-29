@@ -1,0 +1,17 @@
+{
+  "title": "Come, Lovely Summer Night",
+  "composer": "johannes-brahms",
+  "opus": "Op. 58 No. 4",
+  "key": "D major",
+  "tuning": "Standard",
+  "original": "O komme, holde Sommernacht",
+  "demand": {
+    "level": 9.2,
+    "grade": 8.1,
+    "ceiling": 5.3
+  },
+  "source": {
+    "id": "openscore",
+    "license": "CC0"
+  }
+}

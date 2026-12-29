@@ -1,0 +1,17 @@
+{
+  "title": "Waltz",
+  "composer": "edvard-grieg",
+  "opus": "Op. 38 No. 7",
+  "key": "A minor",
+  "tuning": "Standard",
+  "demand": {
+    "level": 6.8,
+    "grade": 6.2,
+    "ceiling": 4.2
+  },
+  "source": {
+    "id": "dcml-grieg_lyric_pieces",
+    "license": "CC BY-NC-SA 4.0",
+    "page": "https://github.com/DCMLab/grieg_lyric_pieces/blob/main/MS3/op38n07.mscx"
+  }
+}

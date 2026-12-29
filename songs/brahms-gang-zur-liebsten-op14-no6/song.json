@@ -1,0 +1,17 @@
+{
+  "title": "Going to the Sweetheart",
+  "composer": "johannes-brahms",
+  "opus": "Op. 14 No. 6",
+  "key": "A minor",
+  "tuning": "Standard",
+  "original": "Gang zur Liebsten",
+  "demand": {
+    "level": 6.8,
+    "grade": 6.3,
+    "ceiling": 4.2
+  },
+  "source": {
+    "id": "openscore",
+    "license": "CC0"
+  }
+}

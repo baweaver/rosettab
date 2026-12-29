@@ -1,0 +1,16 @@
+{
+  "title": "Nimrod",
+  "composer": "edward-elgar",
+  "opus": "Op. 36",
+  "key": "D major",
+  "tuning": "Drop D",
+  "demand": {
+    "level": 8.5,
+    "grade": 7.5,
+    "ceiling": 5.2
+  },
+  "source": {
+    "id": "pdmx",
+    "license": "CC0"
+  }
+}

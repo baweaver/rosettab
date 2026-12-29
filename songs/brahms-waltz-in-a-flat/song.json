@@ -1,0 +1,16 @@
+{
+  "title": "Waltz in A-flat",
+  "composer": "johannes-brahms",
+  "opus": "Op. 39 No. 15",
+  "key": "Eb major",
+  "tuning": "Standard",
+  "demand": {
+    "level": 6,
+    "grade": 5.6,
+    "ceiling": 4
+  },
+  "source": {
+    "id": "pdmx",
+    "license": "CC0"
+  }
+}

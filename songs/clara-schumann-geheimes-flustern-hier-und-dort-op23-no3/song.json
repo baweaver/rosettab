@@ -1,0 +1,17 @@
+{
+  "title": "Secret Whispers Here and There",
+  "composer": "clara-schumann",
+  "opus": "Op. 23 No. 3",
+  "key": "C minor",
+  "tuning": "Standard",
+  "original": "Geheimes Flüstern hier und dort",
+  "demand": {
+    "level": 7.5,
+    "grade": 6.8,
+    "ceiling": 5
+  },
+  "source": {
+    "id": "openscore",
+    "license": "CC0"
+  }
+}

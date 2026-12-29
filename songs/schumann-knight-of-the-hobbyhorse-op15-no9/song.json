@@ -1,0 +1,18 @@
+{
+  "title": "Knight of the Hobbyhorse",
+  "composer": "robert-schumann",
+  "opus": "Op. 15 No. 9",
+  "key": "A major",
+  "tuning": "Standard",
+  "demand": {
+    "level": 7,
+    "grade": 6.4,
+    "ceiling": 4.8
+  },
+  "source": {
+    "id": "dcml-schumann_kinderszenen",
+    "license": "CC BY-NC-SA 4.0",
+    "page": "https://github.com/DCMLab/schumann_kinderszenen/blob/main/MS3/n09.mscx",
+    "typed_from": "https://musescore.com/user/22249306/scores/4778176"
+  }
+}

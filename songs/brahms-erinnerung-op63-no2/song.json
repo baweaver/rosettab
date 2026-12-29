@@ -1,0 +1,17 @@
+{
+  "title": "Remembrance",
+  "composer": "johannes-brahms",
+  "opus": "Op. 63 No. 2",
+  "key": "D major",
+  "tuning": "Standard",
+  "original": "Erinnerung",
+  "demand": {
+    "level": 8.8,
+    "grade": 7.8,
+    "ceiling": 5.3
+  },
+  "source": {
+    "id": "openscore",
+    "license": "CC0"
+  }
+}

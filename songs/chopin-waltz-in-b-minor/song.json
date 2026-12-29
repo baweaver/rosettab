@@ -1,0 +1,16 @@
+{
+  "title": "Waltz in B minor",
+  "composer": "frederic-chopin",
+  "opus": "Op. 69 No. 2",
+  "key": "D minor",
+  "tuning": "Drop D",
+  "demand": {
+    "level": 8.7,
+    "grade": 7.7,
+    "ceiling": 5.2
+  },
+  "source": {
+    "id": "pdmx",
+    "license": "CC0"
+  }
+}

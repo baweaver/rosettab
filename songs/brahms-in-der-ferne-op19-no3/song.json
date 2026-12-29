@@ -1,0 +1,17 @@
+{
+  "title": "Far Away",
+  "composer": "johannes-brahms",
+  "opus": "Op. 19 No. 3",
+  "key": "G major",
+  "tuning": "Standard",
+  "original": "In der Ferne",
+  "demand": {
+    "level": 8.1,
+    "grade": 7.2,
+    "ceiling": 5.1
+  },
+  "source": {
+    "id": "openscore",
+    "license": "CC0"
+  }
+}

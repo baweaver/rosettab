@@ -1,0 +1,17 @@
+{
+  "title": "True Love",
+  "composer": "johannes-brahms",
+  "opus": "Op. 3 No. 1",
+  "key": "E minor",
+  "tuning": "Standard",
+  "original": "Liebestreu",
+  "demand": {
+    "level": 9.1,
+    "grade": 8,
+    "ceiling": 5.3
+  },
+  "source": {
+    "id": "openscore",
+    "license": "CC0"
+  }
+}

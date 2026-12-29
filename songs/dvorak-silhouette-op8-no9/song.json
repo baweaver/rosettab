@@ -1,0 +1,17 @@
+{
+  "title": "Silhouette",
+  "composer": "antonin-dvorak",
+  "opus": "Op. 8 No. 9",
+  "key": "D major",
+  "tuning": "Drop D",
+  "demand": {
+    "level": 7,
+    "grade": 6.4,
+    "ceiling": 4.8
+  },
+  "source": {
+    "id": "dcml-dvorak_silhouettes",
+    "license": "CC BY-NC-SA 4.0",
+    "page": "https://github.com/DCMLab/dvorak_silhouettes/blob/main/MS3/op08n09.mscx"
+  }
+}

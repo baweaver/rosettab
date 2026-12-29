@@ -1,0 +1,17 @@
+{
+  "title": "To the Nightingale",
+  "composer": "johannes-brahms",
+  "opus": "Op. 46 No. 4",
+  "key": "A major",
+  "tuning": "Standard",
+  "original": "An die Nachtigall",
+  "demand": {
+    "level": 8.9,
+    "grade": 7.8,
+    "ceiling": 5.3
+  },
+  "source": {
+    "id": "openscore",
+    "license": "CC0"
+  }
+}

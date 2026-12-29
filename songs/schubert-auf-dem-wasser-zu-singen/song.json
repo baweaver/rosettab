@@ -1,0 +1,17 @@
+{
+  "title": "To Be Sung on the Water",
+  "composer": "franz-schubert",
+  "opus": "D. 774",
+  "key": "A major",
+  "tuning": "Standard",
+  "original": "Auf dem Wasser zu singen",
+  "demand": {
+    "level": 9.3,
+    "grade": 8.2,
+    "ceiling": 5.4
+  },
+  "source": {
+    "id": "pdmx",
+    "license": "CC0"
+  }
+}

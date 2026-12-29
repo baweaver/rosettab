@@ -1,0 +1,17 @@
+{
+  "title": "The Murder of Murray",
+  "composer": "johannes-brahms",
+  "opus": "Op. 14 No. 3",
+  "key": "A minor",
+  "tuning": "Standard",
+  "original": "Murrays Ermordung",
+  "demand": {
+    "level": 8.1,
+    "grade": 7.3,
+    "ceiling": 5.1
+  },
+  "source": {
+    "id": "openscore",
+    "license": "CC0"
+  }
+}

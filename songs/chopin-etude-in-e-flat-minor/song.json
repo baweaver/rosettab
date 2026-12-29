@@ -1,0 +1,16 @@
+{
+  "title": "Étude in E-flat minor",
+  "composer": "frederic-chopin",
+  "opus": "Op. 10 No. 6",
+  "key": "A minor",
+  "tuning": "Standard",
+  "demand": {
+    "level": 8.9,
+    "grade": 7.9,
+    "ceiling": 5.3
+  },
+  "source": {
+    "id": "pdmx",
+    "license": "CC0"
+  }
+}

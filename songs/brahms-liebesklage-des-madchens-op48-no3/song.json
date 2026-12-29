@@ -1,0 +1,17 @@
+{
+  "title": "The Girl’s Lament of Love",
+  "composer": "johannes-brahms",
+  "opus": "Op. 48 No. 3",
+  "key": "D major",
+  "tuning": "Standard",
+  "original": "Liebesklage des Mädchens",
+  "demand": {
+    "level": 7.8,
+    "grade": 7,
+    "ceiling": 5
+  },
+  "source": {
+    "id": "openscore",
+    "license": "CC0"
+  }
+}

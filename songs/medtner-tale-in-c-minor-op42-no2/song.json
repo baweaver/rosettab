@@ -1,0 +1,17 @@
+{
+  "title": "Tale in C minor",
+  "composer": "nikolai-medtner",
+  "opus": "Op. 42 No. 2",
+  "key": "A minor",
+  "tuning": "Standard",
+  "demand": {
+    "level": 9,
+    "grade": 7.9,
+    "ceiling": 5.3
+  },
+  "source": {
+    "id": "dcml-medtner_tales",
+    "license": "CC BY-NC-SA 4.0",
+    "page": "https://github.com/DCMLab/medtner_tales/blob/main/MS3/op42n02.mscx"
+  }
+}

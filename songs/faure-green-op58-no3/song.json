@@ -1,0 +1,16 @@
+{
+  "title": "Green",
+  "composer": "gabriel-faure",
+  "opus": "Op. 58 No. 3",
+  "key": "A major",
+  "tuning": "Standard",
+  "demand": {
+    "level": 9.5,
+    "grade": 8.3,
+    "ceiling": 5.4
+  },
+  "source": {
+    "id": "openscore",
+    "license": "CC0"
+  }
+}

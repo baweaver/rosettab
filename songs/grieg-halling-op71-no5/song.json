@@ -1,0 +1,17 @@
+{
+  "title": "Halling",
+  "composer": "edvard-grieg",
+  "opus": "Op. 71 No. 5",
+  "key": "A major",
+  "tuning": "Drop D",
+  "demand": {
+    "level": 9.2,
+    "grade": 8.1,
+    "ceiling": 5.3
+  },
+  "source": {
+    "id": "dcml-grieg_lyric_pieces",
+    "license": "CC BY-NC-SA 4.0",
+    "page": "https://github.com/DCMLab/grieg_lyric_pieces/blob/main/MS3/op71n05.mscx"
+  }
+}

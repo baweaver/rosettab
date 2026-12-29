@@ -1,0 +1,16 @@
+{
+  "title": "Song to the Moon",
+  "composer": "antonin-dvorak",
+  "opus": "Rusalka",
+  "key": "A major",
+  "tuning": "Standard",
+  "demand": {
+    "level": 8.2,
+    "grade": 7.3,
+    "ceiling": 5.1
+  },
+  "source": {
+    "id": "pdmx",
+    "license": "CC0"
+  }
+}

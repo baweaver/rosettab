@@ -1,0 +1,17 @@
+{
+  "title": "You Mean to Say Something Bitter",
+  "composer": "johannes-brahms",
+  "opus": "Op. 32 No. 7",
+  "key": "G major",
+  "tuning": "Standard",
+  "original": "Bitteres zu sagen denkst du",
+  "demand": {
+    "level": 8.2,
+    "grade": 7.3,
+    "ceiling": 5.1
+  },
+  "source": {
+    "id": "openscore",
+    "license": "CC0"
+  }
+}

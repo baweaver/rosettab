@@ -1,0 +1,15 @@
+{
+  "title": "Adeste Fideles",
+  "composer": "john-francis-wade",
+  "key": "G major",
+  "tuning": "Standard",
+  "demand": {
+    "level": 6.7,
+    "grade": 6.1,
+    "ceiling": 4.2
+  },
+  "source": {
+    "id": "pdmx",
+    "license": "CC0"
+  }
+}

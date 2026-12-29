@@ -1,0 +1,16 @@
+{
+  "title": "Minute Waltz",
+  "composer": "frederic-chopin",
+  "opus": "Op. 64 No. 1",
+  "key": "D major",
+  "tuning": "Drop D",
+  "demand": {
+    "level": 8.4,
+    "grade": 7.5,
+    "ceiling": 5.2
+  },
+  "source": {
+    "id": "pdmx",
+    "license": "CC0"
+  }
+}

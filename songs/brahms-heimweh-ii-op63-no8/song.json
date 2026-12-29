@@ -1,0 +1,17 @@
+{
+  "title": "Homesickness II",
+  "composer": "johannes-brahms",
+  "opus": "Op. 63 No. 8",
+  "key": "D major",
+  "tuning": "Standard",
+  "original": "Heimweh II",
+  "demand": {
+    "level": 9.2,
+    "grade": 8.1,
+    "ceiling": 5.3
+  },
+  "source": {
+    "id": "openscore",
+    "license": "CC0"
+  }
+}

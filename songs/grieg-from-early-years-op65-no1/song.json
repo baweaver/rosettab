@@ -1,0 +1,18 @@
+{
+  "title": "From Early Years",
+  "composer": "edvard-grieg",
+  "opus": "Op. 65 No. 1",
+  "key": "E major",
+  "tuning": "Standard",
+  "demand": {
+    "level": 9.8,
+    "grade": 8.5,
+    "ceiling": 5.5
+  },
+  "source": {
+    "id": "dcml-grieg_lyric_pieces",
+    "license": "CC BY-NC-SA 4.0",
+    "page": "https://github.com/DCMLab/grieg_lyric_pieces/blob/main/MS3/op65n01.mscx",
+    "typed_from": "https://musescore.com/user/20116201/scores/3913986"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "title": "The River That Rushed Past Me",
+  "composer": "johannes-brahms",
+  "opus": "Op. 32 No. 4",
+  "key": "G minor",
+  "tuning": "Standard",
+  "original": "Der Strom, der neben mir verrauschte",
+  "demand": {
+    "level": 9.3,
+    "grade": 8.2,
+    "ceiling": 5.4
+  },
+  "source": {
+    "id": "openscore",
+    "license": "CC0"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "title": "Love’s Magic",
+  "composer": "clara-schumann",
+  "opus": "Op. 13 No. 3",
+  "key": "G major",
+  "tuning": "Standard",
+  "original": "Liebeszauber",
+  "demand": {
+    "level": 10.9,
+    "grade": 9.4,
+    "ceiling": 5.7
+  },
+  "source": {
+    "id": "openscore",
+    "license": "CC0"
+  }
+}

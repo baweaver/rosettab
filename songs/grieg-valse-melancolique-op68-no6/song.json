@@ -1,0 +1,17 @@
+{
+  "title": "Valse mélancolique",
+  "composer": "edvard-grieg",
+  "opus": "Op. 68 No. 6",
+  "key": "G minor",
+  "tuning": "Standard",
+  "demand": {
+    "level": 8.6,
+    "grade": 7.6,
+    "ceiling": 5.2
+  },
+  "source": {
+    "id": "dcml-grieg_lyric_pieces",
+    "license": "CC BY-NC-SA 4.0",
+    "page": "https://github.com/DCMLab/grieg_lyric_pieces/blob/main/MS3/op68n06.mscx"
+  }
+}

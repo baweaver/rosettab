@@ -1,0 +1,16 @@
+{
+  "title": "Serenade (arr. Mertz)",
+  "composer": "franz-schubert",
+  "opus": "D. 957 No. 4",
+  "key": "A minor",
+  "tuning": "Standard",
+  "demand": {
+    "level": 9.5,
+    "grade": 8.3,
+    "ceiling": 5.4
+  },
+  "source": {
+    "id": "pdmx",
+    "license": "CC0"
+  }
+}

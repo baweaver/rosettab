@@ -1,0 +1,16 @@
+{
+  "title": "A Clymène",
+  "composer": "gabriel-faure",
+  "opus": "Op. 58 No. 4",
+  "key": "E minor",
+  "tuning": "Standard",
+  "demand": {
+    "level": 9,
+    "grade": 7.9,
+    "ceiling": 5.3
+  },
+  "source": {
+    "id": "openscore",
+    "license": "CC0"
+  }
+}

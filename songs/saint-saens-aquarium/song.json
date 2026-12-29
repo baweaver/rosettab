@@ -1,0 +1,16 @@
+{
+  "title": "Aquarium",
+  "composer": "camille-saint-saens",
+  "opus": "The Carnival of the Animals",
+  "key": "A minor",
+  "tuning": "Standard",
+  "demand": {
+    "level": 10,
+    "grade": 8.7,
+    "ceiling": 5.5
+  },
+  "source": {
+    "id": "pdmx",
+    "license": "CC0"
+  }
+}

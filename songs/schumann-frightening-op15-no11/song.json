@@ -1,0 +1,18 @@
+{
+  "title": "Frightening",
+  "composer": "robert-schumann",
+  "opus": "Op. 15 No. 11",
+  "key": "E minor",
+  "tuning": "Standard",
+  "demand": {
+    "level": 7.4,
+    "grade": 6.7,
+    "ceiling": 4.9
+  },
+  "source": {
+    "id": "dcml-schumann_kinderszenen",
+    "license": "CC BY-NC-SA 4.0",
+    "page": "https://github.com/DCMLab/schumann_kinderszenen/blob/main/MS3/n11.mscx",
+    "typed_from": "https://musescore.com/user/22249306/scores/4778176"
+  }
+}

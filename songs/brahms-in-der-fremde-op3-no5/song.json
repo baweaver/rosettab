@@ -1,0 +1,17 @@
+{
+  "title": "In a Foreign Land",
+  "composer": "johannes-brahms",
+  "opus": "Op. 3 No. 5",
+  "key": "A minor",
+  "tuning": "Standard",
+  "original": "In der Fremde",
+  "demand": {
+    "level": 8,
+    "grade": 7.2,
+    "ceiling": 5.1
+  },
+  "source": {
+    "id": "openscore",
+    "license": "CC0"
+  }
+}

@@ -1,0 +1,649 @@
+{
+  "brahms-in-stiller-nacht": {
+    "source": "mutopia",
+    "page": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1709",
+    "editors": [
+      "Klaus Rettinghaus"
+    ],
+    "license": "CC BY 4.0"
+  },
+  "brahms-intermezzo-op118-no6": {
+    "source": "snortum",
+    "page": "https://github.com/ksnortum/brahms-opus-118",
+    "editors": [
+      "Knute Snortum"
+    ]
+  },
+  "brahms-romanze-op118-no5": {
+    "source": "snortum",
+    "page": "https://github.com/ksnortum/brahms-opus-118",
+    "editors": [
+      "Knute Snortum"
+    ]
+  },
+  "brahms-sapphische-ode-op94-no4": {
+    "source": "mutopia",
+    "page": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=580",
+    "editors": [
+      "Daniel Johnson"
+    ]
+  },
+  "dvorak-silhouette-op8-no1": {
+    "source": "dcml-dvorak_silhouettes",
+    "page": "https://github.com/DCMLab/dvorak_silhouettes/blob/main/MS3/op08n01.mscx"
+  },
+  "dvorak-silhouette-op8-no10": {
+    "source": "dcml-dvorak_silhouettes",
+    "page": "https://github.com/DCMLab/dvorak_silhouettes/blob/main/MS3/op08n10.mscx"
+  },
+  "dvorak-silhouette-op8-no11": {
+    "source": "dcml-dvorak_silhouettes",
+    "page": "https://github.com/DCMLab/dvorak_silhouettes/blob/main/MS3/op08n11.mscx"
+  },
+  "dvorak-silhouette-op8-no12": {
+    "source": "dcml-dvorak_silhouettes",
+    "page": "https://github.com/DCMLab/dvorak_silhouettes/blob/main/MS3/op08n12.mscx"
+  },
+  "dvorak-silhouette-op8-no2": {
+    "source": "dcml-dvorak_silhouettes",
+    "page": "https://github.com/DCMLab/dvorak_silhouettes/blob/main/MS3/op08n02.mscx"
+  },
+  "dvorak-silhouette-op8-no3": {
+    "source": "dcml-dvorak_silhouettes",
+    "page": "https://github.com/DCMLab/dvorak_silhouettes/blob/main/MS3/op08n03.mscx"
+  },
+  "dvorak-silhouette-op8-no4": {
+    "source": "dcml-dvorak_silhouettes",
+    "page": "https://github.com/DCMLab/dvorak_silhouettes/blob/main/MS3/op08n04.mscx"
+  },
+  "dvorak-silhouette-op8-no5": {
+    "source": "dcml-dvorak_silhouettes",
+    "page": "https://github.com/DCMLab/dvorak_silhouettes/blob/main/MS3/op08n05.mscx"
+  },
+  "dvorak-silhouette-op8-no6": {
+    "source": "dcml-dvorak_silhouettes",
+    "page": "https://github.com/DCMLab/dvorak_silhouettes/blob/main/MS3/op08n06.mscx"
+  },
+  "dvorak-silhouette-op8-no7": {
+    "source": "dcml-dvorak_silhouettes",
+    "page": "https://github.com/DCMLab/dvorak_silhouettes/blob/main/MS3/op08n07.mscx"
+  },
+  "dvorak-silhouette-op8-no8": {
+    "source": "dcml-dvorak_silhouettes",
+    "page": "https://github.com/DCMLab/dvorak_silhouettes/blob/main/MS3/op08n08.mscx"
+  },
+  "dvorak-silhouette-op8-no9": {
+    "source": "dcml-dvorak_silhouettes",
+    "page": "https://github.com/DCMLab/dvorak_silhouettes/blob/main/MS3/op08n09.mscx"
+  },
+  "grieg-album-leaf-op12-no7": {
+    "source": "dcml-grieg_lyric_pieces",
+    "page": "https://github.com/DCMLab/grieg_lyric_pieces/blob/main/MS3/op12n07.mscx"
+  },
+  "grieg-album-leaf-op47-no2": {
+    "source": "dcml-grieg_lyric_pieces",
+    "page": "https://github.com/DCMLab/grieg_lyric_pieces/blob/main/MS3/op47n02.mscx",
+    "typed_from": "https://musescore.com/mooing/scores/3490086"
+  },
+  "grieg-arietta-op12-no1": {
+    "source": "dcml-grieg_lyric_pieces",
+    "page": "https://github.com/DCMLab/grieg_lyric_pieces/blob/main/MS3/op12n01.mscx"
+  },
+  "grieg-at-the-cradle-op68-no5": {
+    "source": "dcml-grieg_lyric_pieces",
+    "page": "https://github.com/DCMLab/grieg_lyric_pieces/blob/main/MS3/op68n05.mscx"
+  },
+  "grieg-at-your-feet-op68-no3": {
+    "source": "dcml-grieg_lyric_pieces",
+    "page": "https://github.com/DCMLab/grieg_lyric_pieces/blob/main/MS3/op68n03.mscx"
+  },
+  "grieg-ballad-op65-no5": {
+    "source": "dcml-grieg_lyric_pieces",
+    "page": "https://github.com/DCMLab/grieg_lyric_pieces/blob/main/MS3/op65n05.mscx"
+  },
+  "grieg-bell-ringing-op54-no6": {
+    "source": "dcml-grieg_lyric_pieces",
+    "page": "https://github.com/DCMLab/grieg_lyric_pieces/blob/main/MS3/op54n06.mscx"
+  },
+  "grieg-berceuse-op38-no1": {
+    "source": "dcml-grieg_lyric_pieces",
+    "page": "https://github.com/DCMLab/grieg_lyric_pieces/blob/main/MS3/op38n01.mscx"
+  },
+  "grieg-brooklet-op62-no4": {
+    "source": "dcml-grieg_lyric_pieces",
+    "page": "https://github.com/DCMLab/grieg_lyric_pieces/blob/main/MS3/op62n04.mscx"
+  },
+  "grieg-butterfly-op43-no1": {
+    "source": "dcml-grieg_lyric_pieces",
+    "page": "https://github.com/DCMLab/grieg_lyric_pieces/blob/main/MS3/op43n01.mscx"
+  },
+  "grieg-canon-op38-no8": {
+    "source": "dcml-grieg_lyric_pieces",
+    "page": "https://github.com/DCMLab/grieg_lyric_pieces/blob/main/MS3/op38n08.mscx"
+  },
+  "grieg-elegy-op38-no6": {
+    "source": "dcml-grieg_lyric_pieces",
+    "page": "https://github.com/DCMLab/grieg_lyric_pieces/blob/main/MS3/op38n06.mscx"
+  },
+  "grieg-elegy-op47-no7": {
+    "source": "dcml-grieg_lyric_pieces",
+    "page": "https://github.com/DCMLab/grieg_lyric_pieces/blob/main/MS3/op47n07.mscx"
+  },
+  "grieg-elves-dance-op12-no4": {
+    "source": "dcml-grieg_lyric_pieces",
+    "page": "https://github.com/DCMLab/grieg_lyric_pieces/blob/main/MS3/op12n04.mscx",
+    "typed_from": "https://musescore.com/user/9292486/scores/5219569"
+  },
+  "grieg-erotikon-op43-no5": {
+    "source": "dcml-grieg_lyric_pieces",
+    "page": "https://github.com/DCMLab/grieg_lyric_pieces/blob/main/MS3/op43n05.mscx"
+  },
+  "grieg-evening-in-the-mountains-op68-no4": {
+    "source": "dcml-grieg_lyric_pieces",
+    "page": "https://github.com/DCMLab/grieg_lyric_pieces/blob/main/MS3/op68n04.mscx"
+  },
+  "grieg-folk-melody-op12-no5": {
+    "source": "dcml-grieg_lyric_pieces",
+    "page": "https://github.com/DCMLab/grieg_lyric_pieces/blob/main/MS3/op12n05.mscx"
+  },
+  "grieg-folk-song-op38-no2": {
+    "source": "dcml-grieg_lyric_pieces",
+    "page": "https://github.com/DCMLab/grieg_lyric_pieces/blob/main/MS3/op38n02.mscx"
+  },
+  "grieg-french-serenade-op62-no3": {
+    "source": "dcml-grieg_lyric_pieces",
+    "page": "https://github.com/DCMLab/grieg_lyric_pieces/blob/main/MS3/op62n03.mscx"
+  },
+  "grieg-from-early-years-op65-no1": {
+    "source": "dcml-grieg_lyric_pieces",
+    "page": "https://github.com/DCMLab/grieg_lyric_pieces/blob/main/MS3/op65n01.mscx",
+    "typed_from": "https://musescore.com/user/20116201/scores/3913986"
+  },
+  "grieg-gade-op57-no2": {
+    "source": "dcml-grieg_lyric_pieces",
+    "page": "https://github.com/DCMLab/grieg_lyric_pieces/blob/main/MS3/op57n02.mscx"
+  },
+  "grieg-gangar-op54-no2": {
+    "source": "dcml-grieg_lyric_pieces",
+    "page": "https://github.com/DCMLab/grieg_lyric_pieces/blob/main/MS3/op54n02.mscx"
+  },
+  "grieg-gone-op71-no6": {
+    "source": "dcml-grieg_lyric_pieces",
+    "page": "https://github.com/DCMLab/grieg_lyric_pieces/blob/main/MS3/op71n06.mscx"
+  },
+  "grieg-grandmothers-minuet-op68-no2": {
+    "source": "dcml-grieg_lyric_pieces",
+    "page": "https://github.com/DCMLab/grieg_lyric_pieces/blob/main/MS3/op68n02.mscx"
+  },
+  "grieg-gratitude-op62-no2": {
+    "source": "dcml-grieg_lyric_pieces",
+    "page": "https://github.com/DCMLab/grieg_lyric_pieces/blob/main/MS3/op62n02.mscx"
+  },
+  "grieg-halling-op38-no4": {
+    "source": "dcml-grieg_lyric_pieces",
+    "page": "https://github.com/DCMLab/grieg_lyric_pieces/blob/main/MS3/op38n04.mscx"
+  },
+  "grieg-halling-op47-no4": {
+    "source": "dcml-grieg_lyric_pieces",
+    "page": "https://github.com/DCMLab/grieg_lyric_pieces/blob/main/MS3/op47n04.mscx"
+  },
+  "grieg-halling-op71-no5": {
+    "source": "dcml-grieg_lyric_pieces",
+    "page": "https://github.com/DCMLab/grieg_lyric_pieces/blob/main/MS3/op71n05.mscx"
+  },
+  "grieg-homesickness-op57-no6": {
+    "source": "dcml-grieg_lyric_pieces",
+    "page": "https://github.com/DCMLab/grieg_lyric_pieces/blob/main/MS3/op57n06.mscx"
+  },
+  "grieg-homeward-op62-no6": {
+    "source": "dcml-grieg_lyric_pieces",
+    "page": "https://github.com/DCMLab/grieg_lyric_pieces/blob/main/MS3/op62n06.mscx"
+  },
+  "grieg-illusion-op57-no3": {
+    "source": "dcml-grieg_lyric_pieces",
+    "page": "https://github.com/DCMLab/grieg_lyric_pieces/blob/main/MS3/op57n03.mscx"
+  },
+  "grieg-in-my-homeland-op43-no3": {
+    "source": "dcml-grieg_lyric_pieces",
+    "page": "https://github.com/DCMLab/grieg_lyric_pieces/blob/main/MS3/op43n03.mscx"
+  },
+  "grieg-leaping-dance-op38-no5": {
+    "source": "dcml-grieg_lyric_pieces",
+    "page": "https://github.com/DCMLab/grieg_lyric_pieces/blob/main/MS3/op38n05.mscx"
+  },
+  "grieg-leaping-dance-op47-no6": {
+    "source": "dcml-grieg_lyric_pieces",
+    "page": "https://github.com/DCMLab/grieg_lyric_pieces/blob/main/MS3/op47n06.mscx"
+  },
+  "grieg-little-bird-op43-no4": {
+    "source": "dcml-grieg_lyric_pieces",
+    "page": "https://github.com/DCMLab/grieg_lyric_pieces/blob/main/MS3/op43n04.mscx"
+  },
+  "grieg-lonely-wanderer-op43-no2": {
+    "source": "dcml-grieg_lyric_pieces",
+    "page": "https://github.com/DCMLab/grieg_lyric_pieces/blob/main/MS3/op43n02.mscx"
+  },
+  "grieg-march-of-the-trolls-op54-no3": {
+    "source": "dcml-grieg_lyric_pieces",
+    "page": "https://github.com/DCMLab/grieg_lyric_pieces/blob/main/MS3/op54n03.mscx",
+    "typed_from": "https://musescore.com/score/165208"
+  },
+  "grieg-melancholy-op47-no5": {
+    "source": "dcml-grieg_lyric_pieces",
+    "page": "https://github.com/DCMLab/grieg_lyric_pieces/blob/main/MS3/op47n05.mscx"
+  },
+  "grieg-melancholy-op65-no3": {
+    "source": "dcml-grieg_lyric_pieces",
+    "page": "https://github.com/DCMLab/grieg_lyric_pieces/blob/main/MS3/op65n03.mscx"
+  },
+  "grieg-melody-op38-no3": {
+    "source": "dcml-grieg_lyric_pieces",
+    "page": "https://github.com/DCMLab/grieg_lyric_pieces/blob/main/MS3/op38n03.mscx"
+  },
+  "grieg-melody-op47-no3": {
+    "source": "dcml-grieg_lyric_pieces",
+    "page": "https://github.com/DCMLab/grieg_lyric_pieces/blob/main/MS3/op47n03.mscx"
+  },
+  "grieg-national-song-op12-no8": {
+    "source": "dcml-grieg_lyric_pieces",
+    "page": "https://github.com/DCMLab/grieg_lyric_pieces/blob/main/MS3/op12n08.mscx"
+  },
+  "grieg-norwegian-melody-op12-no6": {
+    "source": "dcml-grieg_lyric_pieces",
+    "page": "https://github.com/DCMLab/grieg_lyric_pieces/blob/main/MS3/op12n06.mscx"
+  },
+  "grieg-notturno-op54-no4": {
+    "source": "dcml-grieg_lyric_pieces",
+    "page": "https://github.com/DCMLab/grieg_lyric_pieces/blob/main/MS3/op54n04.mscx"
+  },
+  "grieg-once-upon-a-time-op71-no1": {
+    "source": "dcml-grieg_lyric_pieces",
+    "page": "https://github.com/DCMLab/grieg_lyric_pieces/blob/main/MS3/op71n01.mscx"
+  },
+  "grieg-peace-of-the-woods-op71-no4": {
+    "source": "dcml-grieg_lyric_pieces",
+    "page": "https://github.com/DCMLab/grieg_lyric_pieces/blob/main/MS3/op71n04.mscx"
+  },
+  "grieg-peasants-song-op65-no2": {
+    "source": "dcml-grieg_lyric_pieces",
+    "page": "https://github.com/DCMLab/grieg_lyric_pieces/blob/main/MS3/op65n02.mscx"
+  },
+  "grieg-phantom-op62-no5": {
+    "source": "dcml-grieg_lyric_pieces",
+    "page": "https://github.com/DCMLab/grieg_lyric_pieces/blob/main/MS3/op62n05.mscx"
+  },
+  "grieg-puck-op71-no3": {
+    "source": "dcml-grieg_lyric_pieces",
+    "page": "https://github.com/DCMLab/grieg_lyric_pieces/blob/main/MS3/op71n03.mscx"
+  },
+  "grieg-remembrances-op71-no7": {
+    "source": "dcml-grieg_lyric_pieces",
+    "page": "https://github.com/DCMLab/grieg_lyric_pieces/blob/main/MS3/op71n07.mscx"
+  },
+  "grieg-sailors-song-op68-no1": {
+    "source": "dcml-grieg_lyric_pieces",
+    "page": "https://github.com/DCMLab/grieg_lyric_pieces/blob/main/MS3/op68n01.mscx"
+  },
+  "grieg-salon-op65-no4": {
+    "source": "dcml-grieg_lyric_pieces",
+    "page": "https://github.com/DCMLab/grieg_lyric_pieces/blob/main/MS3/op65n04.mscx"
+  },
+  "grieg-scherzo-op54-no5": {
+    "source": "dcml-grieg_lyric_pieces",
+    "page": "https://github.com/DCMLab/grieg_lyric_pieces/blob/main/MS3/op54n05.mscx"
+  },
+  "grieg-secret-op57-no4": {
+    "source": "dcml-grieg_lyric_pieces",
+    "page": "https://github.com/DCMLab/grieg_lyric_pieces/blob/main/MS3/op57n04.mscx"
+  },
+  "grieg-she-dances-op57-no5": {
+    "source": "dcml-grieg_lyric_pieces",
+    "page": "https://github.com/DCMLab/grieg_lyric_pieces/blob/main/MS3/op57n05.mscx"
+  },
+  "grieg-shepherds-boy-op54-no1": {
+    "source": "dcml-grieg_lyric_pieces",
+    "page": "https://github.com/DCMLab/grieg_lyric_pieces/blob/main/MS3/op54n01.mscx"
+  },
+  "grieg-summer-evening-op71-no2": {
+    "source": "dcml-grieg_lyric_pieces",
+    "page": "https://github.com/DCMLab/grieg_lyric_pieces/blob/main/MS3/op71n02.mscx"
+  },
+  "grieg-sylph-op62-no1": {
+    "source": "dcml-grieg_lyric_pieces",
+    "page": "https://github.com/DCMLab/grieg_lyric_pieces/blob/main/MS3/op62n01.mscx"
+  },
+  "grieg-to-spring-op43-no6": {
+    "source": "dcml-grieg_lyric_pieces",
+    "page": "https://github.com/DCMLab/grieg_lyric_pieces/blob/main/MS3/op43n06.mscx"
+  },
+  "grieg-valse-impromptu-op47-no1": {
+    "source": "dcml-grieg_lyric_pieces",
+    "page": "https://github.com/DCMLab/grieg_lyric_pieces/blob/main/MS3/op47n01.mscx"
+  },
+  "grieg-valse-melancolique-op68-no6": {
+    "source": "dcml-grieg_lyric_pieces",
+    "page": "https://github.com/DCMLab/grieg_lyric_pieces/blob/main/MS3/op68n06.mscx"
+  },
+  "grieg-vanished-days-op57-no1": {
+    "source": "dcml-grieg_lyric_pieces",
+    "page": "https://github.com/DCMLab/grieg_lyric_pieces/blob/main/MS3/op57n01.mscx"
+  },
+  "grieg-waltz-op12-no2": {
+    "source": "dcml-grieg_lyric_pieces",
+    "page": "https://github.com/DCMLab/grieg_lyric_pieces/blob/main/MS3/op12n02.mscx"
+  },
+  "grieg-waltz-op38-no7": {
+    "source": "dcml-grieg_lyric_pieces",
+    "page": "https://github.com/DCMLab/grieg_lyric_pieces/blob/main/MS3/op38n07.mscx"
+  },
+  "grieg-watchmans-song-op12-no3": {
+    "source": "dcml-grieg_lyric_pieces",
+    "page": "https://github.com/DCMLab/grieg_lyric_pieces/blob/main/MS3/op12n03.mscx"
+  },
+  "grieg-wedding-day-at-troldhaugen-op65-no6": {
+    "source": "dcml-grieg_lyric_pieces",
+    "page": "https://github.com/DCMLab/grieg_lyric_pieces/blob/main/MS3/op65n06.mscx",
+    "typed_from": "https://musescore.com/score/118616"
+  },
+  "medtner-dancing-tale-op48-no1": {
+    "source": "dcml-medtner_tales",
+    "page": "https://github.com/DCMLab/medtner_tales/blob/main/MS3/op48n01.mscx"
+  },
+  "medtner-elven-tale-op48-no2": {
+    "source": "dcml-medtner_tales",
+    "page": "https://github.com/DCMLab/medtner_tales/blob/main/MS3/op48n02.mscx"
+  },
+  "medtner-ophelias-song-op14-no1": {
+    "source": "dcml-medtner_tales",
+    "page": "https://github.com/DCMLab/medtner_tales/blob/main/MS3/op14n01.mscx"
+  },
+  "medtner-russian-tale-op42-no1": {
+    "source": "dcml-medtner_tales",
+    "page": "https://github.com/DCMLab/medtner_tales/blob/main/MS3/op42n01.mscx"
+  },
+  "medtner-tale-in-a-minor-op35-no3": {
+    "source": "dcml-medtner_tales",
+    "page": "https://github.com/DCMLab/medtner_tales/blob/main/MS3/op35n03.mscx"
+  },
+  "medtner-tale-in-c-major-op35-no1": {
+    "source": "dcml-medtner_tales",
+    "page": "https://github.com/DCMLab/medtner_tales/blob/main/MS3/op35n01.mscx"
+  },
+  "medtner-tale-in-c-minor-op42-no2": {
+    "source": "dcml-medtner_tales",
+    "page": "https://github.com/DCMLab/medtner_tales/blob/main/MS3/op42n02.mscx"
+  },
+  "medtner-tale-in-c-minor-op8-no1": {
+    "source": "dcml-medtner_tales",
+    "page": "https://github.com/DCMLab/medtner_tales/blob/main/MS3/op08n01.mscx"
+  },
+  "medtner-tale-in-c-sharp-minor-op35-no4": {
+    "source": "dcml-medtner_tales",
+    "page": "https://github.com/DCMLab/medtner_tales/blob/main/MS3/op35n04.mscx"
+  },
+  "medtner-tale-in-d-minor-op34-no4": {
+    "source": "dcml-medtner_tales",
+    "page": "https://github.com/DCMLab/medtner_tales/blob/main/MS3/op34n04.mscx"
+  },
+  "medtner-tale-in-e-flat-major-op26-no1": {
+    "source": "dcml-medtner_tales",
+    "page": "https://github.com/DCMLab/medtner_tales/blob/main/MS3/op26n01.mscx"
+  },
+  "medtner-tale-in-e-flat-major-op26-no2": {
+    "source": "dcml-medtner_tales",
+    "page": "https://github.com/DCMLab/medtner_tales/blob/main/MS3/op26n02.mscx"
+  },
+  "medtner-tale-in-e-minor-op34-no2": {
+    "source": "dcml-medtner_tales",
+    "page": "https://github.com/DCMLab/medtner_tales/blob/main/MS3/op34n02.mscx"
+  },
+  "medtner-tale-in-f-sharp-minor-op26-no4": {
+    "source": "dcml-medtner_tales",
+    "page": "https://github.com/DCMLab/medtner_tales/blob/main/MS3/op26n04.mscx"
+  },
+  "medtner-tale-in-g-major-op35-no2": {
+    "source": "dcml-medtner_tales",
+    "page": "https://github.com/DCMLab/medtner_tales/blob/main/MS3/op35n02.mscx"
+  },
+  "medtner-tale-in-g-sharp-minor-op42-no3": {
+    "source": "dcml-medtner_tales",
+    "page": "https://github.com/DCMLab/medtner_tales/blob/main/MS3/op42n03.mscx"
+  },
+  "medtner-tale-op26-no3": {
+    "source": "dcml-medtner_tales",
+    "page": "https://github.com/DCMLab/medtner_tales/blob/main/MS3/op26n03.mscx"
+  },
+  "medtner-the-magic-violin-op34-no1": {
+    "source": "dcml-medtner_tales",
+    "page": "https://github.com/DCMLab/medtner_tales/blob/main/MS3/op34n01.mscx"
+  },
+  "medtner-wood-spirit-op34-no3": {
+    "source": "dcml-medtner_tales",
+    "page": "https://github.com/DCMLab/medtner_tales/blob/main/MS3/op34n03.mscx"
+  },
+  "rachmaninoff-piano-concerto-no-2-1st-movement": {
+    "source": "tirol",
+    "page": "https://tirolmusic.blogspot.com",
+    "editors": [
+      "Tirol"
+    ]
+  },
+  "rachmaninoff-piano-concerto-no-2-2nd-movement": {
+    "source": "tirol",
+    "page": "https://tirolmusic.blogspot.com",
+    "editors": [
+      "Tirol"
+    ]
+  },
+  "rachmaninoff-piano-concerto-no-2-3rd-movement": {
+    "source": "tirol",
+    "page": "https://tirolmusic.blogspot.com",
+    "editors": [
+      "Tirol"
+    ]
+  },
+  "rachmaninoff-prelude-in-a-flat-major-op23-no8": {
+    "source": "mutopia",
+    "page": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=2057",
+    "editors": [
+      "Glen Larsen"
+    ]
+  },
+  "rachmaninoff-prelude-in-b-flat-major-op23-no2": {
+    "source": "mutopia",
+    "page": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1960",
+    "editors": [
+      "Abel Cheung"
+    ]
+  },
+  "rachmaninoff-prelude-in-c-sharp-minor-op3-no2": {
+    "source": "mutopia",
+    "page": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=2033",
+    "editors": [
+      "Petro Kostandy"
+    ]
+  },
+  "rachmaninoff-prelude-in-d-minor-op23-no3": {
+    "source": "mutopia",
+    "page": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1990",
+    "editors": [
+      "Abel Cheung"
+    ]
+  },
+  "rachmaninoff-prelude-in-e-flat-major-op23-no6": {
+    "source": "mutopia",
+    "page": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1996",
+    "editors": [
+      "Abel Cheung"
+    ]
+  },
+  "rachmaninoff-prelude-in-e-flat-minor-op23-no9": {
+    "source": "mutopia",
+    "page": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=2052",
+    "editors": [
+      "Joram Berger"
+    ]
+  },
+  "rachmaninoff-prelude-in-f-sharp-minor-op23-no1": {
+    "source": "mutopia",
+    "page": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1958",
+    "editors": [
+      "Abel Cheung"
+    ]
+  },
+  "rachmaninoff-prelude-in-g-flat-major-op23-no10": {
+    "source": "mutopia",
+    "page": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=2058",
+    "editors": [
+      "Joshua Nichols"
+    ]
+  },
+  "rachmaninoff-prelude-in-g-minor-op23-no5": {
+    "source": "mutopia",
+    "page": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=2001",
+    "editors": [
+      "Joram Berger"
+    ]
+  },
+  "rachmaninoff-prelude-op23-no4": {
+    "source": "mutopia",
+    "page": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1993",
+    "editors": [
+      "Abel Cheung"
+    ]
+  },
+  "rachmaninoff-prelude-op32-no5": {
+    "source": "asap",
+    "page": "https://github.com/fosfrancesco/asap-dataset",
+    "typed_from": "https://musescore.com/user/201415/scores/4144836"
+  },
+  "schumann-a-curious-story-op15-no2": {
+    "source": "dcml-schumann_kinderszenen",
+    "page": "https://github.com/DCMLab/schumann_kinderszenen/blob/main/MS3/n02.mscx",
+    "typed_from": "https://musescore.com/user/22249306/scores/4778176"
+  },
+  "schumann-almost-too-serious-op15-no10": {
+    "source": "dcml-schumann_kinderszenen",
+    "page": "https://github.com/DCMLab/schumann_kinderszenen/blob/main/MS3/n10.mscx",
+    "typed_from": "https://musescore.com/user/22249306/scores/4778176"
+  },
+  "schumann-an-important-event-op15-no6": {
+    "source": "dcml-schumann_kinderszenen",
+    "page": "https://github.com/DCMLab/schumann_kinderszenen/blob/main/MS3/n06.mscx",
+    "typed_from": "https://musescore.com/user/22249306/scores/4778176"
+  },
+  "schumann-at-the-fireside-op15-no8": {
+    "source": "dcml-schumann_kinderszenen",
+    "page": "https://github.com/DCMLab/schumann_kinderszenen/blob/main/MS3/n08.mscx",
+    "typed_from": "https://musescore.com/user/22249306/scores/4778176"
+  },
+  "schumann-blind-mans-buff-op15-no3": {
+    "source": "dcml-schumann_kinderszenen",
+    "page": "https://github.com/DCMLab/schumann_kinderszenen/blob/main/MS3/n03.mscx",
+    "typed_from": "https://musescore.com/user/22249306/scores/4778176"
+  },
+  "schumann-child-falling-asleep-op15-no12": {
+    "source": "dcml-schumann_kinderszenen",
+    "page": "https://github.com/DCMLab/schumann_kinderszenen/blob/main/MS3/n12.mscx",
+    "typed_from": "https://musescore.com/user/22249306/scores/4778176"
+  },
+  "schumann-frightening-op15-no11": {
+    "source": "dcml-schumann_kinderszenen",
+    "page": "https://github.com/DCMLab/schumann_kinderszenen/blob/main/MS3/n11.mscx",
+    "typed_from": "https://musescore.com/user/22249306/scores/4778176"
+  },
+  "schumann-happy-enough-op15-no5": {
+    "source": "dcml-schumann_kinderszenen",
+    "page": "https://github.com/DCMLab/schumann_kinderszenen/blob/main/MS3/n05.mscx",
+    "typed_from": "https://musescore.com/user/22249306/scores/4778176"
+  },
+  "schumann-knight-of-the-hobbyhorse-op15-no9": {
+    "source": "dcml-schumann_kinderszenen",
+    "page": "https://github.com/DCMLab/schumann_kinderszenen/blob/main/MS3/n09.mscx",
+    "typed_from": "https://musescore.com/user/22249306/scores/4778176"
+  },
+  "schumann-of-foreign-lands-op15-no1": {
+    "source": "mutopia",
+    "page": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=354",
+    "editors": [
+      "Ying-Chun Liu"
+    ]
+  },
+  "schumann-pleading-child-op15-no4": {
+    "source": "dcml-schumann_kinderszenen",
+    "page": "https://github.com/DCMLab/schumann_kinderszenen/blob/main/MS3/n04.mscx",
+    "typed_from": "https://musescore.com/user/22249306/scores/4778176"
+  },
+  "schumann-the-poet-speaks-op15-no13": {
+    "source": "dcml-schumann_kinderszenen",
+    "page": "https://github.com/DCMLab/schumann_kinderszenen/blob/main/MS3/n13.mscx",
+    "typed_from": "https://musescore.com/user/22249306/scores/4778176"
+  },
+  "schumann-traumerei-op15-no7": {
+    "source": "mutopia",
+    "page": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=504",
+    "editors": [
+      "Ying-Chun Liu"
+    ]
+  },
+  "scriabin-etude-op8-no11": {
+    "source": "snortum",
+    "page": "https://github.com/ksnortum/scriabin-opus-8",
+    "editors": [
+      "Knute Snortum"
+    ]
+  },
+  "tchaikovsky-april-op37a-no4": {
+    "source": "dcml-tchaikovsky_seasons",
+    "page": "https://github.com/DCMLab/tchaikovsky_seasons/blob/main/MS3/op37a04.mscx"
+  },
+  "tchaikovsky-august-harvest-op37a-no8": {
+    "source": "dcml-tchaikovsky_seasons",
+    "page": "https://github.com/DCMLab/tchaikovsky_seasons/blob/main/MS3/op37a08.mscx"
+  },
+  "tchaikovsky-december-op37a-no12": {
+    "source": "dcml-tchaikovsky_seasons",
+    "page": "https://github.com/DCMLab/tchaikovsky_seasons/blob/main/MS3/op37a12.mscx"
+  },
+  "tchaikovsky-february-carnival-op37a-no2": {
+    "source": "dcml-tchaikovsky_seasons",
+    "page": "https://github.com/DCMLab/tchaikovsky_seasons/blob/main/MS3/op37a02.mscx",
+    "typed_from": "https://musescore.com/user/12839876/scores/3448281"
+  },
+  "tchaikovsky-january-at-the-fireside-op37a-no1": {
+    "source": "dcml-tchaikovsky_seasons",
+    "page": "https://github.com/DCMLab/tchaikovsky_seasons/blob/main/MS3/op37a01.mscx",
+    "typed_from": "https://musescore.com/user/12839876/scores/3444321"
+  },
+  "tchaikovsky-july-song-of-the-reaper-op37a-no7": {
+    "source": "dcml-tchaikovsky_seasons",
+    "page": "https://github.com/DCMLab/tchaikovsky_seasons/blob/main/MS3/op37a07.mscx"
+  },
+  "tchaikovsky-june-barcarolle-op37a-no6": {
+    "source": "dcml-tchaikovsky_seasons",
+    "page": "https://github.com/DCMLab/tchaikovsky_seasons/blob/main/MS3/op37a06.mscx",
+    "typed_from": "https://musescore.com/user/5891891/scores/3057501"
+  },
+  "tchaikovsky-march-song-of-the-lark-op37a-no3": {
+    "source": "dcml-tchaikovsky_seasons",
+    "page": "https://github.com/DCMLab/tchaikovsky_seasons/blob/main/MS3/op37a03.mscx",
+    "typed_from": "https://musescore.com/user/12839876/scores/3462386"
+  },
+  "tchaikovsky-may-op37a-no5": {
+    "source": "dcml-tchaikovsky_seasons",
+    "page": "https://github.com/DCMLab/tchaikovsky_seasons/blob/main/MS3/op37a05.mscx"
+  },
+  "tchaikovsky-november-op37a-no11": {
+    "source": "dcml-tchaikovsky_seasons",
+    "page": "https://github.com/DCMLab/tchaikovsky_seasons/blob/main/MS3/op37a11.mscx"
+  },
+  "tchaikovsky-october-op37a-no10": {
+    "source": "dcml-tchaikovsky_seasons",
+    "page": "https://github.com/DCMLab/tchaikovsky_seasons/blob/main/MS3/op37a10.mscx",
+    "typed_from": "https://musescore.com/user/20994881/scores/5333841"
+  },
+  "tchaikovsky-september-the-hunt-op37a-no9": {
+    "source": "dcml-tchaikovsky_seasons",
+    "page": "https://github.com/DCMLab/tchaikovsky_seasons/blob/main/MS3/op37a09.mscx"
+  }
+}

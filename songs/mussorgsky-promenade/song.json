@@ -1,0 +1,16 @@
+{
+  "title": "Promenade",
+  "composer": "modest-mussorgsky",
+  "opus": "Pictures at an Exhibition",
+  "key": "D major",
+  "tuning": "Standard",
+  "demand": {
+    "level": 8.9,
+    "grade": 7.8,
+    "ceiling": 5.3
+  },
+  "source": {
+    "id": "pdmx",
+    "license": "CC0"
+  }
+}

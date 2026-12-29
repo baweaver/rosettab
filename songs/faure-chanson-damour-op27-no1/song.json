@@ -1,0 +1,16 @@
+{
+  "title": "Chanson d’amour",
+  "composer": "gabriel-faure",
+  "opus": "Op. 27 No. 1",
+  "key": "A major",
+  "tuning": "Standard",
+  "demand": {
+    "level": 7.7,
+    "grade": 6.9,
+    "ceiling": 5
+  },
+  "source": {
+    "id": "openscore",
+    "license": "CC0"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "title": "Tango in D",
+  "composer": "isaac-albeniz",
+  "opus": "Op. 165 No. 2",
+  "key": "A major",
+  "tuning": "Standard",
+  "demand": {
+    "level": 8.6,
+    "grade": 7.6,
+    "ceiling": 5.2
+  },
+  "source": {
+    "id": "pdmx",
+    "license": "CC0"
+  }
+}

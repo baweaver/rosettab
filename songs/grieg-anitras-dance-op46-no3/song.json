@@ -1,0 +1,16 @@
+{
+  "title": "Anitra's Dance",
+  "composer": "edvard-grieg",
+  "opus": "Op. 46 No. 3",
+  "key": "A minor",
+  "tuning": "Drop D",
+  "demand": {
+    "level": 9.3,
+    "grade": 8.2,
+    "ceiling": 5.4
+  },
+  "source": {
+    "id": "pdmx",
+    "license": "CC0"
+  }
+}

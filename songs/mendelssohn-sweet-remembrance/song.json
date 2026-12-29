@@ -1,0 +1,16 @@
+{
+  "title": "Sweet Remembrance",
+  "composer": "felix-mendelssohn",
+  "opus": "Op. 19 No. 1",
+  "key": "G major",
+  "tuning": "Drop D",
+  "demand": {
+    "level": 9.4,
+    "grade": 8.2,
+    "ceiling": 5.4
+  },
+  "source": {
+    "id": "pdmx",
+    "license": "CC0"
+  }
+}

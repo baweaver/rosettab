@@ -1,0 +1,16 @@
+{
+  "title": "Solveig's Song",
+  "composer": "edvard-grieg",
+  "opus": "Op. 55 No. 4",
+  "key": "A minor",
+  "tuning": "Standard",
+  "demand": {
+    "level": 8,
+    "grade": 7.1,
+    "ceiling": 5.1
+  },
+  "source": {
+    "id": "pdmx",
+    "license": "CC0"
+  }
+}

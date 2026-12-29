@@ -1,0 +1,17 @@
+{
+  "title": "Tale in E-flat major",
+  "composer": "nikolai-medtner",
+  "opus": "Op. 26 No. 2",
+  "key": "A major",
+  "tuning": "Standard",
+  "demand": {
+    "level": 9.5,
+    "grade": 8.3,
+    "ceiling": 5.4
+  },
+  "source": {
+    "id": "dcml-medtner_tales",
+    "license": "CC BY-NC-SA 4.0",
+    "page": "https://github.com/DCMLab/medtner_tales/blob/main/MS3/op26n02.mscx"
+  }
+}

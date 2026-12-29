@@ -1,0 +1,16 @@
+{
+  "title": "Magdalena",
+  "composer": "johannes-brahms",
+  "opus": "Op. 22 No. 6",
+  "key": "D minor",
+  "tuning": "Standard",
+  "demand": {
+    "level": 7.2,
+    "grade": 6.6,
+    "ceiling": 4.9
+  },
+  "source": {
+    "id": "openscore",
+    "license": "CC0"
+  }
+}

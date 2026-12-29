@@ -1,0 +1,15 @@
+{
+  "title": "What Child Is This (Greensleeves)",
+  "composer": "traditional",
+  "key": "E minor",
+  "tuning": "Standard",
+  "demand": {
+    "level": 6.2,
+    "grade": 5.7,
+    "ceiling": 4
+  },
+  "source": {
+    "id": "pdmx",
+    "license": "CC0"
+  }
+}

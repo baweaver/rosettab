@@ -1,0 +1,17 @@
+{
+  "title": "Twilight",
+  "composer": "johannes-brahms",
+  "opus": "Op. 49 No. 5",
+  "key": "C major",
+  "tuning": "Standard",
+  "original": "Abenddämmerung",
+  "demand": {
+    "level": 9.7,
+    "grade": 8.5,
+    "ceiling": 5.5
+  },
+  "source": {
+    "id": "openscore",
+    "license": "CC0"
+  }
+}

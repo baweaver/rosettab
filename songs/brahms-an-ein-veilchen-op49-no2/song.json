@@ -1,0 +1,17 @@
+{
+  "title": "To a Violet",
+  "composer": "johannes-brahms",
+  "opus": "Op. 49 No. 2",
+  "key": "C major",
+  "tuning": "Standard",
+  "original": "An ein Veilchen",
+  "demand": {
+    "level": 9.5,
+    "grade": 8.3,
+    "ceiling": 5.4
+  },
+  "source": {
+    "id": "openscore",
+    "license": "CC0"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "title": "In Praise of Mary",
+  "composer": "johannes-brahms",
+  "opus": "Op. 22 No. 7",
+  "key": "G major",
+  "tuning": "Drop D",
+  "original": "Marias Lob",
+  "demand": {
+    "level": 6,
+    "grade": 5.6,
+    "ceiling": 4
+  },
+  "source": {
+    "id": "openscore",
+    "license": "CC0"
+  }
+}

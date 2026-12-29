@@ -1,0 +1,17 @@
+{
+  "title": "Peace of the Woods",
+  "composer": "edvard-grieg",
+  "opus": "Op. 71 No. 4",
+  "key": "D major",
+  "tuning": "Standard",
+  "demand": {
+    "level": 9,
+    "grade": 7.9,
+    "ceiling": 5.3
+  },
+  "source": {
+    "id": "dcml-grieg_lyric_pieces",
+    "license": "CC BY-NC-SA 4.0",
+    "page": "https://github.com/DCMLab/grieg_lyric_pieces/blob/main/MS3/op71n04.mscx"
+  }
+}

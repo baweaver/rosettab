@@ -1,0 +1,17 @@
+{
+  "title": "Melody",
+  "composer": "edvard-grieg",
+  "opus": "Op. 47 No. 3",
+  "key": "D minor",
+  "tuning": "Drop D",
+  "demand": {
+    "level": 8.2,
+    "grade": 7.4,
+    "ceiling": 5.1
+  },
+  "source": {
+    "id": "dcml-grieg_lyric_pieces",
+    "license": "CC BY-NC-SA 4.0",
+    "page": "https://github.com/DCMLab/grieg_lyric_pieces/blob/main/MS3/op47n03.mscx"
+  }
+}

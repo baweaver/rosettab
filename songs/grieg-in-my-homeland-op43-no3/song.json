@@ -1,0 +1,17 @@
+{
+  "title": "In My Homeland",
+  "composer": "edvard-grieg",
+  "opus": "Op. 43 No. 3",
+  "key": "C major",
+  "tuning": "Standard",
+  "demand": {
+    "level": 7.7,
+    "grade": 6.9,
+    "ceiling": 5
+  },
+  "source": {
+    "id": "dcml-grieg_lyric_pieces",
+    "license": "CC BY-NC-SA 4.0",
+    "page": "https://github.com/DCMLab/grieg_lyric_pieces/blob/main/MS3/op43n03.mscx"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "title": "The Hurdy-Gurdy Man",
+  "composer": "franz-schubert",
+  "opus": "D. 911 No. 24",
+  "key": "D minor",
+  "tuning": "Drop D",
+  "original": "Der Leiermann",
+  "demand": {
+    "level": 6.9,
+    "grade": 6.3,
+    "ceiling": 4.2
+  },
+  "source": {
+    "id": "pdmx",
+    "license": "CC0"
+  }
+}

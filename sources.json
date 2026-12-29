@@ -1,0 +1,95 @@
+{
+  "openscore": {
+    "name": "OpenScore Lieder",
+    "url": "https://github.com/OpenScore/Lieder",
+    "who": "Mark Gotham, Peter Jonas and the OpenScore volunteers",
+    "license": "CC0",
+    "contact": "https://github.com/OpenScore/Lieder/issues",
+    "permission": "not asked"
+  },
+  "pdmx": {
+    "name": "PDMX",
+    "url": "https://zenodo.org/records/15571083",
+    "who": "Phillip Long, Zachary Novack, Taylor Berg-Kirkpatrick and Julian McAuley",
+    "license": "CC0",
+    "contact": "https://github.com/pnlong/PDMX/issues",
+    "permission": "not asked"
+  },
+  "mutopia": {
+    "name": "Mutopia",
+    "url": "https://www.mutopiaproject.org",
+    "who": "the editor of each score",
+    "license": "by piece",
+    "contact": "https://www.mutopiaproject.org/contact.html",
+    "permission": "not asked"
+  },
+  "snortum": {
+    "name": "Knute Snortum’s editions",
+    "url": "https://github.com/ksnortum",
+    "who": "Knute Snortum",
+    "license": "CC BY-SA 4.0",
+    "contact": "https://github.com/ksnortum",
+    "permission": "not asked"
+  },
+  "dcml-grieg_lyric_pieces": {
+    "name": "DCML: Grieg’s Lyric Pieces",
+    "url": "https://github.com/DCMLab/grieg_lyric_pieces",
+    "who": "Johannes Hentschel, Yannis Rammos, Markus Neuwirth, Fabian C. Moss and Martin Rohrmeier",
+    "license": "CC BY-NC-SA 4.0",
+    "paper": "https://doi.org/10.18061/emr.v18i1.8903",
+    "contact": "https://github.com/DCMLab/grieg_lyric_pieces/issues",
+    "permission": "not asked"
+  },
+  "dcml-medtner_tales": {
+    "name": "DCML: Medtner’s Tales",
+    "url": "https://github.com/DCMLab/medtner_tales",
+    "who": "Johannes Hentschel, Yannis Rammos, Markus Neuwirth, Fabian C. Moss and Martin Rohrmeier",
+    "license": "CC BY-NC-SA 4.0",
+    "paper": "https://doi.org/10.18061/emr.v18i1.8903",
+    "contact": "https://github.com/DCMLab/medtner_tales/issues",
+    "permission": "not asked"
+  },
+  "dcml-dvorak_silhouettes": {
+    "name": "DCML: Dvořák’s Silhouettes",
+    "url": "https://github.com/DCMLab/dvorak_silhouettes",
+    "who": "Johannes Hentschel, Yannis Rammos, Markus Neuwirth, Fabian C. Moss and Martin Rohrmeier",
+    "license": "CC BY-NC-SA 4.0",
+    "paper": "https://doi.org/10.18061/emr.v18i1.8903",
+    "contact": "https://github.com/DCMLab/dvorak_silhouettes/issues",
+    "permission": "not asked"
+  },
+  "dcml-schumann_kinderszenen": {
+    "name": "DCML: Schumann’s Kinderszenen",
+    "url": "https://github.com/DCMLab/schumann_kinderszenen",
+    "who": "Johannes Hentschel, Yannis Rammos, Markus Neuwirth, Fabian C. Moss and Martin Rohrmeier",
+    "license": "CC BY-NC-SA 4.0",
+    "paper": "https://doi.org/10.18061/emr.v18i1.8903",
+    "contact": "https://github.com/DCMLab/schumann_kinderszenen/issues",
+    "permission": "not asked"
+  },
+  "dcml-tchaikovsky_seasons": {
+    "name": "DCML: Tchaikovsky’s Seasons",
+    "url": "https://github.com/DCMLab/tchaikovsky_seasons",
+    "who": "Johannes Hentschel, Yannis Rammos, Markus Neuwirth, Fabian C. Moss and Martin Rohrmeier",
+    "license": "CC BY-NC-SA 4.0",
+    "paper": "https://doi.org/10.18061/emr.v18i1.8903",
+    "contact": "https://github.com/DCMLab/tchaikovsky_seasons/issues",
+    "permission": "not asked"
+  },
+  "asap": {
+    "name": "ASAP",
+    "url": "https://github.com/fosfrancesco/asap-dataset",
+    "who": "Francesco Foscarin, Andrew McLeod, Philippe Rigaux, Florent Jacquemard and Masahiko Sakai",
+    "license": "CC BY-NC-SA 4.0",
+    "contact": "https://github.com/fosfrancesco/asap-dataset/issues",
+    "permission": "not asked"
+  },
+  "tirol": {
+    "name": "Tirol’s midi works",
+    "url": "https://tirolmusic.blogspot.com",
+    "who": "Tirol",
+    "license": "CC BY-NC-SA 2.1 JP",
+    "contact": "https://tirolmusic.blogspot.com",
+    "permission": "not asked"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "title": "Four Serious Songs: So I Returned",
+  "composer": "johannes-brahms",
+  "opus": "Op. 121 No. 2",
+  "key": "G major",
+  "tuning": "Standard",
+  "original": "Ich wandte mich und sahe",
+  "demand": {
+    "level": 9.1,
+    "grade": 8,
+    "ceiling": 5.3
+  },
+  "source": {
+    "id": "openscore",
+    "license": "CC0"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "title": "I Dreamed",
+  "composer": "johannes-brahms",
+  "opus": "Op. 57 No. 3",
+  "key": "D major",
+  "tuning": "Standard",
+  "original": "Es träumte mir",
+  "demand": {
+    "level": 7.8,
+    "grade": 7,
+    "ceiling": 5
+  },
+  "source": {
+    "id": "openscore",
+    "license": "CC0"
+  }
+}

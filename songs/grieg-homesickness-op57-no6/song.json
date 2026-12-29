@@ -1,0 +1,17 @@
+{
+  "title": "Homesickness",
+  "composer": "edvard-grieg",
+  "opus": "Op. 57 No. 6",
+  "key": "D major",
+  "tuning": "Drop D",
+  "demand": {
+    "level": 8.4,
+    "grade": 7.5,
+    "ceiling": 5.1
+  },
+  "source": {
+    "id": "dcml-grieg_lyric_pieces",
+    "license": "CC BY-NC-SA 4.0",
+    "page": "https://github.com/DCMLab/grieg_lyric_pieces/blob/main/MS3/op57n06.mscx"
+  }
+}

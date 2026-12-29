@@ -1,0 +1,17 @@
+{
+  "title": "The Grieving Girl",
+  "composer": "johannes-brahms",
+  "opus": "Op. 7 No. 5",
+  "key": "D minor",
+  "tuning": "Standard",
+  "original": "Die Trauernde",
+  "demand": {
+    "level": 6.2,
+    "grade": 5.8,
+    "ceiling": 4
+  },
+  "source": {
+    "id": "openscore",
+    "license": "CC0"
+  }
+}

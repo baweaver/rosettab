@@ -1,0 +1,16 @@
+{
+  "title": "Holberg Suite",
+  "composer": "edvard-grieg",
+  "opus": "Op. 40, Sarabande",
+  "key": "A major",
+  "tuning": "Standard",
+  "demand": {
+    "level": 9.1,
+    "grade": 8,
+    "ceiling": 5.3
+  },
+  "source": {
+    "id": "pdmx",
+    "license": "CC0"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "title": "April (Snowdrop)",
+  "composer": "pyotr-ilyich-tchaikovsky",
+  "opus": "Op. 37a No. 4",
+  "key": "A minor",
+  "tuning": "Standard",
+  "demand": {
+    "level": 9.2,
+    "grade": 8.1,
+    "ceiling": 5.3
+  },
+  "source": {
+    "id": "dcml-tchaikovsky_seasons",
+    "license": "CC BY-NC-SA 4.0",
+    "page": "https://github.com/DCMLab/tchaikovsky_seasons/blob/main/MS3/op37a04.mscx"
+  }
+}

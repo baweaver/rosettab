@@ -1,0 +1,17 @@
+{
+  "title": "The Beloved Writes",
+  "composer": "johannes-brahms",
+  "opus": "Op. 47 No. 5",
+  "key": "C major",
+  "tuning": "Standard",
+  "original": "Die Liebende schreibt",
+  "demand": {
+    "level": 8.6,
+    "grade": 7.6,
+    "ceiling": 5.2
+  },
+  "source": {
+    "id": "openscore",
+    "license": "CC0"
+  }
+}

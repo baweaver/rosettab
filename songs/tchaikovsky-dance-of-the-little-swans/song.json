@@ -1,0 +1,16 @@
+{
+  "title": "Dance of the Little Swans",
+  "composer": "pyotr-ilyich-tchaikovsky",
+  "opus": "Op. 20",
+  "key": "A minor",
+  "tuning": "Standard",
+  "demand": {
+    "level": 7.9,
+    "grade": 7.1,
+    "ceiling": 5
+  },
+  "source": {
+    "id": "pdmx",
+    "license": "CC0"
+  }
+}

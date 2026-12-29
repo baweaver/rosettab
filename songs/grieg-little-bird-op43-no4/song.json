@@ -1,0 +1,17 @@
+{
+  "title": "Little Bird",
+  "composer": "edvard-grieg",
+  "opus": "Op. 43 No. 4",
+  "key": "A minor",
+  "tuning": "Drop D",
+  "demand": {
+    "level": 7.9,
+    "grade": 7.1,
+    "ceiling": 5
+  },
+  "source": {
+    "id": "dcml-grieg_lyric_pieces",
+    "license": "CC BY-NC-SA 4.0",
+    "page": "https://github.com/DCMLab/grieg_lyric_pieces/blob/main/MS3/op43n04.mscx"
+  }
+}

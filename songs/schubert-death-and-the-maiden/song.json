@@ -1,0 +1,16 @@
+{
+  "title": "Death and the Maiden",
+  "composer": "franz-schubert",
+  "opus": "D. 531",
+  "key": "D minor",
+  "tuning": "Standard",
+  "demand": {
+    "level": 8.1,
+    "grade": 7.3,
+    "ceiling": 5.1
+  },
+  "source": {
+    "id": "pdmx",
+    "license": "CC0"
+  }
+}

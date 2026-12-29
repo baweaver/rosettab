@@ -1,0 +1,17 @@
+{
+  "title": "Autumn Feeling",
+  "composer": "johannes-brahms",
+  "opus": "Op. 48 No. 7",
+  "key": "E minor",
+  "tuning": "Standard",
+  "original": "Herbstgefühl",
+  "demand": {
+    "level": 8.1,
+    "grade": 7.3,
+    "ceiling": 5.1
+  },
+  "source": {
+    "id": "openscore",
+    "license": "CC0"
+  }
+}

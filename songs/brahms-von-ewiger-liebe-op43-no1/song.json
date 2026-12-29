@@ -1,0 +1,17 @@
+{
+  "title": "Of Eternal Love",
+  "composer": "johannes-brahms",
+  "opus": "Op. 43 No. 1",
+  "key": "B minor",
+  "tuning": "Drop D",
+  "original": "Von ewiger Liebe",
+  "demand": {
+    "level": 9.5,
+    "grade": 8.4,
+    "ceiling": 5.4
+  },
+  "source": {
+    "id": "openscore",
+    "license": "CC0"
+  }
+}

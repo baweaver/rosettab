@@ -1,0 +1,17 @@
+{
+  "title": "The Angel’s Greeting",
+  "composer": "johannes-brahms",
+  "opus": "Op. 22 No. 1",
+  "key": "D major",
+  "tuning": "Standard",
+  "original": "Der englische Gruss",
+  "demand": {
+    "level": 7.6,
+    "grade": 6.8,
+    "ceiling": 5
+  },
+  "source": {
+    "id": "openscore",
+    "license": "CC0"
+  }
+}

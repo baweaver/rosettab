@@ -1,0 +1,17 @@
+{
+  "title": "The Wounded Boy",
+  "composer": "johannes-brahms",
+  "opus": "Op. 14 No. 2",
+  "key": "D minor",
+  "tuning": "Drop D",
+  "original": "Vom verwundeten Knaben",
+  "demand": {
+    "level": 6.8,
+    "grade": 6.2,
+    "ceiling": 4.2
+  },
+  "source": {
+    "id": "openscore",
+    "license": "CC0"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "title": "Song from the Poem “Ivan”",
+  "composer": "johannes-brahms",
+  "opus": "Op. 3 No. 4",
+  "key": "E minor",
+  "tuning": "Standard",
+  "original": "Lied aus dem Gedicht „Ivan“",
+  "demand": {
+    "level": 8.3,
+    "grade": 7.4,
+    "ceiling": 5.1
+  },
+  "source": {
+    "id": "openscore",
+    "license": "CC0"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "title": "Illusion",
+  "composer": "edvard-grieg",
+  "opus": "Op. 57 No. 3",
+  "key": "E minor",
+  "tuning": "Standard",
+  "demand": {
+    "level": 8.1,
+    "grade": 7.3,
+    "ceiling": 5.1
+  },
+  "source": {
+    "id": "dcml-grieg_lyric_pieces",
+    "license": "CC BY-NC-SA 4.0",
+    "page": "https://github.com/DCMLab/grieg_lyric_pieces/blob/main/MS3/op57n03.mscx"
+  }
+}

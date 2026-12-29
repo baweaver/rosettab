@@ -1,0 +1,17 @@
+{
+  "title": "Silhouette",
+  "composer": "antonin-dvorak",
+  "opus": "Op. 8 No. 3",
+  "key": "A major",
+  "tuning": "Standard",
+  "demand": {
+    "level": 8.5,
+    "grade": 7.6,
+    "ceiling": 5.2
+  },
+  "source": {
+    "id": "dcml-dvorak_silhouettes",
+    "license": "CC BY-NC-SA 4.0",
+    "page": "https://github.com/DCMLab/dvorak_silhouettes/blob/main/MS3/op08n03.mscx"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "title": "Song",
+  "composer": "johannes-brahms",
+  "opus": "Op. 3 No. 6",
+  "key": "G major",
+  "tuning": "Standard",
+  "original": "Lied",
+  "demand": {
+    "level": 8.8,
+    "grade": 7.8,
+    "ceiling": 5.2
+  },
+  "source": {
+    "id": "openscore",
+    "license": "CC0"
+  }
+}

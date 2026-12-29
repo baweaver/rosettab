@@ -1,0 +1,17 @@
+{
+  "title": "If You Only Smile Sometimes",
+  "composer": "johannes-brahms",
+  "opus": "Op. 57 No. 2",
+  "key": "G major",
+  "tuning": "Standard",
+  "original": "Wenn du nur zuweilen lächelst",
+  "demand": {
+    "level": 8.2,
+    "grade": 7.3,
+    "ceiling": 5.1
+  },
+  "source": {
+    "id": "openscore",
+    "license": "CC0"
+  }
+}

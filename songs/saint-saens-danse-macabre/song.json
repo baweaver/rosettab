@@ -1,0 +1,16 @@
+{
+  "title": "Danse macabre",
+  "composer": "camille-saint-saens",
+  "opus": "Op. 40",
+  "key": "G minor",
+  "tuning": "Standard",
+  "demand": {
+    "level": 7,
+    "grade": 6.4,
+    "ceiling": 4.8
+  },
+  "source": {
+    "id": "pdmx",
+    "license": "CC0"
+  }
+}

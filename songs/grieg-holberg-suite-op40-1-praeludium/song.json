@@ -1,0 +1,16 @@
+{
+  "title": "Holberg Suite",
+  "composer": "edvard-grieg",
+  "opus": "Op. 40, Praeludium",
+  "key": "D major",
+  "tuning": "Standard",
+  "demand": {
+    "level": 11,
+    "grade": 9.5,
+    "ceiling": 5.8
+  },
+  "source": {
+    "id": "pdmx",
+    "license": "CC0"
+  }
+}

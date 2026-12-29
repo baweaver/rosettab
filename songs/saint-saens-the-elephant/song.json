@@ -1,0 +1,16 @@
+{
+  "title": "The Elephant",
+  "composer": "camille-saint-saens",
+  "opus": "The Carnival of the Animals",
+  "key": "A major",
+  "tuning": "Standard",
+  "demand": {
+    "level": 8.2,
+    "grade": 7.3,
+    "ceiling": 5.1
+  },
+  "source": {
+    "id": "pdmx",
+    "license": "CC0"
+  }
+}

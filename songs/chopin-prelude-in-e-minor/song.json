@@ -1,0 +1,16 @@
+{
+  "title": "Prelude in E minor",
+  "composer": "frederic-chopin",
+  "opus": "Op. 28 No. 4",
+  "key": "A minor",
+  "tuning": "Standard",
+  "demand": {
+    "level": 8.1,
+    "grade": 7.3,
+    "ceiling": 5.1
+  },
+  "source": {
+    "id": "pdmx",
+    "license": "CC0"
+  }
+}

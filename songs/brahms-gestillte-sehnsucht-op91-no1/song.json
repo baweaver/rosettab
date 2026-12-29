@@ -1,0 +1,17 @@
+{
+  "title": "Stilled Longing",
+  "composer": "johannes-brahms",
+  "opus": "Op. 91 No. 1",
+  "key": "G major",
+  "tuning": "Standard",
+  "original": "Gestillte Sehnsucht",
+  "demand": {
+    "level": 9.7,
+    "grade": 8.5,
+    "ceiling": 5.5
+  },
+  "source": {
+    "id": "openscore",
+    "license": "CC0"
+  }
+}

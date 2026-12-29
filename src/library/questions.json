@@ -1,0 +1,150 @@
+{
+  "auto_similarity": {
+    "name": "Auto-similarity",
+    "by": "Shibata, Nakamura and Yoshii 2021",
+    "url": "https://arxiv.org/abs/2008.12710"
+  },
+  "short_structure": {
+    "name": "Short structureness",
+    "by": "Wu and Yang 2020, with the fitness of Müller, Jiang and Grosche 2013",
+    "url": "https://arxiv.org/abs/2008.01307"
+  },
+  "middling_structure": {
+    "name": "Middling structureness",
+    "by": "Wu and Yang 2020, with the fitness of Müller, Jiang and Grosche 2013",
+    "url": "https://arxiv.org/abs/2008.01307"
+  },
+  "long_structure": {
+    "name": "Long structureness",
+    "by": "Wu and Yang 2020, with the fitness of Müller, Jiang and Grosche 2013",
+    "url": "https://arxiv.org/abs/2008.01307"
+  },
+  "motifs_in_place": {
+    "name": "Motifs in the same place",
+    "by": "after Temperley 2024",
+    "url": "https://doi.org/10.18061/emr.v18i2.9289"
+  },
+  "tune_rhythms": {
+    "name": "Rhythms of the tune",
+    "by": "after Nakamura and Yoshii 2019",
+    "url": "https://arxiv.org/abs/1908.06969"
+  },
+  "compression": {
+    "name": "Compression",
+    "by": "Louboutin and Meredith 2016, with the LZ77 of Ziv and Lempel",
+    "url": "https://doi.org/10.1080/09298215.2015.1133656"
+  },
+  "grooving_similarity": {
+    "name": "Grooving pattern similarity",
+    "by": "Wu and Yang 2020",
+    "url": "https://arxiv.org/abs/2008.01307"
+  },
+  "pitch_clarity": {
+    "name": "Pitch class entropy of a measure",
+    "by": "Wu and Yang 2020",
+    "url": "https://arxiv.org/abs/2008.01307"
+  },
+  "key_clarity": {
+    "name": "Pitch class entropy of four measures",
+    "by": "Wu and Yang 2020",
+    "url": "https://arxiv.org/abs/2008.01307"
+  },
+  "familiar_chords": {
+    "name": "Chord progression irregularity",
+    "by": "Wu and Yang 2020",
+    "url": "https://arxiv.org/abs/2008.01307"
+  },
+  "zipf": {
+    "name": "Zipf's law",
+    "by": "Manaris and others 2005",
+    "url": "https://muse.jhu.edu/article/180170"
+  },
+  "turns_back": {
+    "name": "Pitch reversal",
+    "by": "after Schellenberg and others 2002",
+    "url": "https://doi.org/10.1037/0096-3445.131.4.511"
+  },
+  "steps": {
+    "name": "Pitch proximity",
+    "by": "after Huron 2001",
+    "url": "https://doi.org/10.1525/mp.2001.19.1.1"
+  },
+  "register": {
+    "name": "One register",
+    "by": "after Huron 2001",
+    "url": "https://doi.org/10.1525/mp.2001.19.1.1"
+  },
+  "no_wide_leaps": {
+    "name": "No wide leaps",
+    "by": "after Huron 2001",
+    "url": "https://doi.org/10.1525/mp.2001.19.1.1"
+  },
+  "long_on_beats": {
+    "name": "Long notes on beats",
+    "by": "after Lerdahl and Jackendoff 1983, metrical preference rule 5",
+    "url": "https://en.wikipedia.org/wiki/Generative_theory_of_tonal_music"
+  },
+  "shared_rhythms": {
+    "name": "Rhythms that come again",
+    "by": "after Nakamura and Yoshii 2019",
+    "url": "https://arxiv.org/abs/1908.06969"
+  },
+  "shapes": {
+    "name": "Shapes that come back",
+    "by": "Mertz"
+  },
+  "no_hops": {
+    "name": "No hops there and back",
+    "by": "Mertz"
+  },
+  "joined": {
+    "name": "A tune that is joined up",
+    "by": "Mertz"
+  },
+  "above": {
+    "name": "The tune on top",
+    "by": "Mertz"
+  },
+  "room": {
+    "name": "Room under the tune",
+    "by": "Mertz"
+  },
+  "direction": {
+    "name": "Going on the same way",
+    "by": "Mertz"
+  },
+  "like_before": {
+    "name": "A rhythm like the one before",
+    "by": "Mertz"
+  },
+  "every_beat": {
+    "name": "Something on every beat",
+    "by": "Mertz"
+  },
+  "even": {
+    "name": "Even notes",
+    "by": "Mertz"
+  },
+  "no_stutters": {
+    "name": "No stutters",
+    "by": "Mertz"
+  },
+  "rings": {
+    "name": "Notes that ring",
+    "by": "Mertz"
+  },
+  "no_rubs": {
+    "name": "No semitones that rub",
+    "by": "Mertz"
+  },
+  "expectation": {
+    "name": "Melodic expectation",
+    "by": "after Pearce 2005, and Gold, Pearce and others 2019",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6867811"
+  },
+  "scale_consistency": {
+    "name": "Scale consistency",
+    "by": "Mogren 2016, as in MusPy by Dong and others 2020",
+    "url": "https://arxiv.org/abs/2008.01951"
+  }
+}

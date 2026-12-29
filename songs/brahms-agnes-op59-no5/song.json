@@ -1,0 +1,16 @@
+{
+  "title": "Agnes",
+  "composer": "johannes-brahms",
+  "opus": "Op. 59 No. 5",
+  "key": "A minor",
+  "tuning": "Standard",
+  "demand": {
+    "level": 8.8,
+    "grade": 7.8,
+    "ceiling": 5.3
+  },
+  "source": {
+    "id": "openscore",
+    "license": "CC0"
+  }
+}

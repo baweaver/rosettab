@@ -1,0 +1,16 @@
+{
+  "title": "Una furtiva lagrima",
+  "composer": "gaetano-donizetti",
+  "opus": "L’elisir d’amore",
+  "key": "A minor",
+  "tuning": "Standard",
+  "demand": {
+    "level": 7.9,
+    "grade": 7.1,
+    "ceiling": 5
+  },
+  "source": {
+    "id": "pdmx",
+    "license": "CC0"
+  }
+}

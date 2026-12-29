@@ -1,0 +1,17 @@
+{
+  "title": "Songs of Youth II",
+  "composer": "johannes-brahms",
+  "opus": "Op. 63 No. 6",
+  "key": "A major",
+  "tuning": "Standard",
+  "original": "Junge Lieder II",
+  "demand": {
+    "level": 8.5,
+    "grade": 7.5,
+    "ceiling": 5.2
+  },
+  "source": {
+    "id": "openscore",
+    "license": "CC0"
+  }
+}

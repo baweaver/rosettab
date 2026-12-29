@@ -1,0 +1,17 @@
+{
+  "title": "I Sound My Horn in the Vale of Tears",
+  "composer": "johannes-brahms",
+  "opus": "Op. 43 No. 3",
+  "key": "D major",
+  "tuning": "Standard",
+  "original": "Ich schell mein Horn ins Jammertal",
+  "demand": {
+    "level": 6.1,
+    "grade": 5.7,
+    "ceiling": 4
+  },
+  "source": {
+    "id": "openscore",
+    "license": "CC0"
+  }
+}

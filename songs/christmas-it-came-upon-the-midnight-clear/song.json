@@ -1,0 +1,15 @@
+{
+  "title": "It Came Upon the Midnight Clear",
+  "composer": "richard-storrs-willis",
+  "key": "D major",
+  "tuning": "Standard",
+  "demand": {
+    "level": 6.5,
+    "grade": 6,
+    "ceiling": 4.1
+  },
+  "source": {
+    "id": "pdmx",
+    "license": "CC0"
+  }
+}

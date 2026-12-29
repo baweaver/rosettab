@@ -1,0 +1,17 @@
+{
+  "title": "Brahms’ Lullaby",
+  "composer": "johannes-brahms",
+  "opus": "Op. 49 No. 4",
+  "key": "A major",
+  "tuning": "Standard",
+  "original": "Wiegenlied",
+  "demand": {
+    "level": 6.3,
+    "grade": 5.8,
+    "ceiling": 4.1
+  },
+  "source": {
+    "id": "openscore",
+    "license": "CC0"
+  }
+}

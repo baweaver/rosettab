@@ -1,0 +1,15 @@
+{
+  "title": "God Rest Ye Merry, Gentlemen",
+  "composer": "traditional",
+  "key": "A minor",
+  "tuning": "Standard",
+  "demand": {
+    "level": 6.3,
+    "grade": 5.8,
+    "ceiling": 4.1
+  },
+  "source": {
+    "id": "pdmx",
+    "license": "CC0"
+  }
+}

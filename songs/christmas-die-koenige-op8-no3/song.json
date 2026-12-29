@@ -1,0 +1,17 @@
+{
+  "title": "The Three Kings",
+  "composer": "peter-cornelius",
+  "opus": "Op. 8 No. 3",
+  "key": "C major",
+  "tuning": "Standard",
+  "original": "Die Könige",
+  "demand": {
+    "level": 8.6,
+    "grade": 7.6,
+    "ceiling": 5.2
+  },
+  "source": {
+    "id": "openscore",
+    "license": "CC0"
+  }
+}

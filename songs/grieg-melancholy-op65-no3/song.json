@@ -1,0 +1,17 @@
+{
+  "title": "Melancholy",
+  "composer": "edvard-grieg",
+  "opus": "Op. 65 No. 3",
+  "key": "E minor",
+  "tuning": "Drop D",
+  "demand": {
+    "level": 8.5,
+    "grade": 7.6,
+    "ceiling": 5.2
+  },
+  "source": {
+    "id": "dcml-grieg_lyric_pieces",
+    "license": "CC BY-NC-SA 4.0",
+    "page": "https://github.com/DCMLab/grieg_lyric_pieces/blob/main/MS3/op65n03.mscx"
+  }
+}

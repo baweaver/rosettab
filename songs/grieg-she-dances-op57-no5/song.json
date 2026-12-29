@@ -1,0 +1,17 @@
+{
+  "title": "She Dances",
+  "composer": "edvard-grieg",
+  "opus": "Op. 57 No. 5",
+  "key": "A major",
+  "tuning": "Standard",
+  "demand": {
+    "level": 9.1,
+    "grade": 8.1,
+    "ceiling": 5.3
+  },
+  "source": {
+    "id": "dcml-grieg_lyric_pieces",
+    "license": "CC BY-NC-SA 4.0",
+    "page": "https://github.com/DCMLab/grieg_lyric_pieces/blob/main/MS3/op57n05.mscx"
+  }
+}

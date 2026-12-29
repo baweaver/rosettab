@@ -1,0 +1,17 @@
+{
+  "title": "November (Troika)",
+  "composer": "pyotr-ilyich-tchaikovsky",
+  "opus": "Op. 37a No. 11",
+  "key": "A major",
+  "tuning": "Standard",
+  "demand": {
+    "level": 9.6,
+    "grade": 8.4,
+    "ceiling": 5.4
+  },
+  "source": {
+    "id": "dcml-tchaikovsky_seasons",
+    "license": "CC BY-NC-SA 4.0",
+    "page": "https://github.com/DCMLab/tchaikovsky_seasons/blob/main/MS3/op37a11.mscx"
+  }
+}

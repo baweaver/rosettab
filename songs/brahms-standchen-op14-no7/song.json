@@ -1,0 +1,17 @@
+{
+  "title": "Serenade",
+  "composer": "johannes-brahms",
+  "opus": "Op. 14 No. 7",
+  "key": "E major",
+  "tuning": "Standard",
+  "original": "Ständchen",
+  "demand": {
+    "level": 8.4,
+    "grade": 7.5,
+    "ceiling": 5.2
+  },
+  "source": {
+    "id": "openscore",
+    "license": "CC0"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "title": "Four Serious Songs: O Death, How Bitter",
+  "composer": "johannes-brahms",
+  "opus": "Op. 121 No. 3",
+  "key": "E major",
+  "tuning": "Standard",
+  "original": "O Tod, wie bitter bist du",
+  "demand": {
+    "level": 9.3,
+    "grade": 8.2,
+    "ceiling": 5.4
+  },
+  "source": {
+    "id": "openscore",
+    "license": "CC0"
+  }
+}

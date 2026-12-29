@@ -1,0 +1,17 @@
+{
+  "title": "So Here We Stand",
+  "composer": "johannes-brahms",
+  "opus": "Op. 32 No. 8",
+  "key": "E minor",
+  "tuning": "Standard",
+  "original": "So stehn wir, ich und meine Weide",
+  "demand": {
+    "level": 8.4,
+    "grade": 7.4,
+    "ceiling": 5.1
+  },
+  "source": {
+    "id": "openscore",
+    "license": "CC0"
+  }
+}

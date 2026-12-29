@@ -1,0 +1,16 @@
+{
+  "title": "En sourdine",
+  "composer": "gabriel-faure",
+  "opus": "Op. 58 No. 2",
+  "key": "D major",
+  "tuning": "Standard",
+  "demand": {
+    "level": 9.2,
+    "grade": 8.1,
+    "ceiling": 5.3
+  },
+  "source": {
+    "id": "openscore",
+    "license": "CC0"
+  }
+}

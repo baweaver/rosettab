@@ -1,0 +1,17 @@
+{
+  "title": "Hurrah!",
+  "composer": "johannes-brahms",
+  "opus": "Op. 6 No. 4",
+  "key": "G major",
+  "tuning": "Standard",
+  "original": "Juchhe!",
+  "demand": {
+    "level": 9.5,
+    "grade": 8.3,
+    "ceiling": 5.4
+  },
+  "source": {
+    "id": "openscore",
+    "license": "CC0"
+  }
+}

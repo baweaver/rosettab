@@ -1,0 +1,17 @@
+{
+  "title": "Mary’s Pilgrimage",
+  "composer": "johannes-brahms",
+  "opus": "Op. 22 No. 3",
+  "key": "A minor",
+  "tuning": "Drop D",
+  "original": "Marias Wallfahrt",
+  "demand": {
+    "level": 8,
+    "grade": 7.2,
+    "ceiling": 5.1
+  },
+  "source": {
+    "id": "openscore",
+    "license": "CC0"
+  }
+}

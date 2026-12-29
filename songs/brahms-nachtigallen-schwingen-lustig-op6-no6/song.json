@@ -1,0 +1,17 @@
+{
+  "title": "Nightingales Merrily Flutter",
+  "composer": "johannes-brahms",
+  "opus": "Op. 6 No. 6",
+  "key": "D major",
+  "tuning": "Standard",
+  "original": "Nachtigallen schwingen lustig",
+  "demand": {
+    "level": 10,
+    "grade": 8.7,
+    "ceiling": 5.5
+  },
+  "source": {
+    "id": "openscore",
+    "license": "CC0"
+  }
+}

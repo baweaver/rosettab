@@ -1,0 +1,17 @@
+{
+  "title": "The String of Pearls",
+  "composer": "johannes-brahms",
+  "opus": "Op. 57 No. 7",
+  "key": "A major",
+  "tuning": "Standard",
+  "original": "Die Schnur, die Perl an Perle",
+  "demand": {
+    "level": 9.6,
+    "grade": 8.4,
+    "ceiling": 5.4
+  },
+  "source": {
+    "id": "openscore",
+    "license": "CC0"
+  }
+}

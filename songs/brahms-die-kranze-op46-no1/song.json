@@ -1,0 +1,17 @@
+{
+  "title": "The Garlands",
+  "composer": "johannes-brahms",
+  "opus": "Op. 46 No. 1",
+  "key": "D major",
+  "tuning": "Standard",
+  "original": "Die Kränze",
+  "demand": {
+    "level": 9.4,
+    "grade": 8.3,
+    "ceiling": 5.4
+  },
+  "source": {
+    "id": "openscore",
+    "license": "CC0"
+  }
+}

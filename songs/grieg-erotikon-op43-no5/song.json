@@ -1,0 +1,17 @@
+{
+  "title": "Erotikon",
+  "composer": "edvard-grieg",
+  "opus": "Op. 43 No. 5",
+  "key": "D major",
+  "tuning": "Drop D",
+  "demand": {
+    "level": 8.7,
+    "grade": 7.8,
+    "ceiling": 5.2
+  },
+  "source": {
+    "id": "dcml-grieg_lyric_pieces",
+    "license": "CC BY-NC-SA 4.0",
+    "page": "https://github.com/DCMLab/grieg_lyric_pieces/blob/main/MS3/op43n05.mscx"
+  }
+}

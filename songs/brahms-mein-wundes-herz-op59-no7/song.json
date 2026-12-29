@@ -1,0 +1,17 @@
+{
+  "title": "My Wounded Heart",
+  "composer": "johannes-brahms",
+  "opus": "Op. 59 No. 7",
+  "key": "G major",
+  "tuning": "Standard",
+  "original": "Mein wundes Herz",
+  "demand": {
+    "level": 8.3,
+    "grade": 7.4,
+    "ceiling": 5.1
+  },
+  "source": {
+    "id": "openscore",
+    "license": "CC0"
+  }
+}

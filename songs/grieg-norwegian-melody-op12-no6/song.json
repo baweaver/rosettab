@@ -1,0 +1,17 @@
+{
+  "title": "Norwegian Melody",
+  "composer": "edvard-grieg",
+  "opus": "Op. 12 No. 6",
+  "key": "D major",
+  "tuning": "Drop D",
+  "demand": {
+    "level": 7.2,
+    "grade": 6.5,
+    "ceiling": 4.9
+  },
+  "source": {
+    "id": "dcml-grieg_lyric_pieces",
+    "license": "CC BY-NC-SA 4.0",
+    "page": "https://github.com/DCMLab/grieg_lyric_pieces/blob/main/MS3/op12n06.mscx"
+  }
+}

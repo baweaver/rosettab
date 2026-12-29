@@ -1,0 +1,17 @@
+{
+  "title": "Halling",
+  "composer": "edvard-grieg",
+  "opus": "Op. 47 No. 4",
+  "key": "C major",
+  "tuning": "Standard",
+  "demand": {
+    "level": 5.8,
+    "grade": 5.4,
+    "ceiling": 4
+  },
+  "source": {
+    "id": "dcml-grieg_lyric_pieces",
+    "license": "CC BY-NC-SA 4.0",
+    "page": "https://github.com/DCMLab/grieg_lyric_pieces/blob/main/MS3/op47n04.mscx"
+  }
+}

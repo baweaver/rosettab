@@ -1,0 +1,18 @@
+{
+  "title": "Pleading Child",
+  "composer": "robert-schumann",
+  "opus": "Op. 15 No. 4",
+  "key": "A major",
+  "tuning": "Standard",
+  "demand": {
+    "level": 5.9,
+    "grade": 5.6,
+    "ceiling": 4
+  },
+  "source": {
+    "id": "dcml-schumann_kinderszenen",
+    "license": "CC BY-NC-SA 4.0",
+    "page": "https://github.com/DCMLab/schumann_kinderszenen/blob/main/MS3/n04.mscx",
+    "typed_from": "https://musescore.com/user/22249306/scores/4778176"
+  }
+}

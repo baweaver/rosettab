@@ -1,0 +1,16 @@
+{
+  "title": "Dance of the Sugar Plum Fairy",
+  "composer": "pyotr-ilyich-tchaikovsky",
+  "opus": "Op. 71",
+  "key": "E minor",
+  "tuning": "Standard",
+  "demand": {
+    "level": 9.1,
+    "grade": 8,
+    "ceiling": 5.3
+  },
+  "source": {
+    "id": "pdmx",
+    "license": "CC0"
+  }
+}

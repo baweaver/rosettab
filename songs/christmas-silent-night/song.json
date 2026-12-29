@@ -1,0 +1,15 @@
+{
+  "title": "Silent Night",
+  "composer": "franz-xaver-gruber",
+  "key": "D major",
+  "tuning": "Drop D",
+  "demand": {
+    "level": 5.7,
+    "grade": 5.4,
+    "ceiling": 3.9
+  },
+  "source": {
+    "id": "pdmx",
+    "license": "CC0"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "title": "August: Harvest",
+  "composer": "pyotr-ilyich-tchaikovsky",
+  "opus": "Op. 37a No. 8",
+  "key": "A minor",
+  "tuning": "Drop D",
+  "demand": {
+    "level": 9.9,
+    "grade": 8.7,
+    "ceiling": 5.5
+  },
+  "source": {
+    "id": "dcml-tchaikovsky_seasons",
+    "license": "CC BY-NC-SA 4.0",
+    "page": "https://github.com/DCMLab/tchaikovsky_seasons/blob/main/MS3/op37a08.mscx"
+  }
+}

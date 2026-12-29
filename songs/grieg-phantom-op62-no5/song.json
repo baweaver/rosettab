@@ -1,0 +1,17 @@
+{
+  "title": "Phantom",
+  "composer": "edvard-grieg",
+  "opus": "Op. 62 No. 5",
+  "key": "A major",
+  "tuning": "Standard",
+  "demand": {
+    "level": 7.6,
+    "grade": 6.9,
+    "ceiling": 5
+  },
+  "source": {
+    "id": "dcml-grieg_lyric_pieces",
+    "license": "CC BY-NC-SA 4.0",
+    "page": "https://github.com/DCMLab/grieg_lyric_pieces/blob/main/MS3/op62n05.mscx"
+  }
+}

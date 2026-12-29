@@ -1,0 +1,17 @@
+{
+  "title": "They Loved One Another",
+  "composer": "clara-schumann",
+  "opus": "Op. 13 No. 2",
+  "key": "G minor",
+  "tuning": "Standard",
+  "original": "Sie liebten sich beide",
+  "demand": {
+    "level": 7.5,
+    "grade": 6.8,
+    "ceiling": 4.9
+  },
+  "source": {
+    "id": "openscore",
+    "license": "CC0"
+  }
+}

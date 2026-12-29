@@ -1,0 +1,18 @@
+{
+  "title": "Elves' Dance",
+  "composer": "edvard-grieg",
+  "opus": "Op. 12 No. 4",
+  "key": "D minor",
+  "tuning": "Drop D",
+  "demand": {
+    "level": 7.4,
+    "grade": 6.7,
+    "ceiling": 4.9
+  },
+  "source": {
+    "id": "dcml-grieg_lyric_pieces",
+    "license": "CC BY-NC-SA 4.0",
+    "page": "https://github.com/DCMLab/grieg_lyric_pieces/blob/main/MS3/op12n04.mscx",
+    "typed_from": "https://musescore.com/user/9292486/scores/5219569"
+  }
+}

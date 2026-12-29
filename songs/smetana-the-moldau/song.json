@@ -1,0 +1,15 @@
+{
+  "title": "The Moldau",
+  "composer": "bedrich-smetana",
+  "key": "E minor",
+  "tuning": "Standard",
+  "demand": {
+    "level": 9.1,
+    "grade": 8,
+    "ceiling": 5.3
+  },
+  "source": {
+    "id": "pdmx",
+    "license": "CC0"
+  }
+}

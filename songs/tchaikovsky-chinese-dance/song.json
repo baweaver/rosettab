@@ -1,0 +1,16 @@
+{
+  "title": "Chinese Dance",
+  "composer": "pyotr-ilyich-tchaikovsky",
+  "opus": "Op. 71",
+  "key": "A major",
+  "tuning": "Standard",
+  "demand": {
+    "level": 7.8,
+    "grade": 7,
+    "ceiling": 5
+  },
+  "source": {
+    "id": "pdmx",
+    "license": "CC0"
+  }
+}

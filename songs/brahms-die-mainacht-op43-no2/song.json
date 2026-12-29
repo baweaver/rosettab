@@ -1,0 +1,17 @@
+{
+  "title": "May Night",
+  "composer": "johannes-brahms",
+  "opus": "Op. 43 No. 2",
+  "key": "D major",
+  "tuning": "Standard",
+  "original": "Die Mainacht",
+  "demand": {
+    "level": 9.3,
+    "grade": 8.2,
+    "ceiling": 5.4
+  },
+  "source": {
+    "id": "openscore",
+    "license": "CC0"
+  }
+}

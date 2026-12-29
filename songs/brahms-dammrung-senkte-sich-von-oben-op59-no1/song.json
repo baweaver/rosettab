@@ -1,0 +1,17 @@
+{
+  "title": "Dusk Has Fallen from Above",
+  "composer": "johannes-brahms",
+  "opus": "Op. 59 No. 1",
+  "key": "D minor",
+  "tuning": "Standard",
+  "original": "Dämmrung senkte sich von oben",
+  "demand": {
+    "level": 9.4,
+    "grade": 8.3,
+    "ceiling": 5.4
+  },
+  "source": {
+    "id": "openscore",
+    "license": "CC0"
+  }
+}

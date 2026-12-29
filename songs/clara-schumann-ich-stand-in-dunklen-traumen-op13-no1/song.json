@@ -1,0 +1,17 @@
+{
+  "title": "I Stood in Dark Dreams",
+  "composer": "clara-schumann",
+  "opus": "Op. 13 No. 1",
+  "key": "G major",
+  "tuning": "Standard",
+  "original": "Ich stand in dunklen Träumen",
+  "demand": {
+    "level": 9.1,
+    "grade": 8.1,
+    "ceiling": 5.3
+  },
+  "source": {
+    "id": "openscore",
+    "license": "CC0"
+  }
+}

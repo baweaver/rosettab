@@ -1,0 +1,17 @@
+{
+  "title": "July: Song of the Reaper",
+  "composer": "pyotr-ilyich-tchaikovsky",
+  "opus": "Op. 37a No. 7",
+  "key": "G major",
+  "tuning": "Standard",
+  "demand": {
+    "level": 9.1,
+    "grade": 8,
+    "ceiling": 5.3
+  },
+  "source": {
+    "id": "dcml-tchaikovsky_seasons",
+    "license": "CC BY-NC-SA 4.0",
+    "page": "https://github.com/DCMLab/tchaikovsky_seasons/blob/main/MS3/op37a07.mscx"
+  }
+}

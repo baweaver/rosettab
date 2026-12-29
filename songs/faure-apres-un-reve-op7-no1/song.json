@@ -1,0 +1,16 @@
+{
+  "title": "Après un rêve",
+  "composer": "gabriel-faure",
+  "opus": "Op. 7 No. 1",
+  "key": "E minor",
+  "tuning": "Standard",
+  "demand": {
+    "level": 9.5,
+    "grade": 8.3,
+    "ceiling": 5.4
+  },
+  "source": {
+    "id": "openscore",
+    "license": "CC0"
+  }
+}

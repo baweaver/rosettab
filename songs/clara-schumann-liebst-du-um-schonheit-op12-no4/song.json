@@ -1,0 +1,17 @@
+{
+  "title": "If You Love for Beauty",
+  "composer": "clara-schumann",
+  "opus": "Op. 12 No. 4",
+  "key": "E major",
+  "tuning": "Standard",
+  "original": "Liebst du um Schönheit",
+  "demand": {
+    "level": 8.8,
+    "grade": 7.8,
+    "ceiling": 5.2
+  },
+  "source": {
+    "id": "openscore",
+    "license": "CC0"
+  }
+}

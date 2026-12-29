@@ -1,0 +1,17 @@
+{
+  "title": "Lonely Wanderer",
+  "composer": "edvard-grieg",
+  "opus": "Op. 43 No. 2",
+  "key": "E major",
+  "tuning": "Standard",
+  "demand": {
+    "level": 7.1,
+    "grade": 6.5,
+    "ceiling": 4.9
+  },
+  "source": {
+    "id": "dcml-grieg_lyric_pieces",
+    "license": "CC BY-NC-SA 4.0",
+    "page": "https://github.com/DCMLab/grieg_lyric_pieces/blob/main/MS3/op43n02.mscx"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "title": "O Lovely Cheeks",
+  "composer": "johannes-brahms",
+  "opus": "Op. 47 No. 4",
+  "key": "C major",
+  "tuning": "Standard",
+  "original": "O liebliche Wangen",
+  "demand": {
+    "level": 8.9,
+    "grade": 7.9,
+    "ceiling": 5.3
+  },
+  "source": {
+    "id": "openscore",
+    "license": "CC0"
+  }
+}

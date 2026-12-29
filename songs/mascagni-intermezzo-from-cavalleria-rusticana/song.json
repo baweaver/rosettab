@@ -1,0 +1,15 @@
+{
+  "title": "Intermezzo from Cavalleria rusticana",
+  "composer": "pietro-mascagni",
+  "key": "D major",
+  "tuning": "Standard",
+  "demand": {
+    "level": 8.9,
+    "grade": 7.9,
+    "ceiling": 5.3
+  },
+  "source": {
+    "id": "pdmx",
+    "license": "CC0"
+  }
+}

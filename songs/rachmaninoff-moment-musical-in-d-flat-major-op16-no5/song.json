@@ -1,0 +1,16 @@
+{
+  "title": "Moment musical in D-flat major",
+  "composer": "sergei-rachmaninoff",
+  "opus": "Op. 16 No. 5",
+  "key": "D major",
+  "tuning": "Drop D",
+  "demand": {
+    "level": 9.1,
+    "grade": 8,
+    "ceiling": 5.3
+  },
+  "source": {
+    "id": "pdmx",
+    "license": "CC0"
+  }
+}

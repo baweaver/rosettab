@@ -1,0 +1,17 @@
+{
+  "title": "Love and Spring II",
+  "composer": "johannes-brahms",
+  "opus": "Op. 3 No. 3",
+  "key": "A major",
+  "tuning": "Standard",
+  "original": "Liebe und Frühling II",
+  "demand": {
+    "level": 8.6,
+    "grade": 7.7,
+    "ceiling": 5.2
+  },
+  "source": {
+    "id": "openscore",
+    "license": "CC0"
+  }
+}

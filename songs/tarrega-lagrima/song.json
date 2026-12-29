@@ -1,0 +1,15 @@
+{
+  "title": "Lágrima",
+  "composer": "francisco-tarrega",
+  "key": "E major",
+  "tuning": "Standard",
+  "demand": {
+    "level": 6.2,
+    "grade": 5.8,
+    "ceiling": 4
+  },
+  "source": {
+    "id": "pdmx",
+    "license": "CC0"
+  }
+}

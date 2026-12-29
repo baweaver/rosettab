@@ -1,0 +1,16 @@
+{
+  "title": "Dance of the Reed Flutes",
+  "composer": "pyotr-ilyich-tchaikovsky",
+  "opus": "Op. 71",
+  "key": "D major",
+  "tuning": "Standard",
+  "demand": {
+    "level": 9.4,
+    "grade": 8.3,
+    "ceiling": 5.4
+  },
+  "source": {
+    "id": "pdmx",
+    "license": "CC0"
+  }
+}

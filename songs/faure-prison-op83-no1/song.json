@@ -1,0 +1,16 @@
+{
+  "title": "Prison",
+  "composer": "gabriel-faure",
+  "opus": "Op. 83 No. 1",
+  "key": "A minor",
+  "tuning": "Standard",
+  "demand": {
+    "level": 8.4,
+    "grade": 7.5,
+    "ceiling": 5.2
+  },
+  "source": {
+    "id": "openscore",
+    "license": "CC0"
+  }
+}

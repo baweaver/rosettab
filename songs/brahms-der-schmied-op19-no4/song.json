@@ -1,0 +1,17 @@
+{
+  "title": "The Blacksmith",
+  "composer": "johannes-brahms",
+  "opus": "Op. 19 No. 4",
+  "key": "D major",
+  "tuning": "Drop D",
+  "original": "Der Schmied",
+  "demand": {
+    "level": 6.7,
+    "grade": 6.2,
+    "ceiling": 4.2
+  },
+  "source": {
+    "id": "openscore",
+    "license": "CC0"
+  }
+}

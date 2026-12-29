@@ -1,0 +1,17 @@
+{
+  "title": "Night and Dreams",
+  "composer": "franz-schubert",
+  "opus": "D. 827",
+  "key": "G major",
+  "tuning": "Drop D",
+  "original": "Nacht und Träume",
+  "demand": {
+    "level": 8.6,
+    "grade": 7.6,
+    "ceiling": 5.2
+  },
+  "source": {
+    "id": "pdmx",
+    "license": "CC0"
+  }
+}

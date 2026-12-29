@@ -1,0 +1,17 @@
+{
+  "title": "Melody",
+  "composer": "edvard-grieg",
+  "opus": "Op. 38 No. 3",
+  "key": "G major",
+  "tuning": "Standard",
+  "demand": {
+    "level": 7.3,
+    "grade": 6.6,
+    "ceiling": 4.9
+  },
+  "source": {
+    "id": "dcml-grieg_lyric_pieces",
+    "license": "CC BY-NC-SA 4.0",
+    "page": "https://github.com/DCMLab/grieg_lyric_pieces/blob/main/MS3/op38n03.mscx"
+  }
+}

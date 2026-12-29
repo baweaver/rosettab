@@ -1,0 +1,17 @@
+{
+  "title": "At Times a Gentle Light Shines",
+  "composer": "johannes-brahms",
+  "opus": "Op. 57 No. 6",
+  "key": "G major",
+  "tuning": "Standard",
+  "original": "Strahlt zuweilen auch ein mildes Licht",
+  "demand": {
+    "level": 8.5,
+    "grade": 7.5,
+    "ceiling": 5.2
+  },
+  "source": {
+    "id": "openscore",
+    "license": "CC0"
+  }
+}

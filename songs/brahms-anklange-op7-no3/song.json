@@ -1,0 +1,17 @@
+{
+  "title": "Echoes",
+  "composer": "johannes-brahms",
+  "opus": "Op. 7 No. 3",
+  "key": "A minor",
+  "tuning": "Standard",
+  "original": "Anklänge",
+  "demand": {
+    "level": 7.8,
+    "grade": 7,
+    "ceiling": 5
+  },
+  "source": {
+    "id": "openscore",
+    "license": "CC0"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "title": "Rain Song",
+  "composer": "johannes-brahms",
+  "opus": "Op. 59 No. 3",
+  "key": "G minor",
+  "tuning": "Standard",
+  "original": "Regenlied",
+  "demand": {
+    "level": 10,
+    "grade": 8.8,
+    "ceiling": 5.5
+  },
+  "source": {
+    "id": "openscore",
+    "license": "CC0"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "title": "Recuerdos de la Alhambra",
+  "composer": "francisco-tarrega",
+  "key": "A minor",
+  "tuning": "Standard",
+  "demand": {
+    "level": 9.4,
+    "grade": 8.3,
+    "ceiling": 5.4
+  },
+  "source": {
+    "id": "pdmx",
+    "license": "CC0"
+  }
+}

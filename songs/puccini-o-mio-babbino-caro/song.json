@@ -1,0 +1,16 @@
+{
+  "title": "O mio babbino caro",
+  "composer": "giacomo-puccini",
+  "opus": "Gianni Schicchi",
+  "key": "G major",
+  "tuning": "Standard",
+  "demand": {
+    "level": 8.7,
+    "grade": 7.7,
+    "ceiling": 5.2
+  },
+  "source": {
+    "id": "pdmx",
+    "license": "CC0"
+  }
+}

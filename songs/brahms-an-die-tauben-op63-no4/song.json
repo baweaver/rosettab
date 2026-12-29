@@ -1,0 +1,17 @@
+{
+  "title": "To the Doves",
+  "composer": "johannes-brahms",
+  "opus": "Op. 63 No. 4",
+  "key": "A major",
+  "tuning": "Standard",
+  "original": "An die Tauben",
+  "demand": {
+    "level": 9.6,
+    "grade": 8.4,
+    "ceiling": 5.4
+  },
+  "source": {
+    "id": "openscore",
+    "license": "CC0"
+  }
+}

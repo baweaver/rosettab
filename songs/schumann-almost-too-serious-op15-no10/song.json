@@ -1,0 +1,18 @@
+{
+  "title": "Almost Too Serious",
+  "composer": "robert-schumann",
+  "opus": "Op. 15 No. 10",
+  "key": "E minor",
+  "tuning": "Standard",
+  "demand": {
+    "level": 6.6,
+    "grade": 6.1,
+    "ceiling": 4.1
+  },
+  "source": {
+    "id": "dcml-schumann_kinderszenen",
+    "license": "CC BY-NC-SA 4.0",
+    "page": "https://github.com/DCMLab/schumann_kinderszenen/blob/main/MS3/n10.mscx",
+    "typed_from": "https://musescore.com/user/22249306/scores/4778176"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "title": "Your Blue Eyes",
+  "composer": "johannes-brahms",
+  "opus": "Op. 59 No. 8",
+  "key": "D major",
+  "tuning": "Standard",
+  "original": "Dein blaues Auge",
+  "demand": {
+    "level": 8.2,
+    "grade": 7.3,
+    "ceiling": 5.1
+  },
+  "source": {
+    "id": "openscore",
+    "license": "CC0"
+  }
+}

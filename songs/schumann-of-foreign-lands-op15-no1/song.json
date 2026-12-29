@@ -1,0 +1,20 @@
+{
+  "title": "Of Foreign Lands and People",
+  "composer": "robert-schumann",
+  "opus": "Op. 15 No. 1",
+  "key": "D major",
+  "tuning": "Drop D",
+  "demand": {
+    "level": 5.9,
+    "grade": 5.5,
+    "ceiling": 4
+  },
+  "source": {
+    "id": "mutopia",
+    "license": "public domain",
+    "page": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=354",
+    "editors": [
+      "Ying-Chun Liu"
+    ]
+  }
+}

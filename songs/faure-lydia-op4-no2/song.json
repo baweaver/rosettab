@@ -1,0 +1,16 @@
+{
+  "title": "Lydia",
+  "composer": "gabriel-faure",
+  "opus": "Op. 4 No. 2",
+  "key": "G major",
+  "tuning": "Standard",
+  "demand": {
+    "level": 8.6,
+    "grade": 7.6,
+    "ceiling": 5.2
+  },
+  "source": {
+    "id": "openscore",
+    "license": "CC0"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "title": "Piano Concerto No. 2 (opening)",
+  "composer": "sergei-rachmaninoff",
+  "opus": "Op. 18",
+  "key": "D minor",
+  "tuning": "Drop D",
+  "demand": {
+    "level": 8,
+    "grade": 7.1,
+    "ceiling": 5.1
+  },
+  "source": {
+    "id": "pdmx",
+    "license": "CC0"
+  }
+}

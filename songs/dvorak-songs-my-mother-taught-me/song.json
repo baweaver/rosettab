@@ -1,0 +1,16 @@
+{
+  "title": "Songs My Mother Taught Me",
+  "composer": "antonin-dvorak",
+  "opus": "Op. 55 No. 4",
+  "key": "D major",
+  "tuning": "Drop D",
+  "demand": {
+    "level": 8.2,
+    "grade": 7.3,
+    "ceiling": 5.1
+  },
+  "source": {
+    "id": "pdmx",
+    "license": "CC0"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "title": "Åse's Death",
+  "composer": "edvard-grieg",
+  "opus": "Op. 46 No. 2",
+  "key": "E minor",
+  "tuning": "Standard",
+  "demand": {
+    "level": 8.1,
+    "grade": 7.3,
+    "ceiling": 5.1
+  },
+  "source": {
+    "id": "pdmx",
+    "license": "CC0"
+  }
+}

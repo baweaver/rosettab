@@ -1,0 +1,17 @@
+{
+  "title": "Melancholy",
+  "composer": "edvard-grieg",
+  "opus": "Op. 47 No. 5",
+  "key": "A minor",
+  "tuning": "Standard",
+  "demand": {
+    "level": 7.3,
+    "grade": 6.7,
+    "ceiling": 4.9
+  },
+  "source": {
+    "id": "dcml-grieg_lyric_pieces",
+    "license": "CC BY-NC-SA 4.0",
+    "page": "https://github.com/DCMLab/grieg_lyric_pieces/blob/main/MS3/op47n05.mscx"
+  }
+}

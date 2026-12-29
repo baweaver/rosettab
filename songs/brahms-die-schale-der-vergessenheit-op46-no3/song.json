@@ -1,0 +1,17 @@
+{
+  "title": "The Cup of Oblivion",
+  "composer": "johannes-brahms",
+  "opus": "Op. 46 No. 3",
+  "key": "D major",
+  "tuning": "Standard",
+  "original": "Die Schale der Vergessenheit",
+  "demand": {
+    "level": 8.9,
+    "grade": 7.9,
+    "ceiling": 5.3
+  },
+  "source": {
+    "id": "openscore",
+    "license": "CC0"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "title": "During the Rain",
+  "composer": "johannes-brahms",
+  "opus": "Op. 58 No. 2",
+  "key": "G major",
+  "tuning": "Standard",
+  "original": "Während des Regens",
+  "demand": {
+    "level": 9,
+    "grade": 8,
+    "ceiling": 5.3
+  },
+  "source": {
+    "id": "openscore",
+    "license": "CC0"
+  }
+}

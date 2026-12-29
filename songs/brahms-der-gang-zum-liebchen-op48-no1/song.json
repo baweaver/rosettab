@@ -1,0 +1,17 @@
+{
+  "title": "The Way to the Beloved",
+  "composer": "johannes-brahms",
+  "opus": "Op. 48 No. 1",
+  "key": "A minor",
+  "tuning": "Standard",
+  "original": "Der Gang zum Liebchen",
+  "demand": {
+    "level": 7.8,
+    "grade": 7,
+    "ceiling": 5
+  },
+  "source": {
+    "id": "openscore",
+    "license": "CC0"
+  }
+}

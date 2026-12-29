@@ -1,0 +1,18 @@
+{
+  "title": "Wedding Day at Troldhaugen",
+  "composer": "edvard-grieg",
+  "opus": "Op. 65 No. 6",
+  "key": "G major",
+  "tuning": "Drop D",
+  "demand": {
+    "level": 10.7,
+    "grade": 9.2,
+    "ceiling": 5.7
+  },
+  "source": {
+    "id": "dcml-grieg_lyric_pieces",
+    "license": "CC BY-NC-SA 4.0",
+    "page": "https://github.com/DCMLab/grieg_lyric_pieces/blob/main/MS3/op65n06.mscx",
+    "typed_from": "https://musescore.com/score/118616"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "title": "March: Song of the Lark",
+  "composer": "pyotr-ilyich-tchaikovsky",
+  "opus": "Op. 37a No. 3",
+  "key": "E minor",
+  "tuning": "Standard",
+  "demand": {
+    "level": 7.6,
+    "grade": 6.8,
+    "ceiling": 5
+  },
+  "source": {
+    "id": "dcml-tchaikovsky_seasons",
+    "license": "CC BY-NC-SA 4.0",
+    "page": "https://github.com/DCMLab/tchaikovsky_seasons/blob/main/MS3/op37a03.mscx",
+    "typed_from": "https://musescore.com/user/12839876/scores/3462386"
+  }
+}

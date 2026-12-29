@@ -1,0 +1,18 @@
+{
+  "title": "June: Barcarolle",
+  "composer": "pyotr-ilyich-tchaikovsky",
+  "opus": "Op. 37a No. 6",
+  "key": "A minor",
+  "tuning": "Standard",
+  "demand": {
+    "level": 9.7,
+    "grade": 8.5,
+    "ceiling": 5.4
+  },
+  "source": {
+    "id": "dcml-tchaikovsky_seasons",
+    "license": "CC BY-NC-SA 4.0",
+    "page": "https://github.com/DCMLab/tchaikovsky_seasons/blob/main/MS3/op37a06.mscx",
+    "typed_from": "https://musescore.com/user/5891891/scores/3057501"
+  }
+}

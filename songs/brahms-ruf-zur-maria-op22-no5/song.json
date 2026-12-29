@@ -1,0 +1,17 @@
+{
+  "title": "Call to Mary",
+  "composer": "johannes-brahms",
+  "opus": "Op. 22 No. 5",
+  "key": "D major",
+  "tuning": "Standard",
+  "original": "Ruf zur Maria",
+  "demand": {
+    "level": 7.8,
+    "grade": 7,
+    "ceiling": 5
+  },
+  "source": {
+    "id": "openscore",
+    "license": "CC0"
+  }
+}

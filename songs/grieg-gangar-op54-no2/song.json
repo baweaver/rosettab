@@ -1,0 +1,17 @@
+{
+  "title": "Gangar",
+  "composer": "edvard-grieg",
+  "opus": "Op. 54 No. 2",
+  "key": "D major",
+  "tuning": "Drop D",
+  "demand": {
+    "level": 9,
+    "grade": 7.9,
+    "ceiling": 5.3
+  },
+  "source": {
+    "id": "dcml-grieg_lyric_pieces",
+    "license": "CC BY-NC-SA 4.0",
+    "page": "https://github.com/DCMLab/grieg_lyric_pieces/blob/main/MS3/op54n02.mscx"
+  }
+}

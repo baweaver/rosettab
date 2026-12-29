@@ -1,0 +1,16 @@
+{
+  "title": "Holberg Suite",
+  "composer": "edvard-grieg",
+  "opus": "Op. 40, Gavotte and Musette",
+  "key": "D major",
+  "tuning": "Drop D",
+  "demand": {
+    "level": 9.8,
+    "grade": 8.6,
+    "ceiling": 5.5
+  },
+  "source": {
+    "id": "pdmx",
+    "license": "CC0"
+  }
+}

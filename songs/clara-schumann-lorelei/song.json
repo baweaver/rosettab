@@ -1,0 +1,15 @@
+{
+  "title": "Lorelei",
+  "composer": "clara-schumann",
+  "key": "D minor",
+  "tuning": "Standard",
+  "demand": {
+    "level": 10.9,
+    "grade": 9.5,
+    "ceiling": 5.7
+  },
+  "source": {
+    "id": "openscore",
+    "license": "CC0"
+  }
+}

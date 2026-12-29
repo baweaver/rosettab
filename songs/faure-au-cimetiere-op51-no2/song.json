@@ -1,0 +1,16 @@
+{
+  "title": "Au cimetière",
+  "composer": "gabriel-faure",
+  "opus": "Op. 51 No. 2",
+  "key": "A minor",
+  "tuning": "Standard",
+  "demand": {
+    "level": 8.7,
+    "grade": 7.7,
+    "ceiling": 5.2
+  },
+  "source": {
+    "id": "openscore",
+    "license": "CC0"
+  }
+}

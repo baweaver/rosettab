@@ -1,0 +1,16 @@
+{
+  "title": "Toujours",
+  "composer": "gabriel-faure",
+  "opus": "Op. 21 No. 2",
+  "key": "G minor",
+  "tuning": "Standard",
+  "demand": {
+    "level": 8.8,
+    "grade": 7.8,
+    "ceiling": 5.3
+  },
+  "source": {
+    "id": "openscore",
+    "license": "CC0"
+  }
+}

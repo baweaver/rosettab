@@ -1,0 +1,16 @@
+{
+  "title": "Rumores de la Caleta",
+  "composer": "isaac-albeniz",
+  "opus": "Op. 71 No. 6",
+  "key": "E minor",
+  "tuning": "Standard",
+  "demand": {
+    "level": 8.8,
+    "grade": 7.8,
+    "ceiling": 5.2
+  },
+  "source": {
+    "id": "pdmx",
+    "license": "CC0"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "title": "Berceuse",
+  "composer": "edvard-grieg",
+  "opus": "Op. 38 No. 1",
+  "key": "D major",
+  "tuning": "Drop D",
+  "demand": {
+    "level": 8,
+    "grade": 7.2,
+    "ceiling": 5.1
+  },
+  "source": {
+    "id": "dcml-grieg_lyric_pieces",
+    "license": "CC BY-NC-SA 4.0",
+    "page": "https://github.com/DCMLab/grieg_lyric_pieces/blob/main/MS3/op38n01.mscx"
+  }
+}

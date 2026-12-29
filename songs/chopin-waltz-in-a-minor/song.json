@@ -1,0 +1,16 @@
+{
+  "title": "Waltz in A minor",
+  "composer": "frederic-chopin",
+  "opus": "B. 150",
+  "key": "A minor",
+  "tuning": "Standard",
+  "demand": {
+    "level": 7.6,
+    "grade": 6.9,
+    "ceiling": 5
+  },
+  "source": {
+    "id": "pdmx",
+    "license": "CC0"
+  }
+}

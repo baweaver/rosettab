@@ -1,0 +1,17 @@
+{
+  "title": "Why Do You Weep, Little Flower?",
+  "composer": "clara-schumann",
+  "opus": "Op. 23 No. 1",
+  "key": "C major",
+  "tuning": "Standard",
+  "original": "Was weinst du, Blümlein",
+  "demand": {
+    "level": 7.9,
+    "grade": 7.1,
+    "ceiling": 5
+  },
+  "source": {
+    "id": "openscore",
+    "license": "CC0"
+  }
+}

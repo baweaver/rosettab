@@ -1,0 +1,17 @@
+{
+  "title": "Ballad",
+  "composer": "edvard-grieg",
+  "opus": "Op. 65 No. 5",
+  "key": "E minor",
+  "tuning": "Standard",
+  "demand": {
+    "level": 8.5,
+    "grade": 7.5,
+    "ceiling": 5.2
+  },
+  "source": {
+    "id": "dcml-grieg_lyric_pieces",
+    "license": "CC BY-NC-SA 4.0",
+    "page": "https://github.com/DCMLab/grieg_lyric_pieces/blob/main/MS3/op65n05.mscx"
+  }
+}

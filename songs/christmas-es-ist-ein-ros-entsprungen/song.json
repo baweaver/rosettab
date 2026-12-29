@@ -1,0 +1,15 @@
+{
+  "title": "Es ist ein Ros entsprungen",
+  "composer": "michael-praetorius",
+  "key": "C major",
+  "tuning": "Standard",
+  "demand": {
+    "level": 5.5,
+    "grade": 5.2,
+    "ceiling": 3.9
+  },
+  "source": {
+    "id": "pdmx",
+    "license": "CC0"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "title": "O Come, O Come, Emmanuel",
+  "composer": "traditional",
+  "key": "C major",
+  "tuning": "Standard",
+  "demand": {
+    "level": 8.1,
+    "grade": 7.3,
+    "ceiling": 5.1
+  },
+  "source": {
+    "id": "pdmx",
+    "license": "CC0"
+  }
+}

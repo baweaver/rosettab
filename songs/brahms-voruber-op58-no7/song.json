@@ -1,0 +1,17 @@
+{
+  "title": "Gone By",
+  "composer": "johannes-brahms",
+  "opus": "Op. 58 No. 7",
+  "key": "G major",
+  "tuning": "Standard",
+  "original": "Vorüber",
+  "demand": {
+    "level": 9.1,
+    "grade": 8,
+    "ceiling": 5.3
+  },
+  "source": {
+    "id": "openscore",
+    "license": "CC0"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "title": "Album Leaf",
+  "composer": "edvard-grieg",
+  "opus": "Op. 47 No. 2",
+  "key": "D major",
+  "tuning": "Standard",
+  "demand": {
+    "level": 8.6,
+    "grade": 7.6,
+    "ceiling": 5.2
+  },
+  "source": {
+    "id": "dcml-grieg_lyric_pieces",
+    "license": "CC BY-NC-SA 4.0",
+    "page": "https://github.com/DCMLab/grieg_lyric_pieces/blob/main/MS3/op47n02.mscx",
+    "typed_from": "https://musescore.com/mooing/scores/3490086"
+  }
+}

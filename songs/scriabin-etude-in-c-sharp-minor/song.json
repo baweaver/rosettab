@@ -1,0 +1,16 @@
+{
+  "title": "Étude in C-sharp minor",
+  "composer": "alexander-scriabin",
+  "opus": "Op. 2 No. 1",
+  "key": "A minor",
+  "tuning": "Standard",
+  "demand": {
+    "level": 9.5,
+    "grade": 8.3,
+    "ceiling": 5.4
+  },
+  "source": {
+    "id": "pdmx",
+    "license": "CC0"
+  }
+}

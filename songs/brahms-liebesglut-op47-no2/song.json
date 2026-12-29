@@ -1,0 +1,17 @@
+{
+  "title": "Love’s Fire",
+  "composer": "johannes-brahms",
+  "opus": "Op. 47 No. 2",
+  "key": "A major",
+  "tuning": "Standard",
+  "original": "Liebesglut",
+  "demand": {
+    "level": 9.4,
+    "grade": 8.3,
+    "ceiling": 5.4
+  },
+  "source": {
+    "id": "openscore",
+    "license": "CC0"
+  }
+}

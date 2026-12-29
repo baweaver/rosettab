@@ -1,0 +1,17 @@
+{
+  "title": "Once Upon a Time",
+  "composer": "edvard-grieg",
+  "opus": "Op. 71 No. 1",
+  "key": "A minor",
+  "tuning": "Standard",
+  "demand": {
+    "level": 9.1,
+    "grade": 8,
+    "ceiling": 5.3
+  },
+  "source": {
+    "id": "dcml-grieg_lyric_pieces",
+    "license": "CC BY-NC-SA 4.0",
+    "page": "https://github.com/DCMLab/grieg_lyric_pieces/blob/main/MS3/op71n01.mscx"
+  }
+}

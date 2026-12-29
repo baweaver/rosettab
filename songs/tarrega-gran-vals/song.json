@@ -1,0 +1,15 @@
+{
+  "title": "Gran Vals",
+  "composer": "francisco-tarrega",
+  "key": "E major",
+  "tuning": "Standard",
+  "demand": {
+    "level": 7.8,
+    "grade": 7,
+    "ceiling": 5
+  },
+  "source": {
+    "id": "pdmx",
+    "license": "CC0"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "title": "The Happy Farmer",
+  "composer": "robert-schumann",
+  "opus": "Op. 68 No. 10",
+  "key": "G major",
+  "tuning": "Drop D",
+  "demand": {
+    "level": 7.3,
+    "grade": 6.6,
+    "ceiling": 4.9
+  },
+  "source": {
+    "id": "pdmx",
+    "license": "CC0"
+  }
+}

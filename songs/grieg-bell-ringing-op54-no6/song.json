@@ -1,0 +1,17 @@
+{
+  "title": "Bell Ringing",
+  "composer": "edvard-grieg",
+  "opus": "Op. 54 No. 6",
+  "key": "G major",
+  "tuning": "Drop D",
+  "demand": {
+    "level": 6.3,
+    "grade": 5.9,
+    "ceiling": 4.1
+  },
+  "source": {
+    "id": "dcml-grieg_lyric_pieces",
+    "license": "CC BY-NC-SA 4.0",
+    "page": "https://github.com/DCMLab/grieg_lyric_pieces/blob/main/MS3/op54n06.mscx"
+  }
+}
