@@ -91,5 +91,13 @@
     "license": "CC BY-NC-SA 2.1 JP",
     "contact": "https://tirolmusic.blogspot.com",
     "permission": "not asked"
+  },
+  "imslp": {
+    "name": "IMSLP",
+    "url": "https://imslp.org",
+    "who": "the publisher of each old edition",
+    "license": "by piece",
+    "contact": "https://imslp.org/wiki/Special:Contact",
+    "permission": "not asked"
   }
 }

@@ -3336,6 +3336,14 @@
       "BladesOfGrass"
     ]
   },
+  "rachmaninoff-italian-polka-siloti": {
+    "source": "imslp",
+    "license": "public domain",
+    "page": "https://imslp.org/wiki/Polka_italienne_(Rachmaninoff,_Sergei)",
+    "owner": [
+      "Alexander Siloti"
+    ]
+  },
   "rachmaninoff-moment-musical-in-b-flat-minor-op16-no1": {
     "source": "pdmx",
     "license": "CC0",

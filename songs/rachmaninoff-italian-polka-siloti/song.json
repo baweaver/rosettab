@@ -1,0 +1,35 @@
+{
+  "title": "Italian Polka",
+  "composer": "sergei-rachmaninoff",
+  "key": "D minor",
+  "note": "The score has no tempo, so ♩ = 88 is our choice. The grace notes are left out.",
+  "demand": {
+    "level": 8.7,
+    "grade": 7.7,
+    "ceiling": 5.2
+  },
+  "tuning": {
+    "name": "Standard",
+    "strings": [
+      "E2",
+      "A2",
+      "D3",
+      "G3",
+      "B3",
+      "E4"
+    ]
+  },
+  "owner": {
+    "score": [
+      "Alexander Siloti"
+    ],
+    "arrangement": [
+      "Brandon Weaver"
+    ]
+  },
+  "source": {
+    "id": "imslp",
+    "license": "public domain",
+    "page": "https://imslp.org/wiki/Polka_italienne_(Rachmaninoff,_Sergei)"
+  }
+}
