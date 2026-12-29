@@ -34,6 +34,11 @@ const playable = (piece: Piece, id: string | null, technique: string | null) => 
   );
 };
 
+// Every row has the same columns, so they line up. Narrow screens have only the first and the last.
+const COLUMNS =
+  'grid items-center gap-x-4 grid-cols-[minmax(0,1fr)_6rem] md:grid-cols-[minmax(0,1fr)_5.5rem_7rem_3rem_6rem] lg:grid-cols-[minmax(0,1fr)_17rem_5.5rem_7rem_3rem_6rem]';
+const detail = 'hidden md:block text-sm text-gray-500 dark:text-gray-400 whitespace-nowrap';
+
 const lastName = (name: string) => name.replace(/ Jr\.$/, '').split(' ').pop() || name;
 
 const LibraryPage: React.FC = () => {
@@ -105,7 +110,7 @@ const LibraryPage: React.FC = () => {
     .sort((one, other) => other.count - one.count);
 
   return (
-    <div className="max-w-5xl mx-auto">
+    <div>
       <h1 className="title-face text-3xl md:text-4xl text-gray-900 dark:text-white">Tabs</h1>
       <p className="mt-2 mb-6 max-w-2xl text-gray-600 dark:text-gray-300">
         {library.pieces.length} pieces by {library.composers.length} composers, many of them in more than one version. Each tab plays, slows down and loops the part you’re working on.
@@ -212,8 +217,8 @@ const LibraryPage: React.FC = () => {
             const levels = piece.versions.filter((one) => ['easy', 'main', 'full'].includes(one.id));
             return (
               <li key={piece.slug}>
-                <Link to={`/tabs/${piece.slug}${query}`} className="flex items-center gap-4 px-4 md:px-5 py-3 hover:bg-gray-50 dark:hover:bg-gray-700">
-                  <span className="flex-1 min-w-0">
+                <Link to={`/tabs/${piece.slug}${query}`} className={`${COLUMNS} px-4 md:px-5 py-3 hover:bg-gray-50 dark:hover:bg-gray-700`}>
+                  <span className="min-w-0">
                     <span className="block title-face text-lg leading-snug text-gray-900 dark:text-white">{piece.title}</span>
                     <span className="block text-sm text-gray-500 dark:text-gray-400">
                       {composerOf(library, piece)?.name}
@@ -221,14 +226,11 @@ const LibraryPage: React.FC = () => {
                       {piece.original && <i> · {piece.original}</i>} {piece.use !== 'any' && <UseBadge use={piece.use} />}
                     </span>
                   </span>
-                  {needs.length > 0 && (
-                    <span className="hidden lg:block w-72 text-xs text-gray-500 dark:text-gray-400">{needs.join(' · ')}</span>
-                  )}
-                  <span className="hidden md:block text-sm text-gray-500 dark:text-gray-400 whitespace-nowrap">
-                    {levels.length > 1 && `${levels.length} versions · `}
-                    {piece.key} · {duration(piece.seconds)}
-                  </span>
-                  <span className="w-28 text-right text-sm font-medium text-teal-800 dark:text-teal-200 whitespace-nowrap">{gradeName(best.grade)}</span>
+                  <span className="hidden lg:block text-xs text-gray-500 dark:text-gray-400">{needs.join(' · ')}</span>
+                  <span className={detail}>{levels.length > 1 && `${levels.length} versions`}</span>
+                  <span className={detail}>{piece.key}</span>
+                  <span className={`${detail} text-right tabular-nums`}>{duration(piece.seconds)}</span>
+                  <span className="text-right text-sm font-medium text-teal-800 dark:text-teal-200 whitespace-nowrap">{gradeName(best.grade)}</span>
                 </Link>
               </li>
             );
