@@ -1,4 +1,4 @@
-// Takes the tabs that Mertz arranged and sorts them: free ones that people can play go to songs/,
+// Takes the tabs that Mertz arranged and sorts them: free ones go to songs/,
 // and the ones that only you may have go to private/. It replaces the songs that it brings and leaves
 // all others alone.
 //
@@ -16,10 +16,6 @@ type Credit = Omit<SongFacts['source'], 'id'> & { source: string; owner: string[
 
 const YOU = ['Only for you'];
 
-// Past the end of Grade 8, where the exams stop.
-const HARDEST = 8.5;
-const DUET = ['duet-1', 'duet-2'];
-const WITH_OTHERS = ['practice', ...DUET];
 const OWN = 'private';
 
 const [from] = process.argv.slice(2);
@@ -45,12 +41,6 @@ const factsOf = (piece: Piece, own: boolean): SongFacts => {
   return { ...known, owner: { score: owner, arrangement: [ARRANGER] }, source: { id, ...origin } };
 };
 
-// The versions that people can play. Practice goes with the main one, and a duet needs both players.
-const playable = ({ versions }: Piece): Version[] => {
-  const fits = (id: string) => (versions.find((one) => one.id === id)?.grade ?? Infinity) < HARDEST;
-  return versions.filter(({ id }) => (id === 'practice' ? fits('main') : DUET.includes(id) ? DUET.every(fits) : fits(id)));
-};
-
 const write = (folder: string, piece: Piece, versions: Version[]) => {
   const target = join(folder, piece.slug);
   rmSync(target, { recursive: true, force: true });
@@ -64,7 +54,7 @@ const write = (folder: string, piece: Piece, versions: Version[]) => {
 
 const index = readJson<LibraryIndex>(join(from, 'index.json'));
 const isPrivate = (piece: Piece) => piece.use === 'personal' || kept.includes(piece.slug);
-const count = { open: 0, own: 0, hard: 0, gone: 0 };
+const count = { open: 0, own: 0, gone: 0 };
 const people: Record<string, Set<string>> = { [SONGS]: new Set(), [OWN]: new Set() };
 
 index.pieces.forEach((piece) => {
@@ -76,11 +66,9 @@ index.pieces.forEach((piece) => {
   }
   const facts = factsOf(piece, false);
   if (!licenseOf(facts.source.license)) throw new Error(`${piece.slug}: “${facts.source.license}” isn’t a license for a public page`);
-  const versions = playable(piece);
   if (isWithdrawn({ slug: piece.slug, source: { ...facts.source, owner: facts.owner.score } }, sources, withdrawn)) count.gone += 1;
-  else if (versions.every((one) => WITH_OTHERS.includes(one.id))) count.hard += 1;
   else {
-    write(SONGS, piece, versions);
+    write(SONGS, piece, piece.versions);
     people[SONGS].add(piece.composer);
     count.open += 1;
   }
@@ -96,5 +84,5 @@ const introduce = (path: string, wanted: Set<string>) => {
 introduce('composers.json', people[SONGS]);
 introduce(join(OWN, 'composers.json'), people[OWN]);
 
-console.log(`${SONGS}/: ${count.open} pieces. Left out: ${count.hard} past Grade 8 in every version, ${count.gone} withdrawn.`);
+console.log(`${SONGS}/: ${count.open} pieces. Left out: ${count.gone} withdrawn.`);
 console.log(`${OWN}/: ${count.own} pieces.`);

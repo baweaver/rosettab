@@ -1,0 +1,35 @@
+{
+  "title": "Mazurka in C-sharp minor",
+  "composer": "frederic-chopin",
+  "opus": "Op. 30 No. 4",
+  "key": "D minor",
+  "demand": {
+    "level": 9.5,
+    "grade": 8.4,
+    "ceiling": 5.4
+  },
+  "tuning": {
+    "name": "Standard",
+    "strings": [
+      "E2",
+      "A2",
+      "D3",
+      "G3",
+      "B3",
+      "E4"
+    ]
+  },
+  "owner": {
+    "score": [
+      "el tunas"
+    ],
+    "arrangement": [
+      "Brandon Weaver"
+    ]
+  },
+  "source": {
+    "id": "pdmx",
+    "license": "CC0",
+    "page": "https://musescore.com/score/6206596"
+  }
+}

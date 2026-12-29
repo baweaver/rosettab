@@ -1,0 +1,35 @@
+{
+  "title": "Nutcracker Overture",
+  "composer": "pyotr-ilyich-tchaikovsky",
+  "opus": "Op. 71",
+  "key": "D major",
+  "demand": {
+    "level": 10.1,
+    "grade": 8.8,
+    "ceiling": 5.6
+  },
+  "tuning": {
+    "name": "Drop D",
+    "strings": [
+      "D2",
+      "A2",
+      "D3",
+      "G3",
+      "B3",
+      "E4"
+    ]
+  },
+  "owner": {
+    "score": [
+      "Hinci"
+    ],
+    "arrangement": [
+      "Brandon Weaver"
+    ]
+  },
+  "source": {
+    "id": "pdmx",
+    "license": "CC0",
+    "page": "https://musescore.com/score/6132452"
+  }
+}

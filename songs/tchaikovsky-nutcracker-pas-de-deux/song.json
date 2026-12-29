@@ -1,0 +1,35 @@
+{
+  "title": "Nutcracker Pas de deux",
+  "composer": "pyotr-ilyich-tchaikovsky",
+  "opus": "Op. 71",
+  "key": "G major",
+  "demand": {
+    "level": 11,
+    "grade": 9.5,
+    "ceiling": 5.8
+  },
+  "tuning": {
+    "name": "Drop D",
+    "strings": [
+      "D2",
+      "A2",
+      "D3",
+      "G3",
+      "B3",
+      "E4"
+    ]
+  },
+  "owner": {
+    "score": [
+      "Hinci"
+    ],
+    "arrangement": [
+      "Brandon Weaver"
+    ]
+  },
+  "source": {
+    "id": "pdmx",
+    "license": "CC0",
+    "page": "https://musescore.com/score/6184713"
+  }
+}

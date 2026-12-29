@@ -1,0 +1,35 @@
+{
+  "title": "Élégie",
+  "composer": "gabriel-faure",
+  "opus": "Op. 24",
+  "key": "E minor",
+  "demand": {
+    "level": 10.9,
+    "grade": 9.5,
+    "ceiling": 5.7
+  },
+  "tuning": {
+    "name": "Standard",
+    "strings": [
+      "E2",
+      "A2",
+      "D3",
+      "G3",
+      "B3",
+      "E4"
+    ]
+  },
+  "owner": {
+    "score": [
+      "Vojtšch Staník"
+    ],
+    "arrangement": [
+      "Brandon Weaver"
+    ]
+  },
+  "source": {
+    "id": "pdmx",
+    "license": "public domain",
+    "page": "https://musescore.com/score/2037381"
+  }
+}

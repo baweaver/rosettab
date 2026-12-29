@@ -1,0 +1,35 @@
+{
+  "title": "Moment musical in E-flat minor",
+  "composer": "sergei-rachmaninoff",
+  "opus": "Op. 16 No. 2",
+  "key": "G minor",
+  "demand": {
+    "level": 10.6,
+    "grade": 9.2,
+    "ceiling": 5.7
+  },
+  "tuning": {
+    "name": "Standard",
+    "strings": [
+      "E2",
+      "A2",
+      "D3",
+      "G3",
+      "B3",
+      "E4"
+    ]
+  },
+  "owner": {
+    "score": [
+      "Derek Benton"
+    ],
+    "arrangement": [
+      "Brandon Weaver"
+    ]
+  },
+  "source": {
+    "id": "pdmx",
+    "license": "CC0",
+    "page": "https://musescore.com/score/6309999"
+  }
+}

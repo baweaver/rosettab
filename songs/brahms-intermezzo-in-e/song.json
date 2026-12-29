@@ -1,0 +1,35 @@
+{
+  "title": "Intermezzo in E",
+  "composer": "johannes-brahms",
+  "opus": "Op. 116 No. 4",
+  "key": "E major",
+  "demand": {
+    "level": 9.4,
+    "grade": 8.2,
+    "ceiling": 5.4
+  },
+  "tuning": {
+    "name": "Standard",
+    "strings": [
+      "E2",
+      "A2",
+      "D3",
+      "G3",
+      "B3",
+      "E4"
+    ]
+  },
+  "owner": {
+    "score": [
+      "Amatzeing"
+    ],
+    "arrangement": [
+      "Brandon Weaver"
+    ]
+  },
+  "source": {
+    "id": "pdmx",
+    "license": "CC0",
+    "page": "https://musescore.com/score/4793044"
+  }
+}

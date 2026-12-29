@@ -1,0 +1,35 @@
+{
+  "title": "Polonaise in C-sharp minor",
+  "composer": "frederic-chopin",
+  "opus": "Op. 26 No. 1",
+  "key": "D minor",
+  "demand": {
+    "level": 10.5,
+    "grade": 9.1,
+    "ceiling": 5.7
+  },
+  "tuning": {
+    "name": "Drop D",
+    "strings": [
+      "D2",
+      "A2",
+      "D3",
+      "G3",
+      "B3",
+      "E4"
+    ]
+  },
+  "owner": {
+    "score": [
+      "Y.Murakami@TYO"
+    ],
+    "arrangement": [
+      "Brandon Weaver"
+    ]
+  },
+  "source": {
+    "id": "pdmx",
+    "license": "CC0",
+    "page": "https://musescore.com/score/3783671"
+  }
+}

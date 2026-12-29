@@ -1,0 +1,35 @@
+{
+  "title": "Prelude in E-flat minor",
+  "composer": "sergei-rachmaninoff",
+  "opus": "Op. 23 No. 9",
+  "key": "A minor",
+  "demand": {
+    "level": 10.4,
+    "grade": 9,
+    "ceiling": 5.6
+  },
+  "tuning": {
+    "name": "Standard",
+    "strings": [
+      "E2",
+      "A2",
+      "D3",
+      "G3",
+      "B3",
+      "E4"
+    ]
+  },
+  "owner": {
+    "score": [
+      "Joram Berger"
+    ],
+    "arrangement": [
+      "Brandon Weaver"
+    ]
+  },
+  "source": {
+    "id": "mutopia",
+    "license": "CC BY-SA 4.0",
+    "page": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=2052"
+  }
+}

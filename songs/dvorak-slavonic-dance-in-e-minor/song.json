@@ -1,0 +1,35 @@
+{
+  "title": "Slavonic Dance in E minor",
+  "composer": "antonin-dvorak",
+  "opus": "Op. 72 No. 2",
+  "key": "E minor",
+  "demand": {
+    "level": 10.6,
+    "grade": 9.2,
+    "ceiling": 5.7
+  },
+  "tuning": {
+    "name": "Standard",
+    "strings": [
+      "E2",
+      "A2",
+      "D3",
+      "G3",
+      "B3",
+      "E4"
+    ]
+  },
+  "owner": {
+    "score": [
+      "tunico_santos"
+    ],
+    "arrangement": [
+      "Brandon Weaver"
+    ]
+  },
+  "source": {
+    "id": "pdmx",
+    "license": "CC0",
+    "page": "https://musescore.com/score/6353836"
+  }
+}

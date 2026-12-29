@@ -1,0 +1,35 @@
+{
+  "title": "Nocturne in E-flat",
+  "composer": "frederic-chopin",
+  "opus": "Op. 9 No. 2",
+  "key": "D major",
+  "demand": {
+    "level": 9.6,
+    "grade": 8.4,
+    "ceiling": 5.4
+  },
+  "tuning": {
+    "name": "Drop D",
+    "strings": [
+      "D2",
+      "A2",
+      "D3",
+      "G3",
+      "B3",
+      "E4"
+    ]
+  },
+  "owner": {
+    "score": [
+      "Hyeon Kim"
+    ],
+    "arrangement": [
+      "Brandon Weaver"
+    ]
+  },
+  "source": {
+    "id": "pdmx",
+    "license": "CC0",
+    "page": "https://musescore.com/score/4338241"
+  }
+}

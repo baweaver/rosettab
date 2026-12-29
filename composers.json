@@ -381,6 +381,38 @@
       "died": 1901,
       "era": "Romantic",
       "region": "Italy"
+    },
+    {
+      "slug": "mikhail-glinka",
+      "name": "Mikhail Glinka",
+      "born": 1804,
+      "died": 1857,
+      "era": "Romantic",
+      "region": "Russia"
+    },
+    {
+      "slug": "gustav-mahler",
+      "name": "Gustav Mahler",
+      "born": 1860,
+      "died": 1911,
+      "era": "Romantic",
+      "region": "Austria"
+    },
+    {
+      "slug": "anton-rubinstein",
+      "name": "Anton Rubinstein",
+      "born": 1829,
+      "died": 1894,
+      "era": "Romantic",
+      "region": "Russia"
+    },
+    {
+      "slug": "richard-wagner",
+      "name": "Richard Wagner",
+      "born": 1813,
+      "died": 1883,
+      "era": "Romantic",
+      "region": "Germany"
     }
   ],
   "eras": [

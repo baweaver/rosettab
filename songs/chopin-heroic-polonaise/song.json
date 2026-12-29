@@ -1,0 +1,35 @@
+{
+  "title": "Heroic Polonaise",
+  "composer": "frederic-chopin",
+  "opus": "Op. 53",
+  "key": "D major",
+  "demand": {
+    "level": 11,
+    "grade": 9.5,
+    "ceiling": 5.8
+  },
+  "tuning": {
+    "name": "Standard",
+    "strings": [
+      "E2",
+      "A2",
+      "D3",
+      "G3",
+      "B3",
+      "E4"
+    ]
+  },
+  "owner": {
+    "score": [
+      "Hishaism"
+    ],
+    "arrangement": [
+      "Brandon Weaver"
+    ]
+  },
+  "source": {
+    "id": "pdmx",
+    "license": "CC0",
+    "page": "https://musescore.com/score/1800506"
+  }
+}

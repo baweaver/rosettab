@@ -1,0 +1,35 @@
+{
+  "title": "New World Symphony: Largo",
+  "composer": "antonin-dvorak",
+  "opus": "Op. 95",
+  "key": "E major",
+  "demand": {
+    "level": 11,
+    "grade": 9.5,
+    "ceiling": 5.8
+  },
+  "tuning": {
+    "name": "Standard",
+    "strings": [
+      "E2",
+      "A2",
+      "D3",
+      "G3",
+      "B3",
+      "E4"
+    ]
+  },
+  "owner": {
+    "score": [
+      "mike320"
+    ],
+    "arrangement": [
+      "Brandon Weaver"
+    ]
+  },
+  "source": {
+    "id": "pdmx",
+    "license": "public domain",
+    "page": "https://musescore.com/score/1509871"
+  }
+}

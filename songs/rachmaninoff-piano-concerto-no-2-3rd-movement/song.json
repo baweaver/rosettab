@@ -1,0 +1,35 @@
+{
+  "title": "Piano Concerto No. 2: 3rd movement",
+  "composer": "sergei-rachmaninoff",
+  "opus": "Op. 18",
+  "key": "D major",
+  "demand": {
+    "level": 11,
+    "grade": 9.5,
+    "ceiling": 5.8
+  },
+  "tuning": {
+    "name": "Drop D",
+    "strings": [
+      "D2",
+      "A2",
+      "D3",
+      "G3",
+      "B3",
+      "E4"
+    ]
+  },
+  "owner": {
+    "score": [
+      "Tirol"
+    ],
+    "arrangement": [
+      "Brandon Weaver"
+    ]
+  },
+  "source": {
+    "id": "tirol",
+    "license": "CC BY-NC-SA 2.1 JP",
+    "page": "https://tirolmusic.blogspot.com"
+  }
+}

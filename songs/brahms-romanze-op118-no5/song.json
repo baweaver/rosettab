@@ -1,0 +1,36 @@
+{
+  "title": "Romance",
+  "composer": "johannes-brahms",
+  "opus": "Op. 118 No. 5",
+  "key": "E minor",
+  "original": "Romanze",
+  "demand": {
+    "level": 10.9,
+    "grade": 9.4,
+    "ceiling": 5.7
+  },
+  "tuning": {
+    "name": "Drop D",
+    "strings": [
+      "D2",
+      "A2",
+      "D3",
+      "G3",
+      "B3",
+      "E4"
+    ]
+  },
+  "owner": {
+    "score": [
+      "Knute Snortum"
+    ],
+    "arrangement": [
+      "Brandon Weaver"
+    ]
+  },
+  "source": {
+    "id": "snortum",
+    "license": "CC BY-SA 4.0",
+    "page": "https://github.com/ksnortum/brahms-opus-118"
+  }
+}

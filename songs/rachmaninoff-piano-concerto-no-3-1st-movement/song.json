@@ -1,0 +1,35 @@
+{
+  "title": "Piano Concerto No. 3: 1st movement",
+  "composer": "sergei-rachmaninoff",
+  "opus": "Op. 30",
+  "key": "D minor",
+  "demand": {
+    "level": 11,
+    "grade": 9.5,
+    "ceiling": 5.8
+  },
+  "tuning": {
+    "name": "Drop D",
+    "strings": [
+      "D2",
+      "A2",
+      "D3",
+      "G3",
+      "B3",
+      "E4"
+    ]
+  },
+  "owner": {
+    "score": [
+      "hmscomp"
+    ],
+    "arrangement": [
+      "Brandon Weaver"
+    ]
+  },
+  "source": {
+    "id": "pdmx",
+    "license": "CC0",
+    "page": "https://musescore.com/score/1844011"
+  }
+}

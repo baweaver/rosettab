@@ -1,0 +1,39 @@
+{
+  "title": "Tale in D minor",
+  "composer": "nikolai-medtner",
+  "opus": "Op. 34 No. 4",
+  "key": "D minor",
+  "demand": {
+    "level": 11,
+    "grade": 9.5,
+    "ceiling": 5.8
+  },
+  "tuning": {
+    "name": "Standard",
+    "strings": [
+      "E2",
+      "A2",
+      "D3",
+      "G3",
+      "B3",
+      "E4"
+    ]
+  },
+  "owner": {
+    "score": [
+      "Johannes Hentschel",
+      "Yannis Rammos",
+      "Markus Neuwirth",
+      "Fabian C. Moss",
+      "Martin Rohrmeier"
+    ],
+    "arrangement": [
+      "Brandon Weaver"
+    ]
+  },
+  "source": {
+    "id": "dcml-medtner_tales",
+    "license": "CC BY-NC-SA 4.0",
+    "page": "https://github.com/DCMLab/medtner_tales/blob/main/MS3/op34n04.mscx"
+  }
+}

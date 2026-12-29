@@ -1,0 +1,35 @@
+{
+  "title": "Pomp and Circumstance March No. 1",
+  "composer": "edward-elgar",
+  "opus": "Op. 39 No. 1",
+  "key": "D major",
+  "demand": {
+    "level": 10.3,
+    "grade": 9,
+    "ceiling": 5.6
+  },
+  "tuning": {
+    "name": "Standard",
+    "strings": [
+      "E2",
+      "A2",
+      "D3",
+      "G3",
+      "B3",
+      "E4"
+    ]
+  },
+  "owner": {
+    "score": [
+      "hmscomp"
+    ],
+    "arrangement": [
+      "Brandon Weaver"
+    ]
+  },
+  "source": {
+    "id": "pdmx",
+    "license": "CC0",
+    "page": "https://musescore.com/score/151163"
+  }
+}

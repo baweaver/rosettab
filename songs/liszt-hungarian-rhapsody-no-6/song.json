@@ -1,0 +1,35 @@
+{
+  "title": "Hungarian Rhapsody No. 6",
+  "composer": "franz-liszt",
+  "opus": "S. 244 No. 6",
+  "key": "D minor",
+  "demand": {
+    "level": 11,
+    "grade": 9.5,
+    "ceiling": 5.8
+  },
+  "tuning": {
+    "name": "Drop D",
+    "strings": [
+      "D2",
+      "A2",
+      "D3",
+      "G3",
+      "B3",
+      "E4"
+    ]
+  },
+  "owner": {
+    "score": [
+      "venson72150"
+    ],
+    "arrangement": [
+      "Brandon Weaver"
+    ]
+  },
+  "source": {
+    "id": "pdmx",
+    "license": "CC0",
+    "page": "https://musescore.com/score/6095381"
+  }
+}

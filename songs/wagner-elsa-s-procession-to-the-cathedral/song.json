@@ -1,0 +1,35 @@
+{
+  "title": "Elsa’s Procession to the Cathedral",
+  "composer": "richard-wagner",
+  "opus": "Lohengrin",
+  "key": "D major",
+  "demand": {
+    "level": 10.6,
+    "grade": 9.2,
+    "ceiling": 5.7
+  },
+  "tuning": {
+    "name": "Standard",
+    "strings": [
+      "E2",
+      "A2",
+      "D3",
+      "G3",
+      "B3",
+      "E4"
+    ]
+  },
+  "owner": {
+    "score": [
+      "hmscomp"
+    ],
+    "arrangement": [
+      "Brandon Weaver"
+    ]
+  },
+  "source": {
+    "id": "pdmx",
+    "license": "CC0",
+    "page": "https://musescore.com/score/4682626"
+  }
+}

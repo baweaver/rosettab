@@ -1,0 +1,35 @@
+{
+  "title": "Romance",
+  "composer": "anton-rubinstein",
+  "opus": "Op. 44 No. 1",
+  "key": "D major",
+  "demand": {
+    "level": 9.4,
+    "grade": 8.2,
+    "ceiling": 5.4
+  },
+  "tuning": {
+    "name": "Drop D",
+    "strings": [
+      "D2",
+      "A2",
+      "D3",
+      "G3",
+      "B3",
+      "E4"
+    ]
+  },
+  "owner": {
+    "score": [
+      "tanfelice"
+    ],
+    "arrangement": [
+      "Brandon Weaver"
+    ]
+  },
+  "source": {
+    "id": "pdmx",
+    "license": "CC0",
+    "page": "https://musescore.com/score/5907763"
+  }
+}

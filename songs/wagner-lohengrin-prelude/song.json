@@ -1,0 +1,34 @@
+{
+  "title": "Lohengrin Prelude",
+  "composer": "richard-wagner",
+  "key": "A major",
+  "demand": {
+    "level": 10.9,
+    "grade": 9.5,
+    "ceiling": 5.7
+  },
+  "tuning": {
+    "name": "Drop D",
+    "strings": [
+      "D2",
+      "A2",
+      "D3",
+      "G3",
+      "B3",
+      "E4"
+    ]
+  },
+  "owner": {
+    "score": [
+      "R.R.Isenheim"
+    ],
+    "arrangement": [
+      "Brandon Weaver"
+    ]
+  },
+  "source": {
+    "id": "pdmx",
+    "license": "CC0",
+    "page": "https://musescore.com/score/5014249"
+  }
+}

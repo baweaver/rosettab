@@ -1,0 +1,34 @@
+{
+  "title": "The Pearl Fishers’ Duet",
+  "composer": "georges-bizet",
+  "key": "D major",
+  "demand": {
+    "level": 10,
+    "grade": 8.7,
+    "ceiling": 5.5
+  },
+  "tuning": {
+    "name": "Drop D",
+    "strings": [
+      "D2",
+      "A2",
+      "D3",
+      "G3",
+      "B3",
+      "E4"
+    ]
+  },
+  "owner": {
+    "score": [
+      "Wouter Van Burik"
+    ],
+    "arrangement": [
+      "Brandon Weaver"
+    ]
+  },
+  "source": {
+    "id": "pdmx",
+    "license": "CC0",
+    "page": "https://musescore.com/score/5983229"
+  }
+}

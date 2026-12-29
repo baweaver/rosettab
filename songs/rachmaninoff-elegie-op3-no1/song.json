@@ -1,0 +1,35 @@
+{
+  "title": "Élégie",
+  "composer": "sergei-rachmaninoff",
+  "opus": "Op. 3 No. 1",
+  "key": "E minor",
+  "demand": {
+    "level": 10,
+    "grade": 8.8,
+    "ceiling": 5.5
+  },
+  "tuning": {
+    "name": "Standard",
+    "strings": [
+      "E2",
+      "A2",
+      "D3",
+      "G3",
+      "B3",
+      "E4"
+    ]
+  },
+  "owner": {
+    "score": [
+      "Y.Murakami@TYO"
+    ],
+    "arrangement": [
+      "Brandon Weaver"
+    ]
+  },
+  "source": {
+    "id": "pdmx",
+    "license": "CC0",
+    "page": "https://musescore.com/score/5045949"
+  }
+}

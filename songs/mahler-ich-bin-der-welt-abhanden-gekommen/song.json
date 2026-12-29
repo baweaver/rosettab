@@ -1,0 +1,36 @@
+{
+  "title": "I Am Lost to the World",
+  "composer": "gustav-mahler",
+  "opus": "Rückert-Lieder",
+  "key": "D major",
+  "original": "Ich bin der Welt abhanden gekommen",
+  "demand": {
+    "level": 9.4,
+    "grade": 8.2,
+    "ceiling": 5.4
+  },
+  "tuning": {
+    "name": "Standard",
+    "strings": [
+      "E2",
+      "A2",
+      "D3",
+      "G3",
+      "B3",
+      "E4"
+    ]
+  },
+  "owner": {
+    "score": [
+      "Wolfgang Glas"
+    ],
+    "arrangement": [
+      "Brandon Weaver"
+    ]
+  },
+  "source": {
+    "id": "pdmx",
+    "license": "CC0",
+    "page": "https://musescore.com/score/5684898"
+  }
+}

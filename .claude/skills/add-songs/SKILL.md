@@ -19,7 +19,7 @@ There is no index to edit. A build makes it from the folders in `songs/`.
 3. Write `song.json`. The README has an example. `owner` names who made the score and who made the tab, and is never left out: take the name from the score's own page. `tuning` lists the strings, and a Creative Commons score needs `source.page`.
 4. Add the composer to `composers.json` if they are new, and the source to `sources.json`.
 
-Aim for Grade 8 or easier. `import` leaves harder versions out.
+A hard piece is welcome. The site shows its grade, and visitors can filter by it.
 
 ## Everything from a Mertz library
 

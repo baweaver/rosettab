@@ -1,0 +1,35 @@
+{
+  "title": "Symphony No. 5: Waltz",
+  "composer": "pyotr-ilyich-tchaikovsky",
+  "opus": "Op. 64",
+  "key": "A major",
+  "demand": {
+    "level": 10.9,
+    "grade": 9.4,
+    "ceiling": 5.7
+  },
+  "tuning": {
+    "name": "Standard",
+    "strings": [
+      "E2",
+      "A2",
+      "D3",
+      "G3",
+      "B3",
+      "E4"
+    ]
+  },
+  "owner": {
+    "score": [
+      "hmscomp"
+    ],
+    "arrangement": [
+      "Brandon Weaver"
+    ]
+  },
+  "source": {
+    "id": "pdmx",
+    "license": "CC0",
+    "page": "https://musescore.com/score/5623928"
+  }
+}

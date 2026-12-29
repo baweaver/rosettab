@@ -1,0 +1,39 @@
+{
+  "title": "Tale in C major",
+  "composer": "nikolai-medtner",
+  "opus": "Op. 35 No. 1",
+  "key": "B minor",
+  "demand": {
+    "level": 10.1,
+    "grade": 8.8,
+    "ceiling": 5.5
+  },
+  "tuning": {
+    "name": "Standard",
+    "strings": [
+      "E2",
+      "A2",
+      "D3",
+      "G3",
+      "B3",
+      "E4"
+    ]
+  },
+  "owner": {
+    "score": [
+      "Johannes Hentschel",
+      "Yannis Rammos",
+      "Markus Neuwirth",
+      "Fabian C. Moss",
+      "Martin Rohrmeier"
+    ],
+    "arrangement": [
+      "Brandon Weaver"
+    ]
+  },
+  "source": {
+    "id": "dcml-medtner_tales",
+    "license": "CC BY-NC-SA 4.0",
+    "page": "https://github.com/DCMLab/medtner_tales/blob/main/MS3/op35n01.mscx"
+  }
+}

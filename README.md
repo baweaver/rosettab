@@ -55,7 +55,7 @@ There is no list to update. Every build reads the folders and makes the index, t
 
 A build stops if a song has a license that doesn't allow a public page, if nobody is named as its owner, or if the tuning isn't the one of the tab.
 
-To bring in everything that Mertz arranged at once, give the folder of a Mertz library. Free songs that are at most Grade 8 go to `songs/`, and the rest that only you may have go to `private/`:
+To bring in everything that Mertz arranged at once, give the folder of a Mertz library. Free songs go to `songs/`, and the rest that only you may have go to `private/`:
 
 ```bash
 npm run import -- path/to/library
