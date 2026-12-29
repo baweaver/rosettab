@@ -1,10 +1,14 @@
 import { copyFileSync, existsSync, mkdirSync, readFileSync, statSync, writeFileSync } from 'node:fs';
+import { createHash } from 'node:crypto';
 import { dirname, join, resolve, sep } from 'node:path';
 import type { Plugin, ResolvedConfig } from 'vite';
 import type { LibraryIndex, Piece } from '../src/library/types.ts';
 import { creditLines, fullTitle } from '../src/library/credits.ts';
 import { filesOf, problems, readJson, readLibrary, SONGS, type Sources, type Withdrawal } from './catalog.ts';
 import { creditMidi, creditMusicXml } from './files.ts';
+
+// How much of the hash goes into a name.
+const NAME = 10;
 
 // Songs that only you may have. Only the development server looks here.
 export const ownFolder = () => process.env.ROSETTAB_PRIVATE || 'private';
@@ -73,8 +77,17 @@ const pageHtml = (home: string, page: Page) =>
 
 const library = (): Plugin => {
   let config: ResolvedConfig;
+  let index: LibraryIndex;
+  let build = '';
   return {
     name: 'rosettab-library',
+    // The code of a build knows the name of its own index.
+    config(_, { command }) {
+      if (command !== 'build') return undefined;
+      index = publicLibrary();
+      build = createHash('sha256').update(JSON.stringify(index)).digest('hex').slice(0, NAME);
+      return { define: { 'import.meta.env.VITE_BUILD': JSON.stringify(build) } };
+    },
     configResolved(resolved) {
       config = resolved;
     },
@@ -103,9 +116,9 @@ const library = (): Plugin => {
     closeBundle() {
       if (config.command !== 'build' || process.env.VITEST) return;
       const out = resolve(config.root, config.build.outDir);
-      const index = publicLibrary();
       index.pieces.forEach((piece) => filesOf(piece).forEach((file) => publish(piece, composerIn(index)(piece), file, out)));
-      writeFileSync(join(out, SONGS, 'index.json'), JSON.stringify(index));
+      // The plain name is for other programs.
+      ['index.json', `index.${build}.json`].forEach((name) => writeFileSync(join(out, SONGS, name), JSON.stringify(index)));
 
       const home = readFileSync(join(out, 'index.html'), 'utf8');
       pagesOf(index).forEach((page) => {

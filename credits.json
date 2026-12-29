@@ -1211,14 +1211,6 @@
       "Matt Corks"
     ]
   },
-  "christmas-carol-of-the-bells": {
-    "source": "pdmx",
-    "license": "CC0"
-  },
-  "christmas-coventry-carol": {
-    "source": "pdmx",
-    "license": "CC0"
-  },
   "christmas-die-koenige-op8-no3": {
     "source": "openscore",
     "license": "CC0",
@@ -1247,11 +1239,6 @@
     "source": "pdmx",
     "license": "CC0",
     "page": "https://musescore.com/score/5887140"
-  },
-  "christmas-in-the-bleak-midwinter": {
-    "source": "pdmx",
-    "license": "CC0",
-    "page": "https://musescore.com/score/5870400"
   },
   "christmas-it-came-upon-the-midnight-clear": {
     "source": "mutopia",
@@ -2421,14 +2408,6 @@
       "Martin Rohrmeier"
     ]
   },
-  "grieg-morning-mood-op46-no1": {
-    "source": "pdmx",
-    "license": "CC0"
-  },
-  "grieg-mountain-king-op46-no4": {
-    "source": "pdmx",
-    "license": "CC0"
-  },
   "grieg-national-song-op12-no8": {
     "source": "dcml-grieg_lyric_pieces",
     "license": "CC BY-NC-SA 4.0",
@@ -2517,10 +2496,6 @@
     "source": "pdmx",
     "license": "CC0",
     "page": "https://musescore.com/score/5759356"
-  },
-  "grieg-piano-concerto-op16-2": {
-    "source": "pdmx",
-    "license": "CC0"
   },
   "grieg-puck-op71-no3": {
     "source": "dcml-grieg_lyric_pieces",

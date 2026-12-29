@@ -1,6 +1,11 @@
+import { refresh } from './refresh';
 import { LibraryComposer, LibraryIndex, Piece, TabData } from './types';
 
 const ROOT = `${import.meta.env.BASE_URL}songs`;
+
+// Each build has an index with a name of its own, so that a page never gets the one of another build.
+const BUILD: string = import.meta.env.VITE_BUILD || '';
+const INDEX = BUILD ? `index.${BUILD}.json` : 'index.json';
 
 let index: Promise<LibraryIndex> | null = null;
 const tabs = new Map<string, Promise<TabData>>();
@@ -13,8 +18,9 @@ const getJson = async <T>(path: string): Promise<T> => {
 
 export const loadIndex = (): Promise<LibraryIndex> => {
   if (!index) {
-    index = getJson<LibraryIndex>('index.json').catch((error) => {
+    index = getJson<LibraryIndex>(INDEX).catch((error) => {
       index = null;
+      if (BUILD) refresh();
       throw error;
     });
   }
@@ -25,7 +31,7 @@ export const loadTab = (path: string): Promise<TabData> => {
   const known = tabs.get(path);
   if (known) return known;
 
-  const loading = getJson<TabData>(path);
+  const loading = getJson<TabData>(BUILD ? `${path}?v=${BUILD}` : path);
   tabs.set(path, loading);
   loading.catch(() => tabs.delete(path));
   return loading;

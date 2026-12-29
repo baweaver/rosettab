@@ -6,6 +6,19 @@
     <meta name="description" content="Free guitar tabs of public domain music that play, slow down and loop, with the license of each." />
     <link rel="icon" href="/favicon.ico" />
     <link rel="apple-touch-icon" href="/logo192.png" />
+    <script>
+      // If a newer build has replaced this page's files, load the page again, once. See src/library/refresh.ts.
+      addEventListener(
+        'error',
+        ({ target }) => {
+          const url = new URL(location.href);
+          if (!['SCRIPT', 'LINK'].includes(target.tagName) || url.searchParams.has('fresh')) return;
+          url.searchParams.set('fresh', Date.now());
+          location.replace(url);
+        },
+        true
+      );
+    </script>
     <title>Rosettab: free guitar tabs</title>
   </head>
   <body>
