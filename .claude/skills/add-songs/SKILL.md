@@ -16,6 +16,7 @@ There is no index to edit. A build makes it from the folders in `songs/`.
 
 1. Arrange it with [Mertz](https://github.com/baweaver/mertz): `mertz score.mid -o main.json`. To offer downloads, also write `main.mid` and `main.musicxml`. A `.musicxml` has to be zipped as `.mxl` first.
 2. Make `songs/<composer>-<title>-<opus>/` and put the files there. Easier or fuller versions are called `easy.json` and `full.json`.
+   Leave the `mertz` line in each tab as it is. It says which version made it, and the page shows it.
 3. Write `song.json`. The README has an example. `owner` names who made the score and who made the tab, and is never left out: take the name from the score's own page. A German piece keeps its German `title` and has its English name in `translation`. `tuning` lists the strings, and a Creative Commons score needs `source.page`.
 4. Add the composer to `composers.json` if they are new, and the source to `sources.json`.
 

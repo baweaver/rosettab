@@ -1,5 +1,5 @@
 import type { Measure, Note, Piece, Step, TabData } from './types.ts';
-import { creditLines, fullTitle } from './credits.ts';
+import { creditLines, fullTitle, madeWith } from './credits.ts';
 import { slursOf } from './slurs.ts';
 import { temposOf } from './tempos.ts';
 import { noteName, tuningOf } from './tuning.ts';
@@ -126,6 +126,7 @@ export const textTab = (tab: TabData, piece: Piece, composer: string, version = 
     '',
     '-'.repeat(40),
     ...creditLines(piece, composer),
+    madeWith(tab.mertz),
     '',
   ].join('\n');
 };

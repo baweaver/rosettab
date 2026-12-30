@@ -76,7 +76,7 @@ const versionOf = (tab: TabData, id: string, data: string, files: Version['files
   const found = tab.insights?.techniques || [];
   found.forEach((one) => (names[one.id] = one.name));
   return {
-    id, label: labelOf(id), difficulty: tab.difficulty, grade: tab.grade, data, files,
+    id, label: labelOf(id), difficulty: tab.difficulty, grade: tab.grade, mertz: tab.mertz, data, files,
     techniques: Object.fromEntries(found.map((one) => [one.id, one.share])),
   };
 };

@@ -16,6 +16,13 @@ const licensed = (name: string) => {
 
 export const fullTitle = (piece: Piece) => (piece.opus ? `${piece.title}, ${piece.opus}` : piece.title);
 
+// Which Mertz made a tab, so that an old one can be told from a new one. Older tabs don’t say.
+export const madeWith = (version?: string) => {
+  if (!version) return undefined;
+  const number = version.replace(/\.pre$/, '');
+  return version === number ? `Made with Mertz ${number}.` : `Made with a test version of Mertz ${number}.`;
+};
+
 // Who made what in a tab, and under which license: the title, the author, the source, the license and
 // what was changed, as Creative Commons asks. It goes into every file that leaves the site.
 export const creditLines = (piece: Piece, composer: string): string[] => {

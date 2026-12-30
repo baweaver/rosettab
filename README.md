@@ -49,6 +49,7 @@ Each song has a folder in [songs](songs). To add one, make a folder with two fil
 
 - `title` is in the language of the piece. If that is German, `translation` has its English name. The site shows both, and a search finds either.
 - `tuning` has the strings from the lowest to the highest, and a `capo` if there is one.
+- Which version of Mertz made a tab is in the tab itself, as `mertz`. The page shows it, so nothing about it goes into `song.json`.
 - `owner` names who made the score and who made the tab. With CC0 and the public domain, that is who gave it away.
 - `written_for_guitar` is `true` for music that a composer wrote for guitar, so that the credit doesn't call it an arrangement.
 - `source` is where the score came from. Its `license` is the one of the score, and the one of the tab follows from it.

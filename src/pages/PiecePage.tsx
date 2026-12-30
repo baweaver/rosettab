@@ -1,6 +1,6 @@
 import React, { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import { Link, useParams, useSearchParams } from 'react-router-dom';
-import { creditLines, MERTZ, people } from '../library/credits';
+import { creditLines, madeWith, MERTZ, people } from '../library/credits';
 import { composerOf, duration, fileUrl, gradeName, loadIndex, loadTab, reasonFor, strainName, USES } from '../library/library';
 import { textTab } from '../library/text';
 import { Player, secondsAt } from '../library/player';
@@ -188,7 +188,7 @@ const PiecePage: React.FC = () => {
 
   const composer = composerOf(library, piece);
   const shows: Shows = settings;
-  const credit = creditLines(piece, composer?.name || '');
+  const credit = [...creditLines(piece, composer?.name || ''), madeWith(tab?.mertz)].filter((line) => line !== undefined);
 
   const text = () => (tab ? textTab(tab, piece, composer?.name || '', version.label) : '');
 
@@ -441,7 +441,7 @@ const PiecePage: React.FC = () => {
                   <a href={MERTZ} className="underline">
                     Mertz
                   </a>
-                  . This tab is <License name={piece.source.arrangement} />. {USES[piece.use].about}
+                  . This tab is <License name={piece.source.arrangement} />. {USES[piece.use].about} {madeWith(tab?.mertz)}
                 </p>
                 <p className="mt-1">
                   From the score by {people(piece.source.owner)} (

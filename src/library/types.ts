@@ -8,6 +8,8 @@ export interface Version {
   label: string;
   difficulty: number;
   grade: number;
+  // The version of Mertz that made it.
+  mertz?: string;
   data: string;
   // Technique => the share of the measures that need it.
   techniques?: { [id: string]: number };
@@ -152,6 +154,8 @@ export interface Shape {
 }
 
 export interface TabData {
+  // The version of Mertz that made it, such as 0.5.0. One with .pre was on its way to that version.
+  mertz?: string;
   // What a player shapes it by, worked out by mertz.
   shape?: Shape;
   effort?: Effort;

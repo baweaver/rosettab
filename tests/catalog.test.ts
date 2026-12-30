@@ -3,7 +3,7 @@ import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { filesOf, problems, readJson, readLibrary, type SongFacts, type Sources, type Withdrawal } from '../scripts/catalog.ts';
 import { creditMidi, creditMusicXml, unzip, zip } from '../scripts/files.ts';
-import { creditLines } from '../src/library/credits.ts';
+import { creditLines, madeWith } from '../src/library/credits.ts';
 import { needsCredit } from '../src/library/licenses.ts';
 import { textTab, lengthName } from '../src/library/text.ts';
 import { tab } from './study.ts';
@@ -119,4 +119,10 @@ test('writes a tab as text', () => {
 
 test('names lengths', () => {
   expect([4, 1.5, 1, 0.5, 1 / 3, 0.25, 0.4321].map(lengthName)).toEqual(['W', 'Q.', 'Q', 'E', 'E3', 'S', '']);
+});
+
+test('says which version of Mertz made a tab, if the tab does', () => {
+  expect(madeWith('0.5.0')).toBe('Made with Mertz 0.5.0.');
+  expect(madeWith('0.4.0.pre')).toBe('Made with a test version of Mertz 0.4.0.');
+  expect(madeWith()).toBeUndefined();
 });
