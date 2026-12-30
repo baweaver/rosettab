@@ -1,0 +1,31 @@
+{
+  "title": "Je suis Lindor",
+  "composer": "felix-horetzky",
+  "opus": "60 National Airs, No. 50",
+  "key": "A major",
+  "tuning": {
+    "name": "Standard",
+    "strings": [
+      "E2",
+      "A2",
+      "D3",
+      "G3",
+      "B3",
+      "E4"
+    ]
+  },
+  "written_for_guitar": true,
+  "owner": {
+    "score": [
+      "Stan Sanderson"
+    ],
+    "arrangement": [
+      "Brandon Weaver"
+    ]
+  },
+  "source": {
+    "id": "mutopia",
+    "license": "public domain",
+    "page": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1147"
+  }
+}

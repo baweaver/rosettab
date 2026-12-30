@@ -12,6 +12,7 @@ export interface Tuning {
 const KNOWN: Record<string, string> = {
   'E2 A2 D3 G3 B3 E4': 'Standard',
   'D2 A2 D3 G3 B3 E4': 'Drop D',
+  'D2 G2 D3 G3 B3 D4': 'Open G',
 };
 
 export const noteName = (pitch: number) => NAMES[pitch % 12];

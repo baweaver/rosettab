@@ -429,6 +429,130 @@
       "died": 1833,
       "era": "Romantic",
       "region": "Poland"
+    },
+    {
+      "slug": "dionisio-aguado",
+      "name": "Dionisio Aguado",
+      "born": 1784,
+      "died": 1849,
+      "era": "Romantic",
+      "region": "Spain"
+    },
+    {
+      "slug": "ludwig-van-beethoven",
+      "name": "Ludwig van Beethoven",
+      "born": 1770,
+      "died": 1827,
+      "era": "Romantic",
+      "region": "Germany"
+    },
+    {
+      "slug": "matteo-carcassi",
+      "name": "Matteo Carcassi",
+      "born": 1792,
+      "died": 1853,
+      "era": "Romantic",
+      "region": "Italy"
+    },
+    {
+      "slug": "ferdinando-carulli",
+      "name": "Ferdinando Carulli",
+      "born": 1770,
+      "died": 1841,
+      "era": "Romantic",
+      "region": "Italy"
+    },
+    {
+      "slug": "napoleon-coste",
+      "name": "Napoléon Coste",
+      "born": 1805,
+      "died": 1883,
+      "era": "Romantic",
+      "region": "France"
+    },
+    {
+      "slug": "vincenzo-galilei",
+      "name": "Vincenzo Galilei",
+      "born": 1520,
+      "died": 1591,
+      "era": "Before 1800",
+      "region": "Italy"
+    },
+    {
+      "slug": "mauro-giuliani",
+      "name": "Mauro Giuliani",
+      "born": 1781,
+      "died": 1829,
+      "era": "Romantic",
+      "region": "Italy"
+    },
+    {
+      "slug": "felix-horetzky",
+      "name": "Felix Horetzky",
+      "born": 1796,
+      "died": 1870,
+      "era": "Romantic",
+      "region": "Poland"
+    },
+    {
+      "slug": "d-joly",
+      "name": "D. Joly",
+      "era": "Romantic",
+      "region": "France"
+    },
+    {
+      "slug": "frantisek-max-knize",
+      "name": "František Max Kníže",
+      "born": 1784,
+      "died": 1840,
+      "era": "Romantic",
+      "region": "Czech Republic"
+    },
+    {
+      "slug": "joseph-kuffner",
+      "name": "Joseph Küffner",
+      "born": 1776,
+      "died": 1856,
+      "era": "Romantic",
+      "region": "Germany"
+    },
+    {
+      "slug": "wenzel-matiegka",
+      "name": "Wenzel Matiegka",
+      "born": 1773,
+      "died": 1830,
+      "era": "Romantic",
+      "region": "Czech Republic"
+    },
+    {
+      "slug": "gaspar-sanz",
+      "name": "Gaspar Sanz",
+      "born": 1640,
+      "died": 1710,
+      "era": "Before 1800",
+      "region": "Spain"
+    },
+    {
+      "slug": "fernando-sor",
+      "name": "Fernando Sor",
+      "born": 1778,
+      "died": 1839,
+      "era": "Romantic",
+      "region": "Spain"
+    },
+    {
+      "slug": "b-vidal",
+      "name": "B. Vidal",
+      "era": "Before 1800",
+      "region": "France"
+    },
+    {
+      "slug": "henry-worrall",
+      "name": "Henry Worrall",
+      "born": 1825,
+      "died": 1902,
+      "era": "Romantic",
+      "region": "United States"
     }
   ],
   "eras": [

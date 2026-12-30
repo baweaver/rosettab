@@ -1,0 +1,32 @@
+{
+  "title": "Petite pièce No. 4",
+  "composer": "dionisio-aguado",
+  "opus": "Op. 3 No. 4",
+  "key": "E minor",
+  "note": "Repeats are played once, with the second ending.",
+  "tuning": {
+    "name": "Standard",
+    "strings": [
+      "E2",
+      "A2",
+      "D3",
+      "G3",
+      "B3",
+      "E4"
+    ]
+  },
+  "written_for_guitar": true,
+  "owner": {
+    "score": [
+      "Glen Larsen"
+    ],
+    "arrangement": [
+      "Brandon Weaver"
+    ]
+  },
+  "source": {
+    "id": "mutopia",
+    "license": "CC BY-SA 4.0",
+    "page": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=2043"
+  }
+}

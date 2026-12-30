@@ -1,0 +1,31 @@
+{
+  "title": "Waltz (Guitar School No. 6)",
+  "composer": "ferdinando-carulli",
+  "opus": "Op. 241 No. 4",
+  "key": "E minor",
+  "tuning": {
+    "name": "Standard",
+    "strings": [
+      "E2",
+      "A2",
+      "D3",
+      "G3",
+      "B3",
+      "E4"
+    ]
+  },
+  "written_for_guitar": true,
+  "owner": {
+    "score": [
+      "Louie van Bommel"
+    ],
+    "arrangement": [
+      "Brandon Weaver"
+    ]
+  },
+  "source": {
+    "id": "mutopia",
+    "license": "CC BY 4.0",
+    "page": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1660"
+  }
+}

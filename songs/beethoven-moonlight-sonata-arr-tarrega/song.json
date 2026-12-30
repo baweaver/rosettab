@@ -1,0 +1,31 @@
+{
+  "title": "Moonlight Sonata: Adagio sostenuto (for guitar by Tárrega)",
+  "composer": "ludwig-van-beethoven",
+  "opus": "Op. 27 No. 2",
+  "key": "D minor",
+  "tuning": {
+    "name": "Drop D",
+    "strings": [
+      "D2",
+      "A2",
+      "D3",
+      "G3",
+      "B3",
+      "E4"
+    ]
+  },
+  "written_for_guitar": true,
+  "owner": {
+    "score": [
+      "Jeffrey Olson"
+    ],
+    "arrangement": [
+      "Brandon Weaver"
+    ]
+  },
+  "source": {
+    "id": "mutopia",
+    "license": "public domain",
+    "page": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=2074"
+  }
+}

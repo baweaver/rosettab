@@ -1,0 +1,30 @@
+{
+  "title": "Spanish Fandango",
+  "composer": "henry-worrall",
+  "key": "G major",
+  "tuning": {
+    "name": "Open G",
+    "strings": [
+      "D2",
+      "G2",
+      "D3",
+      "G3",
+      "B3",
+      "D4"
+    ]
+  },
+  "written_for_guitar": true,
+  "owner": {
+    "score": [
+      "David McNamara"
+    ],
+    "arrangement": [
+      "Brandon Weaver"
+    ]
+  },
+  "source": {
+    "id": "mutopia",
+    "license": "public domain",
+    "page": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=2036"
+  }
+}
