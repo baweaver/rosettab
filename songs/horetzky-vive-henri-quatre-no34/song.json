@@ -1,0 +1,32 @@
+{
+  "title": "Vive Henri Quatre",
+  "composer": "felix-horetzky",
+  "opus": "60 National Airs, No. 34",
+  "key": "G minor",
+  "note": "2 of its 179 notes are left out or in another octave.",
+  "tuning": {
+    "name": "Standard",
+    "strings": [
+      "E2",
+      "A2",
+      "D3",
+      "G3",
+      "B3",
+      "E4"
+    ]
+  },
+  "written_for_guitar": true,
+  "owner": {
+    "score": [
+      "Stan Sanderson"
+    ],
+    "arrangement": [
+      "Brandon Weaver"
+    ]
+  },
+  "source": {
+    "id": "mutopia",
+    "license": "public domain",
+    "page": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1124"
+  }
+}

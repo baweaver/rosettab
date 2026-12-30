@@ -35,8 +35,8 @@ const HomePage: React.FC = () => {
     <article className="max-w-3xl mx-auto text-gray-800 dark:text-gray-200 leading-relaxed">
       <h1 className="title-face text-3xl md:text-4xl mb-4 text-gray-900 dark:text-white">Free guitar tabs</h1>
       <p>
-        {library ? `There are ${free.length} pieces by ${composers} composers here` : 'The pieces here are'}, mostly songs and
-        piano music from the 1800s, arranged for one classical guitar. Every tab plays in the browser, slows down and loops.
+        {library ? `There are ${free.length} pieces by ${composers} composers here` : 'The pieces here are'}, from the first
+        guitar studies to songs and piano music of the 1800s, all of them for one classical guitar. Every tab plays in the browser, slows down and loops.
         You can print it, or take it with you as a text tab, MIDI or MusicXML.
       </p>
       <p className="mt-3">

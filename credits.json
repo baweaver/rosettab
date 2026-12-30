@@ -107,6 +107,15 @@
     ],
     "written_for_guitar": true
   },
+  "aguado-petite-piece-op3-no2": {
+    "source": "mutopia",
+    "license": "CC BY-SA 4.0",
+    "page": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=2042",
+    "owner": [
+      "Glen Larsen"
+    ],
+    "written_for_guitar": true
+  },
   "aguado-petite-piece-op3-no3": {
     "source": "mutopia",
     "license": "CC BY-SA 4.0",
@@ -138,6 +147,15 @@
     "source": "mutopia",
     "license": "CC BY-SA 4.0",
     "page": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=2054",
+    "owner": [
+      "Glen Larsen"
+    ],
+    "written_for_guitar": true
+  },
+  "aguado-petite-piece-op3-no7": {
+    "source": "mutopia",
+    "license": "CC BY-SA 4.0",
+    "page": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=2055",
     "owner": [
       "Glen Larsen"
     ],
@@ -1464,10 +1482,28 @@
     ],
     "written_for_guitar": true
   },
+  "carcassi-sonatina-op1-no1": {
+    "source": "mutopia",
+    "license": "CC BY-SA 4.0",
+    "page": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=2165",
+    "owner": [
+      "Glen Larsen"
+    ],
+    "written_for_guitar": true
+  },
   "carcassi-sonatina-op1-no2": {
     "source": "mutopia",
     "license": "CC BY-SA 4.0",
     "page": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=2169",
+    "owner": [
+      "Glen Larsen"
+    ],
+    "written_for_guitar": true
+  },
+  "carcassi-sonatina-op1-no3": {
+    "source": "mutopia",
+    "license": "CC BY-SA 4.0",
+    "page": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=2170",
     "owner": [
       "Glen Larsen"
     ],
@@ -1612,6 +1648,15 @@
     "source": "mutopia",
     "license": "CC BY-SA 3.0",
     "page": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1933",
+    "owner": [
+      "Glen Larsen"
+    ],
+    "written_for_guitar": true
+  },
+  "carcassi-study-op60-no24": {
+    "source": "mutopia",
+    "license": "CC BY-SA 3.0",
+    "page": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1934",
     "owner": [
       "Glen Larsen"
     ],
@@ -3143,6 +3188,24 @@
     ],
     "written_for_guitar": true
   },
+  "giuliani-sonate-brillante-op15-2": {
+    "source": "mutopia",
+    "license": "CC BY-SA 4.0",
+    "page": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=2105",
+    "owner": [
+      "Glen Larsen"
+    ],
+    "written_for_guitar": true
+  },
+  "giuliani-sonate-brillante-op15-3": {
+    "source": "mutopia",
+    "license": "CC BY-SA 4.0",
+    "page": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=2105",
+    "owner": [
+      "Glen Larsen"
+    ],
+    "written_for_guitar": true
+  },
   "giuliani-study-op1-no10": {
     "source": "mutopia",
     "license": "CC BY-SA 4.0",
@@ -3471,6 +3534,15 @@
     "source": "mutopia",
     "license": "CC BY-SA 4.0",
     "page": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=2008",
+    "owner": [
+      "Glen Larsen"
+    ],
+    "written_for_guitar": true
+  },
+  "giuliani-study-op59-no6": {
+    "source": "mutopia",
+    "license": "CC BY-SA 4.0",
+    "page": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=2013",
     "owner": [
       "Glen Larsen"
     ],
@@ -4978,6 +5050,15 @@
     "source": "mutopia",
     "license": "public domain",
     "page": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1099",
+    "owner": [
+      "Stan Sanderson"
+    ],
+    "written_for_guitar": true
+  },
+  "horetzky-vive-henri-quatre-no34": {
+    "source": "mutopia",
+    "license": "public domain",
+    "page": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1124",
     "owner": [
       "Stan Sanderson"
     ],
@@ -6563,6 +6644,33 @@
     ],
     "written_for_guitar": true
   },
+  "sor-grande-sonate-op22-1": {
+    "source": "mutopia",
+    "license": "CC BY-SA 4.0",
+    "page": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=2161",
+    "owner": [
+      "Glen Larsen"
+    ],
+    "written_for_guitar": true
+  },
+  "sor-grande-sonate-op22-2": {
+    "source": "mutopia",
+    "license": "CC BY-SA 4.0",
+    "page": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=2161",
+    "owner": [
+      "Glen Larsen"
+    ],
+    "written_for_guitar": true
+  },
+  "sor-grande-sonate-op22-3": {
+    "source": "mutopia",
+    "license": "CC BY-SA 4.0",
+    "page": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=2161",
+    "owner": [
+      "Glen Larsen"
+    ],
+    "written_for_guitar": true
+  },
   "sor-grande-sonate-op22-4": {
     "source": "mutopia",
     "license": "CC BY-SA 4.0",
@@ -6671,6 +6779,15 @@
     ],
     "written_for_guitar": true
   },
+  "sor-study-op35-no12": {
+    "source": "mutopia",
+    "license": "CC BY-SA 4.0",
+    "page": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1944",
+    "owner": [
+      "Glen Larsen"
+    ],
+    "written_for_guitar": true
+  },
   "sor-study-op35-no13": {
     "source": "mutopia",
     "license": "CC BY-SA 4.0",
@@ -6765,6 +6882,15 @@
     "source": "mutopia",
     "license": "CC BY-SA 3.0",
     "page": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1850",
+    "owner": [
+      "Glen Larsen"
+    ],
+    "written_for_guitar": true
+  },
+  "sor-study-op35-no23": {
+    "source": "mutopia",
+    "license": "CC BY-SA 4.0",
+    "page": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=2086",
     "owner": [
       "Glen Larsen"
     ],
