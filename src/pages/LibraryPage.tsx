@@ -223,7 +223,16 @@ const LibraryPage: React.FC = () => {
                       {piece.translation && <i> · {piece.translation}</i>} {piece.use !== 'any' && <UseBadge use={piece.use} />}
                     </span>
                   </span>
-                  <span className="hidden lg:block text-xs text-gray-500 dark:text-gray-400">{needs.join(' · ')}</span>
+                  <span className="hidden lg:block text-xs text-gray-500 dark:text-gray-400">
+                    {needs.map((name, at) => (
+                      <React.Fragment key={name}>
+                        <span className="whitespace-nowrap">
+                          {name}
+                          {at < needs.length - 1 && ' ·'}
+                        </span>{' '}
+                      </React.Fragment>
+                    ))}
+                  </span>
                   <span className={detail}>{levels.length > 1 && `${levels.length} versions`}</span>
                   <span className={detail}>{piece.key}</span>
                   <span className={`${detail} text-right tabular-nums`}>{duration(piece.seconds)}</span>
