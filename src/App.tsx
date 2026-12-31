@@ -5,6 +5,7 @@ import HomePage from './pages/HomePage';
 import LibraryPage from './pages/LibraryPage';
 import PiecePage from './pages/PiecePage';
 import CreditsPage from './pages/CreditsPage';
+import StatsPage from './pages/StatsPage';
 import ContactPage from './pages/ContactPage';
 
 const Top = () => {
@@ -23,6 +24,7 @@ const App = () => (
         <Route path="/" element={<HomePage />} />
         <Route path="/tabs" element={<LibraryPage />} />
         <Route path="/tabs/:id" element={<PiecePage />} />
+        <Route path="/stats" element={<StatsPage />} />
         <Route path="/credits" element={<CreditsPage />} />
         <Route path="/contact" element={<ContactPage />} />
         <Route path="*" element={<p className="py-16 text-center">There is no such page here.</p>} />

@@ -81,6 +81,8 @@ export interface LibraryIndex {
   eras: LibraryEra[];
   // What each technique is called.
   techniques?: { [id: string]: string };
+  // Pieces whose main version asks too much of a hand, where that was measured.
+  unready?: string[];
   pieces: Piece[];
 }
 

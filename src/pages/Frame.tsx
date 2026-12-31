@@ -6,6 +6,7 @@ import { loadIndex } from '../library/library';
 const PAGES = [
   ['/', 'Start'],
   ['/tabs', 'Tabs'],
+  ['/stats', 'Statistics'],
   ['/credits', 'Credits'],
   ['/contact', 'Contact'],
 ];

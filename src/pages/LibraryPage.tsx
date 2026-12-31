@@ -2,6 +2,9 @@ import React, { useEffect, useMemo, useState } from 'react';
 import { Link, useSearchParams } from 'react-router-dom';
 import { composerOf, duration, gradeName, loadIndex, plain, searchText, USES } from '../library/library';
 import { LibraryIndex, Piece } from '../library/types';
+import { byLetter, lastName, shortName } from '../library/composers';
+import { TEACHES } from '../library/stats';
+import Fold from './Fold';
 import UseBadge from './UseBadge';
 
 const GRADES = [
@@ -20,9 +23,6 @@ const chip = (on: boolean) =>
       : 'border-gray-300 dark:border-gray-600 text-gray-700 dark:text-gray-200 hover:border-teal-600'
   }`;
 
-// How much of a version has to need a technique before it teaches it.
-const TEACHES = 0.25;
-
 // The versions on a level that teach a technique, if those were asked for.
 const playable = (piece: Piece, id: string | null, technique: string | null) => {
   const wanted = GRADES.find((one) => one.id === id);
@@ -38,8 +38,6 @@ const playable = (piece: Piece, id: string | null, technique: string | null) => 
 const COLUMNS =
   'grid items-center gap-x-4 grid-cols-[minmax(0,1fr)_6rem] md:grid-cols-[minmax(0,1fr)_5.5rem_7rem_3rem_6rem] lg:grid-cols-[minmax(0,1fr)_17rem_5.5rem_7rem_3rem_6rem]';
 const detail = 'hidden md:block text-sm text-gray-500 dark:text-gray-400 whitespace-nowrap';
-
-const lastName = (name: string) => name.replace(/ Jr\.$/, '').split(' ').pop() || name;
 
 const LibraryPage: React.FC = () => {
   const [library, setLibrary] = useState<LibraryIndex | null>(null);
@@ -103,11 +101,11 @@ const LibraryPage: React.FC = () => {
     setParams(next, { replace: true });
   };
 
-  // Composers with a single piece are easier to find by searching.
-  const counts = library.composers
-    .map((one) => ({ ...one, count: library.pieces.filter((piece) => piece.composer === one.slug).length }))
-    .filter((one) => one.count > 1 || one.slug === composer)
-    .sort((one, other) => other.count - one.count);
+  // An era that was picked leaves only its own composers.
+  const people = library.composers
+    .filter((one) => !era || one.era === era || one.slug === composer)
+    .map((one) => ({ ...one, count: library.pieces.filter((piece) => piece.composer === one.slug).length }));
+  const chosen = library.composers.find((one) => one.slug === composer);
 
   return (
     <div>
@@ -160,11 +158,8 @@ const LibraryPage: React.FC = () => {
         </div>
       )}
       {techniques.length > 0 && (
-        <section className="mb-5 p-4 rounded-lg border border-gray-200 dark:border-gray-700 bg-white dark:bg-gray-800" aria-labelledby="work-on">
-          <h2 id="work-on" className="title-face text-xl text-gray-900 dark:text-white">
-            What do you want to work on?
-          </h2>
-          <p className="mt-1 mb-3 text-sm text-gray-600 dark:text-gray-300">
+        <Fold id="work-on" title="What do you want to work on?" chosen={technique ? library.techniques?.[technique] : undefined}>
+          <p className="mb-3 text-sm text-gray-600 dark:text-gray-300">
             Pick a technique to see the pieces that teach it, the easiest first. Each piece says how to practice it, under
             its tab.
           </p>
@@ -175,8 +170,28 @@ const LibraryPage: React.FC = () => {
               </button>
             ))}
           </div>
-        </section>
+        </Fold>
       )}
+      <Fold id="composers" title="Composers" chosen={chosen?.name}>
+        <div className="flex flex-wrap items-baseline gap-x-2 gap-y-2">
+          {byLetter(people).map(({ letter, composers }) => (
+            <React.Fragment key={letter}>
+              {composers.map((one, at) => (
+                <span key={one.slug} className="inline-flex items-baseline gap-2">
+                  {at === 0 && (
+                    <span className="title-face text-lg w-5 text-center text-gray-500 dark:text-gray-400" aria-hidden="true">
+                      {letter}
+                    </span>
+                  )}
+                  <button title={one.name} aria-pressed={composer === one.slug} onClick={() => change('composer', composer === one.slug ? null : one.slug)} className={chip(composer === one.slug)}>
+                    {shortName(one, people)} <span className="opacity-60">{one.count}</span>
+                  </button>
+                </span>
+              ))}
+            </React.Fragment>
+          ))}
+        </div>
+      </Fold>
       <div className="flex flex-wrap gap-2 mb-2">
         {GRADES.map((one) => (
           <button key={one.id} aria-pressed={grade === one.id} onClick={() => change('grade', grade === one.id ? null : one.id)} className={chip(grade === one.id)}>
@@ -184,7 +199,7 @@ const LibraryPage: React.FC = () => {
           </button>
         ))}
       </div>
-      <div className="flex flex-wrap gap-2 mb-2">
+      <div className="flex flex-wrap gap-2 mb-6">
         {(Object.keys(USES) as Piece['use'][])
           .map((id) => ({ id, count: library.pieces.filter((piece) => piece.use === id).length }))
           .filter((one) => one.count > 0)
@@ -193,13 +208,6 @@ const LibraryPage: React.FC = () => {
               {USES[id].label} <span className="opacity-60">{count}</span>
             </button>
           ))}
-      </div>
-      <div className="flex flex-wrap gap-2 mb-6">
-        {counts.map((one) => (
-          <button key={one.slug} aria-pressed={composer === one.slug} onClick={() => change('composer', composer === one.slug ? null : one.slug)} className={chip(composer === one.slug)}>
-            {counts.some((other) => other !== one && lastName(other.name) === lastName(one.name)) ? one.name : lastName(one.name)} <span className="opacity-60">{one.count}</span>
-          </button>
-        ))}
       </div>
 
       {found.length === 0 ? (
