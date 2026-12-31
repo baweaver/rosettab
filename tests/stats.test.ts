@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { byLetter, lastName, shortName } from '../src/library/composers';
+import { byLastName, lastName, shortName } from '../src/library/composers';
 import { statsOf } from '../src/library/stats';
 import type { LibraryIndex, Piece } from '../src/library/types';
 
@@ -31,12 +31,9 @@ describe('composers', () => {
     expect(['Johann Strauss I', 'John Henry Hopkins Jr.', 'Zed'].map(lastName)).toEqual(['Strauss', 'Hopkins', 'Zed']);
   });
 
-  it('are under letters without accents, and only if they have a piece', () => {
-    const letters = byLetter(people.map((one) => ({ ...one, count: one.slug === 'nobody' ? 0 : 1 })));
-    expect(letters.map((one) => [one.letter, one.composers.map((other) => other.slug)])).toEqual([
-      ['A', ['albeniz']],
-      ['S', ['clara', 'robert', 'strauss']],
-    ]);
+  it('are in the order of those, accents or not, and only if they have a piece', () => {
+    const sorted = byLastName(people.map((one) => ({ ...one, count: one.slug === 'nobody' ? 0 : 1 })));
+    expect(sorted.map((one) => one.slug)).toEqual(['albeniz', 'clara', 'robert', 'strauss']);
   });
 
   it('have both names where two share the last one', () => {

@@ -2,7 +2,7 @@ import React, { useEffect, useMemo, useState } from 'react';
 import { Link, useSearchParams } from 'react-router-dom';
 import { composerOf, duration, gradeName, loadIndex, plain, searchText, USES } from '../library/library';
 import { LibraryIndex, Piece } from '../library/types';
-import { byLetter, lastName, shortName } from '../library/composers';
+import { byLastName, lastName, shortName } from '../library/composers';
 import { TEACHES } from '../library/stats';
 import Fold from './Fold';
 import UseBadge from './UseBadge';
@@ -173,22 +173,11 @@ const LibraryPage: React.FC = () => {
         </Fold>
       )}
       <Fold id="composers" title="Composers" chosen={chosen?.name}>
-        <div className="flex flex-wrap items-baseline gap-x-2 gap-y-2">
-          {byLetter(people).map(({ letter, composers }) => (
-            <React.Fragment key={letter}>
-              {composers.map((one, at) => (
-                <span key={one.slug} className="inline-flex items-baseline gap-2">
-                  {at === 0 && (
-                    <span className="title-face text-lg w-5 text-center text-gray-500 dark:text-gray-400" aria-hidden="true">
-                      {letter}
-                    </span>
-                  )}
-                  <button title={one.name} aria-pressed={composer === one.slug} onClick={() => change('composer', composer === one.slug ? null : one.slug)} className={chip(composer === one.slug)}>
-                    {shortName(one, people)} <span className="opacity-60">{one.count}</span>
-                  </button>
-                </span>
-              ))}
-            </React.Fragment>
+        <div className="flex flex-wrap gap-2">
+          {byLastName(people).map((one) => (
+            <button key={one.slug} title={one.name} aria-pressed={composer === one.slug} onClick={() => change('composer', composer === one.slug ? null : one.slug)} className={chip(composer === one.slug)}>
+              {shortName(one, people)} <span className="opacity-60">{one.count}</span>
+            </button>
           ))}
         </div>
       </Fold>
