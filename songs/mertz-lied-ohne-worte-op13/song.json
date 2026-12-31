@@ -3,8 +3,8 @@
   "composer": "johann-kaspar-mertz",
   "opus": "Op. 13, Book 11",
   "key": "A major",
-  "translation": "Song without Words",
   "note": "Typed from the first edition, which has no metronome mark, so the tempo is our choice. Measures 19, 23 and 35 were hard to read.",
+  "translation": "Song without Words",
   "tuning": {
     "name": "Standard",
     "strings": [

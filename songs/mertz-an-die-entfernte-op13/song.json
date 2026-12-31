@@ -3,8 +3,8 @@
   "composer": "johann-kaspar-mertz",
   "opus": "Op. 13, Book 3",
   "key": "C major",
-  "translation": "To the Distant Beloved",
   "note": "Typed from the first edition, which has no metronome mark, so the tempo is our choice.",
+  "translation": "To the Distant Beloved",
   "tuning": {
     "name": "Standard",
     "strings": [

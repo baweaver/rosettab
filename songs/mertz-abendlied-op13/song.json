@@ -3,8 +3,8 @@
   "composer": "johann-kaspar-mertz",
   "opus": "Op. 13, Book 2",
   "key": "A major",
-  "translation": "Evening Song",
   "note": "Typed from the first edition, which has no metronome mark, so the tempo is our choice. Measure 36 was hard to read.",
+  "translation": "Evening Song",
   "tuning": {
     "name": "Standard",
     "strings": [

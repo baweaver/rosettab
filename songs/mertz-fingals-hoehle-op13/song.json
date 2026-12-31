@@ -3,8 +3,8 @@
   "composer": "johann-kaspar-mertz",
   "opus": "Op. 13, Book 5",
   "key": "E minor",
-  "translation": "Fingal’s Cave",
   "note": "Typed from the first edition, which has no metronome mark, so the tempo is our choice. Measure 48 was hard to read.",
+  "translation": "Fingal’s Cave",
   "tuning": {
     "name": "Standard",
     "strings": [

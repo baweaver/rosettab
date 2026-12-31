@@ -3,8 +3,8 @@
   "composer": "johann-kaspar-mertz",
   "opus": "Op. 13, Book 10",
   "key": "F major",
-  "translation": "Longing",
   "note": "Typed from the first edition, which has no metronome mark, so the tempo is our choice.",
+  "translation": "Longing",
   "tuning": {
     "name": "Standard",
     "strings": [

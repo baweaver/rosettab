@@ -3,8 +3,8 @@
   "composer": "johann-kaspar-mertz",
   "opus": "Op. 13, Book 10",
   "key": "E minor",
-  "translation": "Romance (Book 10)",
   "note": "Typed from the first edition, which has no metronome mark, so the tempo is our choice.",
+  "translation": "Romance (Book 10)",
   "tuning": {
     "name": "Standard",
     "strings": [
