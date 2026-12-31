@@ -57,6 +57,7 @@ const pagesOf = (index: LibraryIndex): Page[] => {
   const composer = composerIn(index);
   return [
     { path: 'tabs', title: 'Guitar tabs', about: `${index.pieces.length} free guitar tabs that play, slow down and loop.` },
+    { path: 'stats', title: 'Statistics', about: 'How many pieces there are by grade, technique, composer and key.' },
     { path: 'credits', title: 'Credits', about: 'Who made the scores behind these tabs, and the license of each.' },
     { path: 'contact', title: 'Contact and removal requests', about: 'How to have any or all of the tabs made from your work removed.' },
     ...index.pieces.map((piece) => ({
