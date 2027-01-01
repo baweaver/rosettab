@@ -1,0 +1,35 @@
+{
+  "title": "Lute Suite in E major: Gigue",
+  "composer": "johann-sebastian-bach",
+  "opus": "BWV 1006a",
+  "key": "E major",
+  "demand": {
+    "level": 8.4,
+    "grade": 7.5,
+    "ceiling": 5.2
+  },
+  "tuning": {
+    "name": "Standard",
+    "strings": [
+      "E2",
+      "A2",
+      "D3",
+      "G3",
+      "B3",
+      "E4"
+    ]
+  },
+  "owner": {
+    "score": [
+      "Hajo Dezelski"
+    ],
+    "arrangement": [
+      "Brandon Weaver"
+    ]
+  },
+  "source": {
+    "id": "mutopia",
+    "license": "CC BY-SA 3.0",
+    "page": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1484"
+  }
+}

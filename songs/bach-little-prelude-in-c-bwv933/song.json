@@ -1,0 +1,35 @@
+{
+  "title": "Little Prelude in C major",
+  "composer": "johann-sebastian-bach",
+  "opus": "BWV 933",
+  "key": "C major",
+  "demand": {
+    "level": 8,
+    "grade": 7.1,
+    "ceiling": 5.1
+  },
+  "tuning": {
+    "name": "Standard",
+    "strings": [
+      "E2",
+      "A2",
+      "D3",
+      "G3",
+      "B3",
+      "E4"
+    ]
+  },
+  "owner": {
+    "score": [
+      "Hajo Dezelski"
+    ],
+    "arrangement": [
+      "Brandon Weaver"
+    ]
+  },
+  "source": {
+    "id": "mutopia",
+    "license": "CC BY-SA 3.0",
+    "page": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1537"
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "title": "Three Distinguished Waltzes: His Legs",
+  "composer": "erik-satie",
+  "key": "E major",
+  "demand": {
+    "level": 7.6,
+    "grade": 6.8,
+    "ceiling": 5
+  },
+  "tuning": {
+    "name": "Standard",
+    "strings": [
+      "E2",
+      "A2",
+      "D3",
+      "G3",
+      "B3",
+      "E4"
+    ]
+  },
+  "owner": {
+    "score": [
+      "Knute Snortum"
+    ],
+    "arrangement": [
+      "Brandon Weaver"
+    ]
+  },
+  "source": {
+    "id": "mutopia",
+    "license": "CC BY-SA 4.0",
+    "page": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=2029"
+  }
+}

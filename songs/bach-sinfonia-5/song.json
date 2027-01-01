@@ -1,0 +1,35 @@
+{
+  "title": "Sinfonia No. 5 in E-flat major",
+  "composer": "johann-sebastian-bach",
+  "opus": "BWV 791",
+  "key": "D major",
+  "demand": {
+    "level": 7.6,
+    "grade": 6.9,
+    "ceiling": 5
+  },
+  "tuning": {
+    "name": "Standard",
+    "strings": [
+      "E2",
+      "A2",
+      "D3",
+      "G3",
+      "B3",
+      "E4"
+    ]
+  },
+  "owner": {
+    "score": [
+      "Olivier Vermersch"
+    ],
+    "arrangement": [
+      "Brandon Weaver"
+    ]
+  },
+  "source": {
+    "id": "mutopia",
+    "license": "public domain",
+    "page": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=204"
+  }
+}

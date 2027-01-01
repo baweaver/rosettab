@@ -1,0 +1,35 @@
+{
+  "title": "Passepied",
+  "composer": "george-frideric-handel",
+  "opus": "Aylesford No. 18",
+  "key": "A major",
+  "demand": {
+    "level": 6,
+    "grade": 5.6,
+    "ceiling": 4
+  },
+  "tuning": {
+    "name": "Standard",
+    "strings": [
+      "E2",
+      "A2",
+      "D3",
+      "G3",
+      "B3",
+      "E4"
+    ]
+  },
+  "owner": {
+    "score": [
+      "Bas Wassink"
+    ],
+    "arrangement": [
+      "Brandon Weaver"
+    ]
+  },
+  "source": {
+    "id": "mutopia",
+    "license": "public domain",
+    "page": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=167"
+  }
+}

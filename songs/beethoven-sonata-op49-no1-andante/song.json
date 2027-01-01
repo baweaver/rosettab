@@ -1,0 +1,35 @@
+{
+  "title": "Sonata in G minor: Andante",
+  "composer": "ludwig-van-beethoven",
+  "opus": "Op. 49 No. 1",
+  "key": "A minor",
+  "demand": {
+    "level": 9.2,
+    "grade": 8.1,
+    "ceiling": 5.3
+  },
+  "tuning": {
+    "name": "Standard",
+    "strings": [
+      "E2",
+      "A2",
+      "D3",
+      "G3",
+      "B3",
+      "E4"
+    ]
+  },
+  "owner": {
+    "score": [
+      "Stelios Samelis"
+    ],
+    "arrangement": [
+      "Brandon Weaver"
+    ]
+  },
+  "source": {
+    "id": "mutopia",
+    "license": "public domain",
+    "page": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=912"
+  }
+}

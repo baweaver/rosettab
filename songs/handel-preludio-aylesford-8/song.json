@@ -1,0 +1,35 @@
+{
+  "title": "Preludio",
+  "composer": "george-frideric-handel",
+  "opus": "Aylesford No. 8",
+  "key": "D minor",
+  "demand": {
+    "level": 8.3,
+    "grade": 7.4,
+    "ceiling": 5.1
+  },
+  "tuning": {
+    "name": "Drop D",
+    "strings": [
+      "D2",
+      "A2",
+      "D3",
+      "G3",
+      "B3",
+      "E4"
+    ]
+  },
+  "owner": {
+    "score": [
+      "Bas Wassink"
+    ],
+    "arrangement": [
+      "Brandon Weaver"
+    ]
+  },
+  "source": {
+    "id": "mutopia",
+    "license": "public domain",
+    "page": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=156"
+  }
+}

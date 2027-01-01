@@ -1,0 +1,35 @@
+{
+  "title": "Invention No. 4 in D minor",
+  "composer": "johann-sebastian-bach",
+  "opus": "BWV 775",
+  "key": "D minor",
+  "demand": {
+    "level": 7.5,
+    "grade": 6.8,
+    "ceiling": 5
+  },
+  "tuning": {
+    "name": "Standard",
+    "strings": [
+      "E2",
+      "A2",
+      "D3",
+      "G3",
+      "B3",
+      "E4"
+    ]
+  },
+  "owner": {
+    "score": [
+      "Allen Garvin"
+    ],
+    "arrangement": [
+      "Brandon Weaver"
+    ]
+  },
+  "source": {
+    "id": "mutopia",
+    "license": "public domain",
+    "page": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=67"
+  }
+}

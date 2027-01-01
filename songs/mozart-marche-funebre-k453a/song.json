@@ -1,0 +1,35 @@
+{
+  "title": "Marche funèbre",
+  "composer": "wolfgang-amadeus-mozart",
+  "opus": "K. 453a",
+  "key": "D minor",
+  "demand": {
+    "level": 7.3,
+    "grade": 6.6,
+    "ceiling": 4.9
+  },
+  "tuning": {
+    "name": "Standard",
+    "strings": [
+      "E2",
+      "A2",
+      "D3",
+      "G3",
+      "B3",
+      "E4"
+    ]
+  },
+  "owner": {
+    "score": [
+      "Maurizio Tomasi"
+    ],
+    "arrangement": [
+      "Brandon Weaver"
+    ]
+  },
+  "source": {
+    "id": "mutopia",
+    "license": "public domain",
+    "page": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=446"
+  }
+}

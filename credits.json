@@ -289,10 +289,50 @@
       "Hermógenes Hebert Pereira Oliveira"
     ]
   },
+  "bach-cello-suite-6-allemande": {
+    "source": "mutopia",
+    "license": "CC BY-SA 3.0",
+    "page": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1503",
+    "owner": [
+      "Hajo Dezelski"
+    ]
+  },
+  "bach-cello-suite-6-courante": {
+    "source": "mutopia",
+    "license": "CC BY-SA 3.0",
+    "page": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1504",
+    "owner": [
+      "Hajo Dezelski"
+    ]
+  },
   "bach-cello-suite-6-gavotte-1": {
     "source": "mutopia",
     "license": "CC BY-SA 3.0",
     "page": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1506",
+    "owner": [
+      "Hajo Dezelski"
+    ]
+  },
+  "bach-cello-suite-6-gavotte-2": {
+    "source": "mutopia",
+    "license": "CC BY-SA 3.0",
+    "page": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1507",
+    "owner": [
+      "Hajo Dezelski"
+    ]
+  },
+  "bach-cello-suite-6-gigue": {
+    "source": "mutopia",
+    "license": "CC BY-SA 3.0",
+    "page": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1508",
+    "owner": [
+      "Hajo Dezelski"
+    ]
+  },
+  "bach-cello-suite-6-prelude": {
+    "source": "mutopia",
+    "license": "CC BY-SA 3.0",
+    "page": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1494",
     "owner": [
       "Hajo Dezelski"
     ]
@@ -305,10 +345,42 @@
       "Hajo Dezelski"
     ]
   },
+  "bach-contrapunctus-1": {
+    "source": "mutopia",
+    "license": "public domain",
+    "page": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=693",
+    "owner": [
+      "Pierre-Luc Gauthier"
+    ]
+  },
+  "bach-english-suite-1-bourree-1": {
+    "source": "mutopia",
+    "license": "public domain",
+    "page": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=85",
+    "owner": [
+      "Allen Garvin"
+    ]
+  },
+  "bach-english-suite-1-bourree-2": {
+    "source": "mutopia",
+    "license": "public domain",
+    "page": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=86",
+    "owner": [
+      "Allen Garvin"
+    ]
+  },
   "bach-english-suite-2-bourree-1": {
     "source": "mutopia",
     "license": "public domain",
     "page": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=82",
+    "owner": [
+      "Allen Garvin"
+    ]
+  },
+  "bach-english-suite-2-bourree-2": {
+    "source": "mutopia",
+    "license": "public domain",
+    "page": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=83",
     "owner": [
       "Allen Garvin"
     ]
@@ -321,6 +393,62 @@
       "JD Erickson"
     ]
   },
+  "bach-goldberg-variation-1": {
+    "source": "mutopia",
+    "license": "CC BY-SA 3.0",
+    "page": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=980",
+    "owner": [
+      "JD Erickson"
+    ]
+  },
+  "bach-goldberg-variation-13": {
+    "source": "mutopia",
+    "license": "CC BY-SA 3.0",
+    "page": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1411",
+    "owner": [
+      "Hajo Dezelski"
+    ]
+  },
+  "bach-goldberg-variation-19": {
+    "source": "mutopia",
+    "license": "CC BY-SA 3.0",
+    "page": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1415",
+    "owner": [
+      "Hajo Dezelski"
+    ]
+  },
+  "bach-goldberg-variation-25": {
+    "source": "mutopia",
+    "license": "CC BY-SA 3.0",
+    "page": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1419",
+    "owner": [
+      "Hajo Dezelski"
+    ]
+  },
+  "bach-goldberg-variation-30": {
+    "source": "mutopia",
+    "license": "CC BY-SA 3.0",
+    "page": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1422",
+    "owner": [
+      "Hajo Dezelski"
+    ]
+  },
+  "bach-goldberg-variation-4": {
+    "source": "mutopia",
+    "license": "CC BY-SA 3.0",
+    "page": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1405",
+    "owner": [
+      "Hajo Dezelski"
+    ]
+  },
+  "bach-goldberg-variation-7": {
+    "source": "mutopia",
+    "license": "CC BY-SA 3.0",
+    "page": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1407",
+    "owner": [
+      "Hajo Dezelski"
+    ]
+  },
   "bach-ich-ruf-zu-dir-bwv639": {
     "source": "mutopia",
     "license": "CC BY-SA 3.0",
@@ -329,12 +457,244 @@
       "Gérard Gréco"
     ]
   },
+  "bach-invention-1": {
+    "source": "mutopia",
+    "license": "CC BY-SA 3.0",
+    "page": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=40",
+    "owner": [
+      "jeff covey"
+    ]
+  },
+  "bach-invention-10": {
+    "source": "mutopia",
+    "license": "public domain",
+    "page": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=62",
+    "owner": [
+      "Allen Garvin"
+    ]
+  },
+  "bach-invention-11": {
+    "source": "mutopia",
+    "license": "public domain",
+    "page": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=71",
+    "owner": [
+      "Allen Garvin"
+    ]
+  },
+  "bach-invention-12": {
+    "source": "mutopia",
+    "license": "CC BY-SA 3.0",
+    "page": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=174",
+    "owner": [
+      "jeff covey"
+    ]
+  },
+  "bach-invention-13": {
+    "source": "mutopia",
+    "license": "public domain",
+    "page": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=59",
+    "owner": [
+      "Allen Garvin"
+    ]
+  },
+  "bach-invention-14": {
+    "source": "mutopia",
+    "license": "public domain",
+    "page": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=72",
+    "owner": [
+      "Allen Garvin"
+    ]
+  },
+  "bach-invention-15": {
+    "source": "mutopia",
+    "license": "public domain",
+    "page": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=68",
+    "owner": [
+      "Allen Garvin"
+    ]
+  },
+  "bach-invention-2": {
+    "source": "mutopia",
+    "license": "public domain",
+    "page": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=58",
+    "owner": [
+      "Allen Garvin"
+    ]
+  },
+  "bach-invention-3": {
+    "source": "mutopia",
+    "license": "public domain",
+    "page": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=70",
+    "owner": [
+      "Allen Garvin"
+    ]
+  },
+  "bach-invention-4": {
+    "source": "mutopia",
+    "license": "public domain",
+    "page": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=67",
+    "owner": [
+      "Allen Garvin"
+    ]
+  },
+  "bach-invention-5": {
+    "source": "mutopia",
+    "license": "public domain",
+    "page": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=55",
+    "owner": [
+      "Allen Garvin"
+    ]
+  },
+  "bach-invention-6": {
+    "source": "mutopia",
+    "license": "CC BY-SA 3.0",
+    "page": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=159",
+    "owner": [
+      "jeff covey"
+    ]
+  },
+  "bach-invention-7": {
+    "source": "mutopia",
+    "license": "public domain",
+    "page": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=73",
+    "owner": [
+      "Allen Garvin"
+    ]
+  },
+  "bach-invention-8": {
+    "source": "mutopia",
+    "license": "public domain",
+    "page": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=61",
+    "owner": [
+      "Allen Garvin"
+    ]
+  },
+  "bach-invention-9": {
+    "source": "mutopia",
+    "license": "CC BY-SA 3.0",
+    "page": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=171",
+    "owner": [
+      "jeff covey"
+    ]
+  },
+  "bach-little-prelude-in-a-minor-bwv942": {
+    "source": "mutopia",
+    "license": "CC BY-SA 3.0",
+    "page": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1599",
+    "owner": [
+      "Hajo Dezelski"
+    ]
+  },
   "bach-little-prelude-in-c-bwv924": {
     "source": "mutopia",
     "license": "CC BY-SA 3.0",
     "page": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=978",
     "owner": [
       "JD Erickson"
+    ]
+  },
+  "bach-little-prelude-in-c-bwv933": {
+    "source": "mutopia",
+    "license": "CC BY-SA 3.0",
+    "page": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1537",
+    "owner": [
+      "Hajo Dezelski"
+    ]
+  },
+  "bach-little-prelude-in-c-bwv939": {
+    "source": "mutopia",
+    "license": "CC BY-SA 3.0",
+    "page": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1593",
+    "owner": [
+      "Hajo Dezelski"
+    ]
+  },
+  "bach-little-prelude-in-c-bwv943": {
+    "source": "mutopia",
+    "license": "CC BY-SA 3.0",
+    "page": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1533",
+    "owner": [
+      "Hajo Dezelski"
+    ]
+  },
+  "bach-little-prelude-in-c-minor-bwv934": {
+    "source": "mutopia",
+    "license": "CC BY-SA 3.0",
+    "page": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1572",
+    "owner": [
+      "Hajo Dezelski"
+    ]
+  },
+  "bach-little-prelude-in-d-bwv936": {
+    "source": "mutopia",
+    "license": "CC BY-SA 3.0",
+    "page": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1576",
+    "owner": [
+      "Hajo Dezelski"
+    ]
+  },
+  "bach-little-prelude-in-d-minor-bwv926": {
+    "source": "mutopia",
+    "license": "public domain",
+    "page": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=69",
+    "owner": [
+      "Allen Garvin"
+    ]
+  },
+  "bach-little-prelude-in-d-minor-bwv935": {
+    "source": "mutopia",
+    "license": "CC BY-SA 3.0",
+    "page": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1573",
+    "owner": [
+      "Hajo Dezelski"
+    ]
+  },
+  "bach-little-prelude-in-d-minor-bwv940": {
+    "source": "mutopia",
+    "license": "CC BY-SA 3.0",
+    "page": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1594",
+    "owner": [
+      "Hajo Dezelski"
+    ]
+  },
+  "bach-little-prelude-in-e-bwv937": {
+    "source": "mutopia",
+    "license": "CC BY-SA 3.0",
+    "page": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1591",
+    "owner": [
+      "Hajo Dezelski"
+    ]
+  },
+  "bach-little-prelude-in-e-minor-bwv938": {
+    "source": "mutopia",
+    "license": "CC BY-SA 3.0",
+    "page": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1592",
+    "owner": [
+      "Hajo Dezelski"
+    ]
+  },
+  "bach-little-prelude-in-e-minor-bwv941": {
+    "source": "mutopia",
+    "license": "CC BY-SA 3.0",
+    "page": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1595",
+    "owner": [
+      "Hajo Dezelski"
+    ]
+  },
+  "bach-little-prelude-in-f-bwv928": {
+    "source": "mutopia",
+    "license": "public domain",
+    "page": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=63",
+    "owner": [
+      "Allen Garvin"
+    ]
+  },
+  "bach-lute-fugue-bwv998": {
+    "source": "mutopia",
+    "license": "CC BY-SA 3.0",
+    "page": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1627",
+    "owner": [
+      "Hajo Dezelski"
     ]
   },
   "bach-lute-suite-bwv1006a-bourree": {
@@ -353,10 +713,42 @@
       "Hajo Dezelski"
     ]
   },
+  "bach-lute-suite-bwv1006a-gigue": {
+    "source": "mutopia",
+    "license": "CC BY-SA 3.0",
+    "page": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1484",
+    "owner": [
+      "Hajo Dezelski"
+    ]
+  },
+  "bach-lute-suite-bwv1006a-loure": {
+    "source": "mutopia",
+    "license": "CC BY-SA 3.0",
+    "page": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1477",
+    "owner": [
+      "Hajo Dezelski"
+    ]
+  },
   "bach-lute-suite-bwv1006a-menuet-1": {
     "source": "mutopia",
     "license": "CC BY-SA 3.0",
     "page": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1481",
+    "owner": [
+      "Hajo Dezelski"
+    ]
+  },
+  "bach-lute-suite-bwv1006a-menuet-2": {
+    "source": "mutopia",
+    "license": "CC BY-SA 3.0",
+    "page": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1482",
+    "owner": [
+      "Hajo Dezelski"
+    ]
+  },
+  "bach-lute-suite-bwv1006a-prelude": {
+    "source": "mutopia",
+    "license": "CC BY-SA 3.0",
+    "page": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1476",
     "owner": [
       "Hajo Dezelski"
     ]
@@ -409,6 +801,38 @@
       "Tobias Erbsland"
     ]
   },
+  "bach-prelude-in-c-minor-bwv847": {
+    "source": "mutopia",
+    "license": "public domain",
+    "page": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=550",
+    "owner": [
+      "Davide Castellone"
+    ]
+  },
+  "bach-prelude-in-d-bwv850": {
+    "source": "mutopia",
+    "license": "public domain",
+    "page": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1496",
+    "owner": [
+      "Itay Perl"
+    ]
+  },
+  "bach-prelude-in-d-minor-bwv851": {
+    "source": "mutopia",
+    "license": "public domain",
+    "page": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=538",
+    "owner": [
+      "Davide Castellone"
+    ]
+  },
+  "bach-prelude-in-e-flat-minor-bwv853": {
+    "source": "mutopia",
+    "license": "public domain",
+    "page": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=563",
+    "owner": [
+      "Davide Castellone"
+    ]
+  },
   "bach-prelude-in-e-minor-bwv855": {
     "source": "mutopia",
     "license": "public domain",
@@ -417,10 +841,50 @@
       "Davide Castellone"
     ]
   },
+  "bach-prelude-in-g-minor-bwv861": {
+    "source": "mutopia",
+    "license": "public domain",
+    "page": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=806",
+    "owner": [
+      "Stelios Samelis"
+    ]
+  },
+  "bach-sinfonia-11": {
+    "source": "mutopia",
+    "license": "public domain",
+    "page": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=200",
+    "owner": [
+      "Olivier Vermersch"
+    ]
+  },
+  "bach-sinfonia-5": {
+    "source": "mutopia",
+    "license": "public domain",
+    "page": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=204",
+    "owner": [
+      "Olivier Vermersch"
+    ]
+  },
+  "bach-sinfonia-9": {
+    "source": "mutopia",
+    "license": "public domain",
+    "page": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=199",
+    "owner": [
+      "Olivier Vermersch"
+    ]
+  },
   "beethoven-fur-elise": {
     "source": "mutopia",
     "license": "public domain",
     "page": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=931",
+    "owner": [
+      "Stelios Samelis"
+    ]
+  },
+  "beethoven-menuett-woo82": {
+    "source": "mutopia",
+    "license": "public domain",
+    "page": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=904",
     "owner": [
       "Stelios Samelis"
     ]
@@ -450,10 +914,58 @@
       "Chris Sawer"
     ]
   },
+  "beethoven-sonata-op10-no2-allegretto": {
+    "source": "mutopia",
+    "license": "public domain",
+    "page": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=993",
+    "owner": [
+      "Stelios Samelis"
+    ]
+  },
+  "beethoven-sonata-op2-no1-adagio": {
+    "source": "mutopia",
+    "license": "CC BY-SA 4.0",
+    "page": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=2070",
+    "owner": [
+      "Javier Ruiz-Alma"
+    ]
+  },
+  "beethoven-sonata-op49-no1-andante": {
+    "source": "mutopia",
+    "license": "public domain",
+    "page": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=912",
+    "owner": [
+      "Stelios Samelis"
+    ]
+  },
+  "beethoven-sonata-op49-no1-rondo": {
+    "source": "mutopia",
+    "license": "public domain",
+    "page": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=913",
+    "owner": [
+      "Stelios Samelis"
+    ]
+  },
+  "beethoven-sonata-op49-no2-allegro": {
+    "source": "mutopia",
+    "license": "public domain",
+    "page": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=776",
+    "owner": [
+      "Stelios Samelis"
+    ]
+  },
   "beethoven-sonata-op49-no2-menuetto": {
     "source": "mutopia",
     "license": "public domain",
     "page": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=777",
+    "owner": [
+      "Stelios Samelis"
+    ]
+  },
+  "beethoven-sonata-op79-andante": {
+    "source": "mutopia",
+    "license": "public domain",
+    "page": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=956",
     "owner": [
       "Stelios Samelis"
     ]
@@ -2472,6 +2984,14 @@
     "page": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1777",
     "owner": [
       "Keith OHara"
+    ]
+  },
+  "debussy-arabesque-2": {
+    "source": "mutopia",
+    "license": "CC BY-SA 4.0",
+    "page": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1994",
+    "owner": [
+      "Knute Snortum"
     ]
   },
   "debussy-clair-de-lune": {
@@ -4740,6 +5260,30 @@
       "Bas Wassink"
     ]
   },
+  "handel-air-aylesford-16": {
+    "source": "mutopia",
+    "license": "public domain",
+    "page": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=165",
+    "owner": [
+      "Bas Wassink"
+    ]
+  },
+  "handel-allemande-aylesford-17": {
+    "source": "mutopia",
+    "license": "public domain",
+    "page": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=166",
+    "owner": [
+      "Bas Wassink"
+    ]
+  },
+  "handel-entree-aylesford-2": {
+    "source": "mutopia",
+    "license": "public domain",
+    "page": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=150",
+    "owner": [
+      "Bas Wassink"
+    ]
+  },
   "handel-gavotte-aylesford-3": {
     "source": "mutopia",
     "license": "public domain",
@@ -4748,10 +5292,82 @@
       "Bas Wassink"
     ]
   },
+  "handel-impertinence-aylesford-6": {
+    "source": "mutopia",
+    "license": "public domain",
+    "page": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=154",
+    "owner": [
+      "Bas Wassink"
+    ]
+  },
+  "handel-menuet-aylesford-10": {
+    "source": "mutopia",
+    "license": "public domain",
+    "page": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=158",
+    "owner": [
+      "Bas Wassink"
+    ]
+  },
   "handel-menuet-aylesford-12": {
     "source": "mutopia",
     "license": "public domain",
     "page": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=161",
+    "owner": [
+      "Bas Wassink"
+    ]
+  },
+  "handel-menuet-aylesford-14": {
+    "source": "mutopia",
+    "license": "public domain",
+    "page": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=163",
+    "owner": [
+      "Bas Wassink"
+    ]
+  },
+  "handel-menuet-aylesford-15": {
+    "source": "mutopia",
+    "license": "public domain",
+    "page": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=164",
+    "owner": [
+      "Bas Wassink"
+    ]
+  },
+  "handel-menuet-aylesford-19": {
+    "source": "mutopia",
+    "license": "public domain",
+    "page": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=168",
+    "owner": [
+      "Bas Wassink"
+    ]
+  },
+  "handel-menuet-aylesford-9": {
+    "source": "mutopia",
+    "license": "public domain",
+    "page": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=157",
+    "owner": [
+      "Bas Wassink"
+    ]
+  },
+  "handel-passepied-aylesford-18": {
+    "source": "mutopia",
+    "license": "public domain",
+    "page": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=167",
+    "owner": [
+      "Bas Wassink"
+    ]
+  },
+  "handel-preludio-aylesford-8": {
+    "source": "mutopia",
+    "license": "public domain",
+    "page": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=156",
+    "owner": [
+      "Bas Wassink"
+    ]
+  },
+  "handel-sonatina-aylesford-20": {
+    "source": "mutopia",
+    "license": "public domain",
+    "page": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=169",
     "owner": [
       "Bas Wassink"
     ]
@@ -4776,6 +5392,22 @@
     "source": "mutopia",
     "license": "public domain",
     "page": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=211",
+    "owner": [
+      "Bas Wassink"
+    ]
+  },
+  "haydn-sonata-hob-xvi-27-presto": {
+    "source": "mutopia",
+    "license": "public domain",
+    "page": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=187",
+    "owner": [
+      "Bas Wassink"
+    ]
+  },
+  "haydn-sonata-hob-xvi-28-presto": {
+    "source": "mutopia",
+    "license": "public domain",
+    "page": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=212",
     "owner": [
       "Bas Wassink"
     ]
@@ -5353,12 +5985,52 @@
       "Magnus Lewis-Smith"
     ]
   },
+  "joplin-elite-syncopations": {
+    "source": "mutopia",
+    "license": "public domain",
+    "page": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1540",
+    "owner": [
+      "Benjamin Bloomfield"
+    ]
+  },
+  "joplin-magnetic-rag": {
+    "source": "mutopia",
+    "license": "public domain",
+    "page": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=441",
+    "owner": [
+      "Kurt Holtrop"
+    ]
+  },
   "joplin-maple-leaf-rag": {
     "source": "mutopia",
     "license": "public domain",
     "page": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=23",
     "owner": [
       "Chris Sawer"
+    ]
+  },
+  "joplin-original-rags": {
+    "source": "mutopia",
+    "license": "public domain",
+    "page": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=345",
+    "owner": [
+      "Tom Harke"
+    ]
+  },
+  "joplin-peacherine-rag": {
+    "source": "mutopia",
+    "license": "public domain",
+    "page": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=335",
+    "owner": [
+      "Antonio Palamà"
+    ]
+  },
+  "joplin-pineapple-rag": {
+    "source": "mutopia",
+    "license": "public domain",
+    "page": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1899",
+    "owner": [
+      "Coyau"
     ]
   },
   "joplin-solace": {
@@ -5369,12 +6041,36 @@
       "Magnus Lewis-Smith"
     ]
   },
+  "joplin-sun-flower-slow-drag": {
+    "source": "mutopia",
+    "license": "public domain",
+    "page": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=465",
+    "owner": [
+      "Daniel Škarda"
+    ]
+  },
+  "joplin-the-easy-winners": {
+    "source": "mutopia",
+    "license": "public domain",
+    "page": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=352",
+    "owner": [
+      "Tom Harke"
+    ]
+  },
   "joplin-the-entertainer": {
     "source": "mutopia",
     "license": "public domain",
     "page": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=263",
     "owner": [
       "Chris Sawer"
+    ]
+  },
+  "joplin-the-strenuous-life": {
+    "source": "mutopia",
+    "license": "public domain",
+    "page": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1542",
+    "owner": [
+      "Benjamin Bloomfield"
     ]
   },
   "knize-monferrina-no1": {
@@ -5547,6 +6243,30 @@
       "Glen Larsen"
     ],
     "written_for_guitar": true
+  },
+  "kuhlau-sonatina-op20-no1-allegro": {
+    "source": "mutopia",
+    "license": "public domain",
+    "page": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=232",
+    "owner": [
+      "Bas Wassink"
+    ]
+  },
+  "kuhlau-sonatina-op20-no1-andante": {
+    "source": "mutopia",
+    "license": "public domain",
+    "page": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=233",
+    "owner": [
+      "Bas Wassink"
+    ]
+  },
+  "kuhlau-sonatina-op20-no1-rondo": {
+    "source": "mutopia",
+    "license": "public domain",
+    "page": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=234",
+    "owner": [
+      "Bas Wassink"
+    ]
   },
   "liszt-consolation-no-4": {
     "source": "pdmx",
@@ -6239,6 +6959,14 @@
       "Andrés Necochea"
     ]
   },
+  "mozart-marche-funebre-k453a": {
+    "source": "mutopia",
+    "license": "public domain",
+    "page": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=446",
+    "owner": [
+      "Maurizio Tomasi"
+    ]
+  },
   "mozart-menuet-k2": {
     "source": "mutopia",
     "license": "public domain",
@@ -6255,6 +6983,14 @@
       "Rune Zedeler and Chris Sawer"
     ]
   },
+  "mozart-sonata-k331-menuetto": {
+    "source": "mutopia",
+    "license": "public domain",
+    "page": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=613",
+    "owner": [
+      "Stelios Samelis"
+    ]
+  },
   "mozart-sonata-k331-theme": {
     "source": "mutopia",
     "license": "public domain",
@@ -6263,10 +6999,26 @@
       "Stelios Samelis"
     ]
   },
+  "mozart-sonata-k545-allegro": {
+    "source": "mutopia",
+    "license": "CC BY-SA 3.0",
+    "page": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=998",
+    "owner": [
+      "Alejandro Sierra"
+    ]
+  },
   "mozart-sonata-k545-andante": {
     "source": "mutopia",
     "license": "CC BY-SA 3.0",
     "page": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1007",
+    "owner": [
+      "Alejandro Sierra"
+    ]
+  },
+  "mozart-sonata-k545-rondo": {
+    "source": "mutopia",
+    "license": "CC BY-SA 3.0",
+    "page": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1027",
     "owner": [
       "Alejandro Sierra"
     ]
@@ -6653,6 +7405,14 @@
       "Knute Snortum"
     ]
   },
+  "satie-gnossienne-2": {
+    "source": "mutopia",
+    "license": "CC BY-SA 4.0",
+    "page": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=2130",
+    "owner": [
+      "Frédéric Duperray"
+    ]
+  },
   "satie-gnossienne-3": {
     "source": "mutopia",
     "license": "CC BY-SA 4.0",
@@ -6683,6 +7443,38 @@
     "page": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=39",
     "owner": [
       "Evin Robertson"
+    ]
+  },
+  "satie-sa-taille": {
+    "source": "mutopia",
+    "license": "CC BY-SA 4.0",
+    "page": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=2021",
+    "owner": [
+      "Knute Snortum"
+    ]
+  },
+  "satie-ses-jambes": {
+    "source": "mutopia",
+    "license": "CC BY-SA 4.0",
+    "page": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=2029",
+    "owner": [
+      "Knute Snortum"
+    ]
+  },
+  "satie-son-binocle": {
+    "source": "mutopia",
+    "license": "CC BY-SA 4.0",
+    "page": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=2020",
+    "owner": [
+      "Knute Snortum"
+    ]
+  },
+  "scarlatti-sonata-in-c": {
+    "source": "mutopia",
+    "license": "public domain",
+    "page": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=139",
+    "owner": [
+      "Bas Wassink"
     ]
   },
   "scarlatti-sonata-k11": {

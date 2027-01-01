@@ -1,0 +1,35 @@
+{
+  "title": "Invention No. 7 in E minor",
+  "composer": "johann-sebastian-bach",
+  "opus": "BWV 778",
+  "key": "E minor",
+  "demand": {
+    "level": 8.5,
+    "grade": 7.5,
+    "ceiling": 5.2
+  },
+  "tuning": {
+    "name": "Standard",
+    "strings": [
+      "E2",
+      "A2",
+      "D3",
+      "G3",
+      "B3",
+      "E4"
+    ]
+  },
+  "owner": {
+    "score": [
+      "Allen Garvin"
+    ],
+    "arrangement": [
+      "Brandon Weaver"
+    ]
+  },
+  "source": {
+    "id": "mutopia",
+    "license": "public domain",
+    "page": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=73"
+  }
+}

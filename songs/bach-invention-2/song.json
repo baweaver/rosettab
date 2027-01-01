@@ -1,0 +1,35 @@
+{
+  "title": "Invention No. 2 in C minor",
+  "composer": "johann-sebastian-bach",
+  "opus": "BWV 773",
+  "key": "E minor",
+  "demand": {
+    "level": 8.9,
+    "grade": 7.9,
+    "ceiling": 5.3
+  },
+  "tuning": {
+    "name": "Standard",
+    "strings": [
+      "E2",
+      "A2",
+      "D3",
+      "G3",
+      "B3",
+      "E4"
+    ]
+  },
+  "owner": {
+    "score": [
+      "Allen Garvin"
+    ],
+    "arrangement": [
+      "Brandon Weaver"
+    ]
+  },
+  "source": {
+    "id": "mutopia",
+    "license": "public domain",
+    "page": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=58"
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "title": "Three Distinguished Waltzes: His Spectacles",
+  "composer": "erik-satie",
+  "key": "A minor",
+  "demand": {
+    "level": 5.3,
+    "grade": 5.1,
+    "ceiling": 3.9
+  },
+  "tuning": {
+    "name": "Standard",
+    "strings": [
+      "E2",
+      "A2",
+      "D3",
+      "G3",
+      "B3",
+      "E4"
+    ]
+  },
+  "owner": {
+    "score": [
+      "Knute Snortum"
+    ],
+    "arrangement": [
+      "Brandon Weaver"
+    ]
+  },
+  "source": {
+    "id": "mutopia",
+    "license": "CC BY-SA 4.0",
+    "page": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=2020"
+  }
+}

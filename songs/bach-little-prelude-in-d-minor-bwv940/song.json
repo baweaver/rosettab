@@ -1,0 +1,35 @@
+{
+  "title": "Little Prelude in D minor",
+  "composer": "johann-sebastian-bach",
+  "opus": "BWV 940",
+  "key": "A minor",
+  "demand": {
+    "level": 6.9,
+    "grade": 6.3,
+    "ceiling": 4.2
+  },
+  "tuning": {
+    "name": "Standard",
+    "strings": [
+      "E2",
+      "A2",
+      "D3",
+      "G3",
+      "B3",
+      "E4"
+    ]
+  },
+  "owner": {
+    "score": [
+      "Hajo Dezelski"
+    ],
+    "arrangement": [
+      "Brandon Weaver"
+    ]
+  },
+  "source": {
+    "id": "mutopia",
+    "license": "CC BY-SA 3.0",
+    "page": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1594"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "title": "Sonata in G major: Andante",
+  "composer": "ludwig-van-beethoven",
+  "opus": "Op. 79",
+  "key": "A minor",
+  "demand": {
+    "level": 8.8,
+    "grade": 7.8,
+    "ceiling": 5.2
+  },
+  "tuning": {
+    "name": "Drop D",
+    "strings": [
+      "D2",
+      "A2",
+      "D3",
+      "G3",
+      "B3",
+      "E4"
+    ]
+  },
+  "owner": {
+    "score": [
+      "Stelios Samelis"
+    ],
+    "arrangement": [
+      "Brandon Weaver"
+    ]
+  },
+  "source": {
+    "id": "mutopia",
+    "license": "public domain",
+    "page": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=956"
+  }
+}

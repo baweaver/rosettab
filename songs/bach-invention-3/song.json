@@ -1,0 +1,35 @@
+{
+  "title": "Invention No. 3 in D major",
+  "composer": "johann-sebastian-bach",
+  "opus": "BWV 774",
+  "key": "D major",
+  "demand": {
+    "level": 7.6,
+    "grade": 6.9,
+    "ceiling": 5
+  },
+  "tuning": {
+    "name": "Drop D",
+    "strings": [
+      "D2",
+      "A2",
+      "D3",
+      "G3",
+      "B3",
+      "E4"
+    ]
+  },
+  "owner": {
+    "score": [
+      "Allen Garvin"
+    ],
+    "arrangement": [
+      "Brandon Weaver"
+    ]
+  },
+  "source": {
+    "id": "mutopia",
+    "license": "public domain",
+    "page": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=70"
+  }
+}

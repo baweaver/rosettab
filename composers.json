@@ -657,6 +657,14 @@
       "died": 1918,
       "era": "Early modern",
       "region": "France"
+    },
+    {
+      "slug": "friedrich-kuhlau",
+      "name": "Friedrich Kuhlau",
+      "born": 1786,
+      "died": 1832,
+      "era": "Classical",
+      "region": "Denmark"
     }
   ],
   "eras": [

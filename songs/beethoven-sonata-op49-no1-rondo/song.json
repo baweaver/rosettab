@@ -1,0 +1,35 @@
+{
+  "title": "Sonata in G minor: Rondo",
+  "composer": "ludwig-van-beethoven",
+  "opus": "Op. 49 No. 1",
+  "key": "G major",
+  "demand": {
+    "level": 9.7,
+    "grade": 8.5,
+    "ceiling": 5.5
+  },
+  "tuning": {
+    "name": "Drop D",
+    "strings": [
+      "D2",
+      "A2",
+      "D3",
+      "G3",
+      "B3",
+      "E4"
+    ]
+  },
+  "owner": {
+    "score": [
+      "Stelios Samelis"
+    ],
+    "arrangement": [
+      "Brandon Weaver"
+    ]
+  },
+  "source": {
+    "id": "mutopia",
+    "license": "public domain",
+    "page": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=913"
+  }
+}

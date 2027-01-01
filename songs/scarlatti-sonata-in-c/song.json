@@ -1,0 +1,34 @@
+{
+  "title": "Sonata in C major",
+  "composer": "domenico-scarlatti",
+  "key": "D major",
+  "demand": {
+    "level": 7.8,
+    "grade": 7,
+    "ceiling": 5
+  },
+  "tuning": {
+    "name": "Standard",
+    "strings": [
+      "E2",
+      "A2",
+      "D3",
+      "G3",
+      "B3",
+      "E4"
+    ]
+  },
+  "owner": {
+    "score": [
+      "Bas Wassink"
+    ],
+    "arrangement": [
+      "Brandon Weaver"
+    ]
+  },
+  "source": {
+    "id": "mutopia",
+    "license": "public domain",
+    "page": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=139"
+  }
+}

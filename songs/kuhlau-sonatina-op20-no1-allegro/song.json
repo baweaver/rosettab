@@ -1,0 +1,35 @@
+{
+  "title": "Sonatina in C major: Allegro",
+  "composer": "friedrich-kuhlau",
+  "opus": "Op. 20 No. 1",
+  "key": "D major",
+  "demand": {
+    "level": 8.7,
+    "grade": 7.7,
+    "ceiling": 5.2
+  },
+  "tuning": {
+    "name": "Standard",
+    "strings": [
+      "E2",
+      "A2",
+      "D3",
+      "G3",
+      "B3",
+      "E4"
+    ]
+  },
+  "owner": {
+    "score": [
+      "Bas Wassink"
+    ],
+    "arrangement": [
+      "Brandon Weaver"
+    ]
+  },
+  "source": {
+    "id": "mutopia",
+    "license": "public domain",
+    "page": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=232"
+  }
+}

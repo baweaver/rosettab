@@ -1,0 +1,34 @@
+{
+  "title": "The Strenuous Life",
+  "composer": "scott-joplin",
+  "key": "C major",
+  "demand": {
+    "level": 9.6,
+    "grade": 8.4,
+    "ceiling": 5.4
+  },
+  "tuning": {
+    "name": "Drop D",
+    "strings": [
+      "D2",
+      "A2",
+      "D3",
+      "G3",
+      "B3",
+      "E4"
+    ]
+  },
+  "owner": {
+    "score": [
+      "Benjamin Bloomfield"
+    ],
+    "arrangement": [
+      "Brandon Weaver"
+    ]
+  },
+  "source": {
+    "id": "mutopia",
+    "license": "public domain",
+    "page": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1542"
+  }
+}
