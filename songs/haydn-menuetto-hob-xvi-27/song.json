@@ -1,0 +1,35 @@
+{
+  "title": "Sonata in G major: Menuetto",
+  "composer": "joseph-haydn",
+  "opus": "Hob. XVI:27",
+  "key": "A major",
+  "demand": {
+    "level": 8.3,
+    "grade": 7.4,
+    "ceiling": 5.1
+  },
+  "tuning": {
+    "name": "Standard",
+    "strings": [
+      "E2",
+      "A2",
+      "D3",
+      "G3",
+      "B3",
+      "E4"
+    ]
+  },
+  "owner": {
+    "score": [
+      "Bas Wassink"
+    ],
+    "arrangement": [
+      "Brandon Weaver"
+    ]
+  },
+  "source": {
+    "id": "mutopia",
+    "license": "public domain",
+    "page": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=186"
+  }
+}

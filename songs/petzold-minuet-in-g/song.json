@@ -1,0 +1,35 @@
+{
+  "title": "Minuet in G major",
+  "composer": "christian-petzold",
+  "opus": "BWV Anh. 114",
+  "key": "G major",
+  "demand": {
+    "level": 6.1,
+    "grade": 5.7,
+    "ceiling": 4
+  },
+  "tuning": {
+    "name": "Standard",
+    "strings": [
+      "E2",
+      "A2",
+      "D3",
+      "G3",
+      "B3",
+      "E4"
+    ]
+  },
+  "owner": {
+    "score": [
+      "Allen Garvin"
+    ],
+    "arrangement": [
+      "Brandon Weaver"
+    ]
+  },
+  "source": {
+    "id": "mutopia",
+    "license": "public domain",
+    "page": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=75"
+  }
+}

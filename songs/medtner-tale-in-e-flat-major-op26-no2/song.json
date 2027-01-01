@@ -2,16 +2,16 @@
   "title": "Tale in E-flat major",
   "composer": "nikolai-medtner",
   "opus": "Op. 26 No. 2",
-  "key": "A major",
+  "key": "D major",
   "demand": {
     "level": 9.5,
     "grade": 8.3,
     "ceiling": 5.4
   },
   "tuning": {
-    "name": "Standard",
+    "name": "Drop D",
     "strings": [
-      "E2",
+      "D2",
       "A2",
       "D3",
       "G3",

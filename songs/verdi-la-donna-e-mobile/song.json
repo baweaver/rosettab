@@ -2,16 +2,16 @@
   "title": "La donna è mobile",
   "composer": "giuseppe-verdi",
   "opus": "Rigoletto",
-  "key": "D major",
+  "key": "A major",
   "demand": {
     "level": 7.9,
     "grade": 7.1,
     "ceiling": 5
   },
   "tuning": {
-    "name": "Drop D",
+    "name": "Standard",
     "strings": [
-      "D2",
+      "E2",
       "A2",
       "D3",
       "G3",

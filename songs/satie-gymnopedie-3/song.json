@@ -1,0 +1,34 @@
+{
+  "title": "Gymnopédie No. 3",
+  "composer": "erik-satie",
+  "key": "A minor",
+  "demand": {
+    "level": 6.2,
+    "grade": 5.8,
+    "ceiling": 4.1
+  },
+  "tuning": {
+    "name": "Drop D",
+    "strings": [
+      "D2",
+      "A2",
+      "D3",
+      "G3",
+      "B3",
+      "E4"
+    ]
+  },
+  "owner": {
+    "score": [
+      "Evin Robertson"
+    ],
+    "arrangement": [
+      "Brandon Weaver"
+    ]
+  },
+  "source": {
+    "id": "mutopia",
+    "license": "public domain",
+    "page": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=39"
+  }
+}

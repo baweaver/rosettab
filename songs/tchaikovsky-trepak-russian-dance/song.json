@@ -2,16 +2,16 @@
   "title": "Trepak (Russian Dance)",
   "composer": "pyotr-ilyich-tchaikovsky",
   "opus": "Op. 71",
-  "key": "D major",
+  "key": "G major",
   "demand": {
     "level": 9.3,
     "grade": 8.2,
     "ceiling": 5.4
   },
   "tuning": {
-    "name": "Drop D",
+    "name": "Standard",
     "strings": [
-      "D2",
+      "E2",
       "A2",
       "D3",
       "G3",

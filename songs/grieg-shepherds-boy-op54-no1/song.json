@@ -2,16 +2,16 @@
   "title": "Shepherd's Boy",
   "composer": "edvard-grieg",
   "opus": "Op. 54 No. 1",
-  "key": "C minor",
+  "key": "G minor",
   "demand": {
     "level": 8,
     "grade": 7.1,
     "ceiling": 5.1
   },
   "tuning": {
-    "name": "Standard",
+    "name": "Drop D",
     "strings": [
-      "E2",
+      "D2",
       "A2",
       "D3",
       "G3",

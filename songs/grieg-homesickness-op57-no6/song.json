@@ -2,16 +2,16 @@
   "title": "Homesickness",
   "composer": "edvard-grieg",
   "opus": "Op. 57 No. 6",
-  "key": "D major",
+  "key": "A minor",
   "demand": {
     "level": 8.4,
     "grade": 7.5,
     "ceiling": 5.1
   },
   "tuning": {
-    "name": "Drop D",
+    "name": "Standard",
     "strings": [
-      "D2",
+      "E2",
       "A2",
       "D3",
       "G3",

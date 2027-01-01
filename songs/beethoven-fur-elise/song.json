@@ -1,0 +1,35 @@
+{
+  "title": "Für Elise",
+  "composer": "ludwig-van-beethoven",
+  "opus": "WoO 59",
+  "key": "A minor",
+  "demand": {
+    "level": 8.2,
+    "grade": 7.4,
+    "ceiling": 5.1
+  },
+  "tuning": {
+    "name": "Standard",
+    "strings": [
+      "E2",
+      "A2",
+      "D3",
+      "G3",
+      "B3",
+      "E4"
+    ]
+  },
+  "owner": {
+    "score": [
+      "Stelios Samelis"
+    ],
+    "arrangement": [
+      "Brandon Weaver"
+    ]
+  },
+  "source": {
+    "id": "mutopia",
+    "license": "public domain",
+    "page": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=931"
+  }
+}

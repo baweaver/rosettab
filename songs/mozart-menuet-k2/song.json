@@ -1,0 +1,35 @@
+{
+  "title": "Menuet in F major",
+  "composer": "wolfgang-amadeus-mozart",
+  "opus": "K. 2",
+  "key": "F major",
+  "demand": {
+    "level": 4.8,
+    "grade": 4.7,
+    "ceiling": 3.7
+  },
+  "tuning": {
+    "name": "Standard",
+    "strings": [
+      "E2",
+      "A2",
+      "D3",
+      "G3",
+      "B3",
+      "E4"
+    ]
+  },
+  "owner": {
+    "score": [
+      "Nicolas Morant"
+    ],
+    "arrangement": [
+      "Brandon Weaver"
+    ]
+  },
+  "source": {
+    "id": "mutopia",
+    "license": "public domain",
+    "page": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1770"
+  }
+}

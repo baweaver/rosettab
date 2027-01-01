@@ -10,9 +10,9 @@
     "ceiling": 5.5
   },
   "tuning": {
-    "name": "Drop D",
+    "name": "Standard",
     "strings": [
-      "D2",
+      "E2",
       "A2",
       "D3",
       "G3",

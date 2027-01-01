@@ -1,0 +1,34 @@
+{
+  "title": "Les Tendres Plaintes",
+  "composer": "jean-philippe-rameau",
+  "key": "D minor",
+  "demand": {
+    "level": 8,
+    "grade": 7.1,
+    "ceiling": 5.1
+  },
+  "tuning": {
+    "name": "Standard",
+    "strings": [
+      "E2",
+      "A2",
+      "D3",
+      "G3",
+      "B3",
+      "E4"
+    ]
+  },
+  "owner": {
+    "score": [
+      "Ludovic Sardain"
+    ],
+    "arrangement": [
+      "Brandon Weaver"
+    ]
+  },
+  "source": {
+    "id": "mutopia",
+    "license": "public domain",
+    "page": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=414"
+  }
+}

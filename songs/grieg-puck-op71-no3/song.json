@@ -2,16 +2,16 @@
   "title": "Puck",
   "composer": "edvard-grieg",
   "opus": "Op. 71 No. 3",
-  "key": "G major",
+  "key": "D minor",
   "demand": {
     "level": 8.3,
     "grade": 7.4,
     "ceiling": 5.1
   },
   "tuning": {
-    "name": "Standard",
+    "name": "Drop D",
     "strings": [
-      "E2",
+      "D2",
       "A2",
       "D3",
       "G3",

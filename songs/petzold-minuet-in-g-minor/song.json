@@ -1,0 +1,35 @@
+{
+  "title": "Minuet in G minor",
+  "composer": "christian-petzold",
+  "opus": "BWV Anh. 115",
+  "key": "A minor",
+  "demand": {
+    "level": 6.3,
+    "grade": 5.8,
+    "ceiling": 4.1
+  },
+  "tuning": {
+    "name": "Standard",
+    "strings": [
+      "E2",
+      "A2",
+      "D3",
+      "G3",
+      "B3",
+      "E4"
+    ]
+  },
+  "owner": {
+    "score": [
+      "Allen Garvin"
+    ],
+    "arrangement": [
+      "Brandon Weaver"
+    ]
+  },
+  "source": {
+    "id": "mutopia",
+    "license": "public domain",
+    "page": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=76"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "title": "Lute Suite in C minor: Sarabande",
+  "composer": "johann-sebastian-bach",
+  "opus": "BWV 997",
+  "key": "A minor",
+  "demand": {
+    "level": 8.6,
+    "grade": 7.7,
+    "ceiling": 5.2
+  },
+  "tuning": {
+    "name": "Standard",
+    "strings": [
+      "E2",
+      "A2",
+      "D3",
+      "G3",
+      "B3",
+      "E4"
+    ]
+  },
+  "owner": {
+    "score": [
+      "David Megginson"
+    ],
+    "arrangement": [
+      "Brandon Weaver"
+    ]
+  },
+  "source": {
+    "id": "mutopia",
+    "license": "public domain",
+    "page": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=52"
+  }
+}

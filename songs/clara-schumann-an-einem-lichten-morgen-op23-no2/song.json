@@ -2,7 +2,7 @@
   "title": "An einem lichten Morgen",
   "composer": "clara-schumann",
   "opus": "Op. 23 No. 2",
-  "key": "D major",
+  "key": "B minor",
   "translation": "On a Bright Morning",
   "demand": {
     "level": 9.4,
@@ -10,9 +10,9 @@
     "ceiling": 5.4
   },
   "tuning": {
-    "name": "Standard",
+    "name": "Drop D",
     "strings": [
-      "E2",
+      "D2",
       "A2",
       "D3",
       "G3",

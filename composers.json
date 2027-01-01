@@ -53,7 +53,7 @@
       "name": "John Francis Wade",
       "born": 1711,
       "died": 1786,
-      "era": "Before 1800",
+      "era": "Baroque",
       "region": "England"
     },
     {
@@ -67,7 +67,7 @@
     {
       "slug": "traditional",
       "name": "Traditional",
-      "era": "Before 1800",
+      "era": "Traditional",
       "region": "Europe"
     },
     {
@@ -83,7 +83,7 @@
       "name": "Michael Praetorius",
       "born": 1571,
       "died": 1621,
-      "era": "Before 1800",
+      "era": "Renaissance",
       "region": "Germany"
     },
     {
@@ -427,7 +427,7 @@
       "name": "Michał Kleofas Ogiński",
       "born": 1765,
       "died": 1833,
-      "era": "Romantic",
+      "era": "Classical",
       "region": "Poland"
     },
     {
@@ -435,7 +435,7 @@
       "name": "Dionisio Aguado",
       "born": 1784,
       "died": 1849,
-      "era": "Romantic",
+      "era": "Classical",
       "region": "Spain"
     },
     {
@@ -443,7 +443,7 @@
       "name": "Ludwig van Beethoven",
       "born": 1770,
       "died": 1827,
-      "era": "Romantic",
+      "era": "Classical",
       "region": "Germany"
     },
     {
@@ -451,7 +451,7 @@
       "name": "Matteo Carcassi",
       "born": 1792,
       "died": 1853,
-      "era": "Romantic",
+      "era": "Classical",
       "region": "Italy"
     },
     {
@@ -459,7 +459,7 @@
       "name": "Ferdinando Carulli",
       "born": 1770,
       "died": 1841,
-      "era": "Romantic",
+      "era": "Classical",
       "region": "Italy"
     },
     {
@@ -475,7 +475,7 @@
       "name": "Vincenzo Galilei",
       "born": 1520,
       "died": 1591,
-      "era": "Before 1800",
+      "era": "Renaissance",
       "region": "Italy"
     },
     {
@@ -483,7 +483,7 @@
       "name": "Mauro Giuliani",
       "born": 1781,
       "died": 1829,
-      "era": "Romantic",
+      "era": "Classical",
       "region": "Italy"
     },
     {
@@ -491,7 +491,7 @@
       "name": "Felix Horetzky",
       "born": 1796,
       "died": 1870,
-      "era": "Romantic",
+      "era": "Classical",
       "region": "Poland"
     },
     {
@@ -505,7 +505,7 @@
       "name": "František Max Kníže",
       "born": 1784,
       "died": 1840,
-      "era": "Romantic",
+      "era": "Classical",
       "region": "Czech Republic"
     },
     {
@@ -513,7 +513,7 @@
       "name": "Joseph Küffner",
       "born": 1776,
       "died": 1856,
-      "era": "Romantic",
+      "era": "Classical",
       "region": "Germany"
     },
     {
@@ -521,7 +521,7 @@
       "name": "Wenzel Matiegka",
       "born": 1773,
       "died": 1830,
-      "era": "Romantic",
+      "era": "Classical",
       "region": "Czech Republic"
     },
     {
@@ -529,7 +529,7 @@
       "name": "Gaspar Sanz",
       "born": 1640,
       "died": 1710,
-      "era": "Before 1800",
+      "era": "Baroque",
       "region": "Spain"
     },
     {
@@ -537,13 +537,13 @@
       "name": "Fernando Sor",
       "born": 1778,
       "died": 1839,
-      "era": "Romantic",
+      "era": "Classical",
       "region": "Spain"
     },
     {
       "slug": "b-vidal",
       "name": "B. Vidal",
-      "era": "Before 1800",
+      "era": "Classical",
       "region": "France"
     },
     {
@@ -553,22 +553,145 @@
       "died": 1902,
       "era": "Romantic",
       "region": "United States"
+    },
+    {
+      "slug": "johann-sebastian-bach",
+      "name": "Johann Sebastian Bach",
+      "born": 1685,
+      "died": 1750,
+      "era": "Baroque",
+      "region": "Germany"
+    },
+    {
+      "slug": "muzio-clementi",
+      "name": "Muzio Clementi",
+      "born": 1752,
+      "died": 1832,
+      "era": "Classical",
+      "region": "Italy"
+    },
+    {
+      "slug": "john-dowland",
+      "name": "John Dowland",
+      "born": 1563,
+      "died": 1626,
+      "era": "Renaissance",
+      "region": "England"
+    },
+    {
+      "slug": "george-frideric-handel",
+      "name": "George Frideric Handel",
+      "born": 1685,
+      "died": 1759,
+      "era": "Baroque",
+      "region": "Germany"
+    },
+    {
+      "slug": "joseph-haydn",
+      "name": "Joseph Haydn",
+      "born": 1732,
+      "died": 1809,
+      "era": "Classical",
+      "region": "Austria"
+    },
+    {
+      "slug": "scott-joplin",
+      "name": "Scott Joplin",
+      "born": 1868,
+      "died": 1917,
+      "era": "Early modern",
+      "region": "United States"
+    },
+    {
+      "slug": "wolfgang-amadeus-mozart",
+      "name": "Wolfgang Amadeus Mozart",
+      "born": 1756,
+      "died": 1791,
+      "era": "Classical",
+      "region": "Austria"
+    },
+    {
+      "slug": "christian-petzold",
+      "name": "Christian Petzold",
+      "born": 1677,
+      "died": 1733,
+      "era": "Baroque",
+      "region": "Germany"
+    },
+    {
+      "slug": "henry-purcell",
+      "name": "Henry Purcell",
+      "born": 1659,
+      "died": 1695,
+      "era": "Baroque",
+      "region": "England"
+    },
+    {
+      "slug": "jean-philippe-rameau",
+      "name": "Jean-Philippe Rameau",
+      "born": 1683,
+      "died": 1764,
+      "era": "Baroque",
+      "region": "France"
+    },
+    {
+      "slug": "erik-satie",
+      "name": "Erik Satie",
+      "born": 1866,
+      "died": 1925,
+      "era": "Early modern",
+      "region": "France"
+    },
+    {
+      "slug": "domenico-scarlatti",
+      "name": "Domenico Scarlatti",
+      "born": 1685,
+      "died": 1757,
+      "era": "Baroque",
+      "region": "Italy"
     }
   ],
   "eras": [
     {
+      "slug": "renaissance",
+      "name": "Renaissance",
+      "from": 1500,
+      "to": 1600,
+      "about": "Lute music and dances."
+    },
+    {
+      "slug": "baroque",
+      "name": "Baroque",
+      "from": 1600,
+      "to": 1750,
+      "about": "Dances, preludes and songs, from the first guitar books to Bach."
+    },
+    {
+      "slug": "classical",
+      "name": "Classical",
+      "from": 1750,
+      "to": 1830,
+      "about": "The guitarists of Vienna and Paris, and the music of their time."
+    },
+    {
       "slug": "romantic",
       "name": "Romantic",
-      "from": 1800,
+      "from": 1820,
       "to": 1910,
       "about": "Songs, piano pieces and dances, arranged from the original scores."
     },
     {
-      "slug": "before-1800",
-      "name": "Before 1800",
+      "slug": "traditional",
+      "name": "Traditional",
       "from": 1500,
-      "to": 1800,
-      "about": "Carols and hymns that Romantic composers grew up with."
+      "about": "Tunes that nobody signed."
+    },
+    {
+      "slug": "early-modern",
+      "name": "Early modern",
+      "from": 1888,
+      "to": 1930,
+      "about": "From Satie and Debussy to ragtime."
     }
   ]
 }

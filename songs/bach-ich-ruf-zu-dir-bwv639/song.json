@@ -1,0 +1,36 @@
+{
+  "title": "Ich ruf zu dir, Herr Jesu Christ",
+  "composer": "johann-sebastian-bach",
+  "opus": "BWV 639",
+  "key": "E minor",
+  "translation": "I Call to You, Lord Jesus Christ",
+  "demand": {
+    "level": 9.4,
+    "grade": 8.3,
+    "ceiling": 5.4
+  },
+  "tuning": {
+    "name": "Standard",
+    "strings": [
+      "E2",
+      "A2",
+      "D3",
+      "G3",
+      "B3",
+      "E4"
+    ]
+  },
+  "owner": {
+    "score": [
+      "Gérard Gréco"
+    ],
+    "arrangement": [
+      "Brandon Weaver"
+    ]
+  },
+  "source": {
+    "id": "mutopia",
+    "license": "CC BY-SA 3.0",
+    "page": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=756"
+  }
+}

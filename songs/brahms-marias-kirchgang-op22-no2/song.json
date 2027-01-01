@@ -2,7 +2,7 @@
   "title": "Marias Kirchgang",
   "composer": "johannes-brahms",
   "opus": "Op. 22 No. 2",
-  "key": "G major",
+  "key": "A minor",
   "translation": "Mary Goes to Church",
   "demand": {
     "level": 7.8,
@@ -10,9 +10,9 @@
     "ceiling": 5
   },
   "tuning": {
-    "name": "Standard",
+    "name": "Drop D",
     "strings": [
-      "E2",
+      "D2",
       "A2",
       "D3",
       "G3",

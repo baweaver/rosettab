@@ -2,16 +2,16 @@
   "title": "Moment musical in B-flat minor",
   "composer": "sergei-rachmaninoff",
   "opus": "Op. 16 No. 1",
-  "key": "A minor",
+  "key": "D minor",
   "demand": {
     "level": 11,
     "grade": 9.5,
     "ceiling": 5.8
   },
   "tuning": {
-    "name": "Standard",
+    "name": "Drop D",
     "strings": [
-      "E2",
+      "D2",
       "A2",
       "D3",
       "G3",

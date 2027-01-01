@@ -2,7 +2,7 @@
   "title": "Die Forelle",
   "composer": "franz-schubert",
   "opus": "D. 550",
-  "key": "D major",
+  "key": "E major",
   "translation": "The Trout",
   "demand": {
     "level": 8.5,
@@ -10,9 +10,9 @@
     "ceiling": 5.2
   },
   "tuning": {
-    "name": "Drop D",
+    "name": "Standard",
     "strings": [
-      "D2",
+      "E2",
       "A2",
       "D3",
       "G3",

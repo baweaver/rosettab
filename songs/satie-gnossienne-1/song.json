@@ -1,0 +1,34 @@
+{
+  "title": "Gnossienne No. 1",
+  "composer": "erik-satie",
+  "key": "A minor",
+  "demand": {
+    "level": 6.9,
+    "grade": 6.3,
+    "ceiling": 4.8
+  },
+  "tuning": {
+    "name": "Drop D",
+    "strings": [
+      "D2",
+      "A2",
+      "D3",
+      "G3",
+      "B3",
+      "E4"
+    ]
+  },
+  "owner": {
+    "score": [
+      "Knute Snortum"
+    ],
+    "arrangement": [
+      "Brandon Weaver"
+    ]
+  },
+  "source": {
+    "id": "mutopia",
+    "license": "CC BY-SA 4.0",
+    "page": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=2035"
+  }
+}
