@@ -1,0 +1,34 @@
+{
+  "title": "Les Bergeries",
+  "composer": "francois-couperin",
+  "key": "D major",
+  "demand": {
+    "level": 9,
+    "grade": 8,
+    "ceiling": 5.3
+  },
+  "tuning": {
+    "name": "Drop D",
+    "strings": [
+      "D2",
+      "A2",
+      "D3",
+      "G3",
+      "B3",
+      "E4"
+    ]
+  },
+  "owner": {
+    "score": [
+      "Johan Van der Elst"
+    ],
+    "arrangement": [
+      "Brandon Weaver"
+    ]
+  },
+  "source": {
+    "id": "pdmx",
+    "license": "CC0",
+    "page": "https://musescore.com/score/5508599"
+  }
+}

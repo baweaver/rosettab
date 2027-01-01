@@ -796,6 +796,126 @@
       "died": 1732,
       "era": "Baroque",
       "region": "France"
+    },
+    {
+      "slug": "agathe-backer-gr-ndahl",
+      "name": "Agathe Backer Grøndahl",
+      "born": 1847,
+      "died": 1907,
+      "era": "Romantic",
+      "region": "Norway"
+    },
+    {
+      "slug": "felix-blumenfeld",
+      "name": "Felix Blumenfeld",
+      "born": 1863,
+      "died": 1931,
+      "era": "Romantic",
+      "region": "Ukraine"
+    },
+    {
+      "slug": "ignacio-cervantes",
+      "name": "Ignacio Cervantes",
+      "born": 1847,
+      "died": 1905,
+      "era": "Romantic",
+      "region": "Cuba"
+    },
+    {
+      "slug": "cecile-chaminade",
+      "name": "Cécile Chaminade",
+      "born": 1857,
+      "died": 1944,
+      "era": "Romantic",
+      "region": "France"
+    },
+    {
+      "slug": "francois-couperin",
+      "name": "François Couperin",
+      "born": 1668,
+      "died": 1733,
+      "era": "Baroque",
+      "region": "France"
+    },
+    {
+      "slug": "enrique-granados",
+      "name": "Enrique Granados",
+      "born": 1867,
+      "died": 1916,
+      "era": "Romantic",
+      "region": "Spain"
+    },
+    {
+      "slug": "stephen-heller",
+      "name": "Stephen Heller",
+      "born": 1813,
+      "died": 1888,
+      "era": "Romantic",
+      "region": "Hungary"
+    },
+    {
+      "slug": "vasily-kalinnikov",
+      "name": "Vasily Kalinnikov",
+      "born": 1866,
+      "died": 1901,
+      "era": "Romantic",
+      "region": "Russia"
+    },
+    {
+      "slug": "halfdan-kjerulf",
+      "name": "Halfdan Kjerulf",
+      "born": 1815,
+      "died": 1868,
+      "era": "Romantic",
+      "region": "Norway"
+    },
+    {
+      "slug": "sergei-lyapunov",
+      "name": "Sergei Lyapunov",
+      "born": 1859,
+      "died": 1924,
+      "era": "Romantic",
+      "region": "Russia"
+    },
+    {
+      "slug": "edward-macdowell",
+      "name": "Edward MacDowell",
+      "born": 1860,
+      "died": 1908,
+      "era": "Romantic",
+      "region": "United States"
+    },
+    {
+      "slug": "ernesto-nazareth",
+      "name": "Ernesto Nazareth",
+      "born": 1863,
+      "died": 1934,
+      "era": "Early modern",
+      "region": "Brazil"
+    },
+    {
+      "slug": "carl-nielsen",
+      "name": "Carl Nielsen",
+      "born": 1865,
+      "died": 1931,
+      "era": "Romantic",
+      "region": "Denmark"
+    },
+    {
+      "slug": "ignacy-jan-paderewski",
+      "name": "Ignacy Jan Paderewski",
+      "born": 1860,
+      "died": 1941,
+      "era": "Romantic",
+      "region": "Poland"
+    },
+    {
+      "slug": "vladimir-rebikov",
+      "name": "Vladimir Rebikov",
+      "born": 1866,
+      "died": 1920,
+      "era": "Romantic",
+      "region": "Russia"
     }
   ],
   "eras": [

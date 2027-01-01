@@ -1,0 +1,35 @@
+{
+  "title": "Study, Op. 47 No. 19",
+  "composer": "stephen-heller",
+  "opus": "Op. 47 No. 19",
+  "key": "C major",
+  "demand": {
+    "level": 7.9,
+    "grade": 7.1,
+    "ceiling": 5
+  },
+  "tuning": {
+    "name": "Drop D",
+    "strings": [
+      "D2",
+      "A2",
+      "D3",
+      "G3",
+      "B3",
+      "E4"
+    ]
+  },
+  "owner": {
+    "score": [
+      "Stephen Heller"
+    ],
+    "arrangement": [
+      "Brandon Weaver"
+    ]
+  },
+  "source": {
+    "id": "old-print",
+    "license": "public domain",
+    "page": "https://archive.org/details/hellertwentyfive00unse"
+  }
+}

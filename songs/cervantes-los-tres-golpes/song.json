@@ -1,0 +1,34 @@
+{
+  "title": "Los Tres Golpes",
+  "composer": "ignacio-cervantes",
+  "key": "B minor",
+  "demand": {
+    "level": 7.9,
+    "grade": 7.1,
+    "ceiling": 5
+  },
+  "tuning": {
+    "name": "Standard",
+    "strings": [
+      "E2",
+      "A2",
+      "D3",
+      "G3",
+      "B3",
+      "E4"
+    ]
+  },
+  "owner": {
+    "score": [
+      "raduaz"
+    ],
+    "arrangement": [
+      "Brandon Weaver"
+    ]
+  },
+  "source": {
+    "id": "pdmx",
+    "license": "public domain",
+    "page": "https://musescore.com/score/2420121"
+  }
+}

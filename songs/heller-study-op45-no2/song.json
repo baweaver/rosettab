@@ -1,0 +1,35 @@
+{
+  "title": "Study, Op. 45 No. 2, Avalanche",
+  "composer": "stephen-heller",
+  "opus": "Op. 45 No. 2",
+  "key": "A minor",
+  "demand": {
+    "level": 7.2,
+    "grade": 6.5,
+    "ceiling": 4.9
+  },
+  "tuning": {
+    "name": "Standard",
+    "strings": [
+      "E2",
+      "A2",
+      "D3",
+      "G3",
+      "B3",
+      "E4"
+    ]
+  },
+  "owner": {
+    "score": [
+      "PianoXML"
+    ],
+    "arrangement": [
+      "Brandon Weaver"
+    ]
+  },
+  "source": {
+    "id": "pdmx",
+    "license": "CC0",
+    "page": "https://musescore.com/score/5853308"
+  }
+}

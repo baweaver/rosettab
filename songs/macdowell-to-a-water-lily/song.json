@@ -1,0 +1,35 @@
+{
+  "title": "To a Water-Lily",
+  "composer": "edward-macdowell",
+  "opus": "Op. 51 No. 6",
+  "key": "D major",
+  "demand": {
+    "level": 8.3,
+    "grade": 7.4,
+    "ceiling": 5.1
+  },
+  "tuning": {
+    "name": "Standard",
+    "strings": [
+      "E2",
+      "A2",
+      "D3",
+      "G3",
+      "B3",
+      "E4"
+    ]
+  },
+  "owner": {
+    "score": [
+      "Edward MacDowell"
+    ],
+    "arrangement": [
+      "Brandon Weaver"
+    ]
+  },
+  "source": {
+    "id": "old-print",
+    "license": "public domain",
+    "page": "https://archive.org/details/woodlandsketches00macd"
+  }
+}

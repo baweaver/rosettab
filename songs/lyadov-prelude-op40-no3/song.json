@@ -1,0 +1,35 @@
+{
+  "title": "Prelude, Op. 40 No. 3",
+  "composer": "anatoly-lyadov",
+  "opus": "Op. 40 No. 3",
+  "key": "D minor",
+  "demand": {
+    "level": 7,
+    "grade": 6.4,
+    "ceiling": 4.8
+  },
+  "tuning": {
+    "name": "Standard",
+    "strings": [
+      "E2",
+      "A2",
+      "D3",
+      "G3",
+      "B3",
+      "E4"
+    ]
+  },
+  "owner": {
+    "score": [
+      "jadr"
+    ],
+    "arrangement": [
+      "Brandon Weaver"
+    ]
+  },
+  "source": {
+    "id": "pdmx",
+    "license": "CC0",
+    "page": "https://musescore.com/score/5827322"
+  }
+}

@@ -944,6 +944,62 @@
       "Olivier Vermersch"
     ]
   },
+  "backer-grondahl-aftnen-er-stille": {
+    "source": "pdmx",
+    "license": "CC0",
+    "page": "https://musescore.com/score/6047099",
+    "owner": [
+      "sangerforum"
+    ]
+  },
+  "backer-grondahl-baadn-laat": {
+    "source": "old-print",
+    "license": "public domain",
+    "page": "https://archive.org/details/imslp-folkeviser-og-folkedanse-op30-backer-grndahl-agathe",
+    "owner": [
+      "Agathe Backer Grøndahl"
+    ]
+  },
+  "backer-grondahl-brudeslaat-esberg": {
+    "source": "old-print",
+    "license": "public domain",
+    "page": "https://archive.org/details/imslp-folkeviser-og-folkedanse-op30-backer-grndahl-agathe",
+    "owner": [
+      "Agathe Backer Grøndahl"
+    ]
+  },
+  "backer-grondahl-brudeslaat-lom": {
+    "source": "old-print",
+    "license": "public domain",
+    "page": "https://archive.org/details/imslp-folkeviser-og-folkedanse-op30-backer-grndahl-agathe",
+    "owner": [
+      "Agathe Backer Grøndahl"
+    ]
+  },
+  "backer-grondahl-bygdevise": {
+    "source": "old-print",
+    "license": "public domain",
+    "page": "https://archive.org/details/imslp-folkeviser-og-folkedanse-op30-backer-grndahl-agathe",
+    "owner": [
+      "Agathe Backer Grøndahl"
+    ]
+  },
+  "backer-grondahl-prillar-guri": {
+    "source": "old-print",
+    "license": "public domain",
+    "page": "https://archive.org/details/imslp-folkeviser-og-folkedanse-op30-backer-grndahl-agathe",
+    "owner": [
+      "Agathe Backer Grøndahl"
+    ]
+  },
+  "backer-grondahl-springdans-gjovik": {
+    "source": "old-print",
+    "license": "public domain",
+    "page": "https://archive.org/details/imslp-folkeviser-og-folkedanse-op30-backer-grndahl-agathe",
+    "owner": [
+      "Agathe Backer Grøndahl"
+    ]
+  },
   "beethoven-fur-elise": {
     "source": "mutopia",
     "license": "public domain",
@@ -1073,12 +1129,52 @@
       "Wouter Van Burik"
     ]
   },
+  "blumenfeld-berceuse": {
+    "source": "pdmx",
+    "license": "CC0",
+    "page": "https://musescore.com/score/6210150",
+    "owner": [
+      "Derek Benton"
+    ]
+  },
+  "blumenfeld-krakovienne": {
+    "source": "pdmx",
+    "license": "CC0",
+    "page": "https://musescore.com/score/6253463",
+    "owner": [
+      "Derek Benton"
+    ]
+  },
+  "blumenfeld-mazurka": {
+    "source": "pdmx",
+    "license": "CC0",
+    "page": "https://musescore.com/score/6258536",
+    "owner": [
+      "Derek Benton"
+    ]
+  },
+  "borodin-notturno": {
+    "source": "pdmx",
+    "license": "CC0",
+    "page": "https://musescore.com/score/5386109",
+    "owner": [
+      "02jaekipark1"
+    ]
+  },
   "borodin-polovtsian-dances": {
     "source": "pdmx",
     "license": "CC0",
     "page": "https://musescore.com/score/5276550",
     "owner": [
       "tolgagerekci"
+    ]
+  },
+  "borodin-reverie": {
+    "source": "pdmx",
+    "license": "CC0",
+    "page": "https://musescore.com/score/5574580",
+    "owner": [
+      "PianoXML"
     ]
   },
   "brahms-abenddammerung-op49-no5": {
@@ -2591,6 +2687,70 @@
     ],
     "written_for_guitar": true
   },
+  "cervantes-danza-1": {
+    "source": "old-print",
+    "license": "public domain",
+    "page": "https://archive.org/details/31761034909705",
+    "owner": [
+      "Ignacio Cervantes"
+    ]
+  },
+  "cervantes-danza-2": {
+    "source": "old-print",
+    "license": "public domain",
+    "page": "https://archive.org/details/31761034909705",
+    "owner": [
+      "Ignacio Cervantes"
+    ]
+  },
+  "cervantes-danza-3": {
+    "source": "old-print",
+    "license": "public domain",
+    "page": "https://archive.org/details/31761034909705",
+    "owner": [
+      "Ignacio Cervantes"
+    ]
+  },
+  "cervantes-danza-4": {
+    "source": "old-print",
+    "license": "public domain",
+    "page": "https://archive.org/details/31761034909705",
+    "owner": [
+      "Ignacio Cervantes"
+    ]
+  },
+  "cervantes-danza-5": {
+    "source": "old-print",
+    "license": "public domain",
+    "page": "https://archive.org/details/31761034909705",
+    "owner": [
+      "Ignacio Cervantes"
+    ]
+  },
+  "cervantes-danza-6": {
+    "source": "old-print",
+    "license": "public domain",
+    "page": "https://archive.org/details/31761034909705",
+    "owner": [
+      "Ignacio Cervantes"
+    ]
+  },
+  "cervantes-los-tres-golpes": {
+    "source": "pdmx",
+    "license": "public domain",
+    "page": "https://musescore.com/score/2420121",
+    "owner": [
+      "raduaz"
+    ]
+  },
+  "chaminade-elegie": {
+    "source": "pdmx",
+    "license": "CC0",
+    "page": "https://musescore.com/score/1981406",
+    "owner": [
+      "James Brigham"
+    ]
+  },
   "chopin-ballade-no-1": {
     "source": "pdmx",
     "license": "CC0",
@@ -3101,6 +3261,54 @@
       "choctawchas"
     ],
     "written_for_guitar": true
+  },
+  "couperin-gigue": {
+    "source": "pdmx",
+    "license": "CC0",
+    "page": "https://musescore.com/score/5510171",
+    "owner": [
+      "Johan Van der Elst"
+    ]
+  },
+  "couperin-lauguste": {
+    "source": "pdmx",
+    "license": "CC0",
+    "page": "https://musescore.com/score/5635537",
+    "owner": [
+      "pental"
+    ]
+  },
+  "couperin-les-barricades-mysterieuses": {
+    "source": "old-print",
+    "license": "public domain",
+    "page": "https://archive.org/details/picesdeclaveci02coup",
+    "owner": [
+      "François Couperin"
+    ]
+  },
+  "couperin-les-bergeries": {
+    "source": "pdmx",
+    "license": "CC0",
+    "page": "https://musescore.com/score/5508599",
+    "owner": [
+      "Johan Van der Elst"
+    ]
+  },
+  "couperin-les-tambourins": {
+    "source": "pdmx",
+    "license": "CC0",
+    "page": "https://musescore.com/score/6254817",
+    "owner": [
+      "Fabian Payr"
+    ]
+  },
+  "couperin-les-vendangeuses": {
+    "source": "pdmx",
+    "license": "CC0",
+    "page": "https://musescore.com/score/5542311",
+    "owner": [
+      "Johan Van der Elst"
+    ]
   },
   "cutting-almaine-16": {
     "source": "pdmx",
@@ -4640,6 +4848,86 @@
       "Jaime Arturo"
     ]
   },
+  "granados-andaluza": {
+    "source": "old-print",
+    "license": "public domain",
+    "page": "https://archive.org/details/spanishdanceno500gran",
+    "owner": [
+      "Enrique Granados"
+    ]
+  },
+  "granados-valses-poeticos-coda": {
+    "source": "pdmx",
+    "license": "CC0",
+    "page": "https://musescore.com/score/5402644",
+    "owner": [
+      "OpenScore Transcriptions"
+    ]
+  },
+  "granados-valses-poeticos-introduction": {
+    "source": "pdmx",
+    "license": "CC0",
+    "page": "https://musescore.com/score/5402615",
+    "owner": [
+      "OpenScore Transcriptions"
+    ]
+  },
+  "granados-valses-poeticos-no1": {
+    "source": "pdmx",
+    "license": "CC0",
+    "page": "https://musescore.com/score/5402631",
+    "owner": [
+      "OpenScore Transcriptions"
+    ]
+  },
+  "granados-valses-poeticos-no2": {
+    "source": "pdmx",
+    "license": "CC0",
+    "page": "https://musescore.com/score/5402632",
+    "owner": [
+      "OpenScore Transcriptions"
+    ]
+  },
+  "granados-valses-poeticos-no3": {
+    "source": "pdmx",
+    "license": "CC0",
+    "page": "https://musescore.com/score/5402634",
+    "owner": [
+      "OpenScore Transcriptions"
+    ]
+  },
+  "granados-valses-poeticos-no4": {
+    "source": "pdmx",
+    "license": "CC0",
+    "page": "https://musescore.com/score/5402637",
+    "owner": [
+      "OpenScore Transcriptions"
+    ]
+  },
+  "granados-valses-poeticos-no5": {
+    "source": "pdmx",
+    "license": "CC0",
+    "page": "https://musescore.com/score/5402640",
+    "owner": [
+      "OpenScore Transcriptions"
+    ]
+  },
+  "granados-valses-poeticos-no6": {
+    "source": "pdmx",
+    "license": "CC0",
+    "page": "https://musescore.com/score/5402641",
+    "owner": [
+      "OpenScore Transcriptions"
+    ]
+  },
+  "granados-valses-poeticos-no7": {
+    "source": "pdmx",
+    "license": "CC0",
+    "page": "https://musescore.com/score/5402642",
+    "owner": [
+      "OpenScore Transcriptions"
+    ]
+  },
   "grieg-aases-death-op46-no2": {
     "source": "pdmx",
     "license": "CC0",
@@ -5725,6 +6013,54 @@
       "Bas Wassink"
     ]
   },
+  "heller-study-op45-no2": {
+    "source": "pdmx",
+    "license": "CC0",
+    "page": "https://musescore.com/score/5853308",
+    "owner": [
+      "PianoXML"
+    ]
+  },
+  "heller-study-op47-no15": {
+    "source": "old-print",
+    "license": "public domain",
+    "page": "https://archive.org/details/hellertwentyfive00unse",
+    "owner": [
+      "Stephen Heller"
+    ]
+  },
+  "heller-study-op47-no19": {
+    "source": "old-print",
+    "license": "public domain",
+    "page": "https://archive.org/details/hellertwentyfive00unse",
+    "owner": [
+      "Stephen Heller"
+    ]
+  },
+  "heller-study-op47-no2": {
+    "source": "old-print",
+    "license": "public domain",
+    "page": "https://archive.org/details/hellertwentyfive00unse",
+    "owner": [
+      "Stephen Heller"
+    ]
+  },
+  "heller-study-op47-no4": {
+    "source": "old-print",
+    "license": "public domain",
+    "page": "https://archive.org/details/hellertwentyfive00unse",
+    "owner": [
+      "Stephen Heller"
+    ]
+  },
+  "heller-study-op47-no9": {
+    "source": "old-print",
+    "license": "public domain",
+    "page": "https://archive.org/details/hellertwentyfive00unse",
+    "owner": [
+      "Stephen Heller"
+    ]
+  },
   "horetzky-air-by-cherubini-no16": {
     "source": "mutopia",
     "license": "public domain",
@@ -6386,6 +6722,14 @@
       "Benjamin Bloomfield"
     ]
   },
+  "kalinnikov-chanson-triste": {
+    "source": "pdmx",
+    "license": "CC0",
+    "page": "https://musescore.com/score/3150161",
+    "owner": [
+      "Shoichi"
+    ]
+  },
   "kantola-psalmi-24": {
     "source": "pdmx",
     "license": "CC0",
@@ -6409,6 +6753,14 @@
     "page": "https://musescore.com/score/5880389",
     "owner": [
       "H. Gürtler"
+    ]
+  },
+  "kjerulf-longing": {
+    "source": "pdmx",
+    "license": "CC0",
+    "page": "https://musescore.com/score/5195396",
+    "owner": [
+      "Billybobjoe1234"
     ]
   },
   "knize-monferrina-no1": {
@@ -6841,6 +7193,62 @@
     "page": "https://musescore.com/score/6297970",
     "owner": [
       "David_Dinh"
+    ]
+  },
+  "lyadov-prelude-op40-no3": {
+    "source": "pdmx",
+    "license": "CC0",
+    "page": "https://musescore.com/score/5827322",
+    "owner": [
+      "jadr"
+    ]
+  },
+  "lyapunov-berceuse": {
+    "source": "pdmx",
+    "license": "CC0",
+    "page": "https://musescore.com/score/5093302",
+    "owner": [
+      "Y.Murakami@TYO"
+    ]
+  },
+  "lyapunov-prelude-op6-no1": {
+    "source": "pdmx",
+    "license": "CC0",
+    "page": "https://musescore.com/score/3777426",
+    "owner": [
+      "Y.Murakami@TYO"
+    ]
+  },
+  "lyapunov-prelude-op6-no6": {
+    "source": "pdmx",
+    "license": "CC0",
+    "page": "https://musescore.com/score/5327706",
+    "owner": [
+      "Y.Murakami@TYO"
+    ]
+  },
+  "macdowell-a-deserted-farm": {
+    "source": "pdmx",
+    "license": "public domain",
+    "page": "https://musescore.com/score/881876",
+    "owner": [
+      "clothesliner"
+    ]
+  },
+  "macdowell-to-a-water-lily": {
+    "source": "old-print",
+    "license": "public domain",
+    "page": "https://archive.org/details/woodlandsketches00macd",
+    "owner": [
+      "Edward MacDowell"
+    ]
+  },
+  "macdowell-to-a-wild-rose": {
+    "source": "pdmx",
+    "license": "CC0",
+    "page": "https://musescore.com/score/5876486",
+    "owner": [
+      "ChemistPlays"
     ]
   },
   "mahler-ich-bin-der-welt-abhanden-gekommen": {
@@ -7585,12 +7993,52 @@
       "ron44123"
     ]
   },
+  "mussorgsky-the-old-castle": {
+    "source": "pdmx",
+    "license": "CC0",
+    "page": "https://musescore.com/score/5952494",
+    "owner": [
+      "Frank_Luna"
+    ]
+  },
   "narvaez-guardame-las-vacas": {
     "source": "pdmx",
     "license": "CC0",
     "page": "https://musescore.com/score/5506772",
     "owner": [
       "Siebren Weertman"
+    ]
+  },
+  "nazareth-carioca": {
+    "source": "pdmx",
+    "license": "CC0",
+    "page": "https://musescore.com/score/5713491",
+    "owner": [
+      "crono23"
+    ]
+  },
+  "nazareth-odeon": {
+    "source": "musica-brasilis",
+    "license": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Odeon,_Ernesto_Nazareth,_Piano,_Musica_Brasilis.pdf",
+    "owner": [
+      "Musica Brasilis"
+    ]
+  },
+  "nielsen-dream-about-silent-night": {
+    "source": "pdmx",
+    "license": "CC0",
+    "page": "https://musescore.com/score/5340526",
+    "owner": [
+      "Musemeister"
+    ]
+  },
+  "nielsen-mit-hjerte-altid-vanker": {
+    "source": "pdmx",
+    "license": "CC0",
+    "page": "https://musescore.com/score/4883528",
+    "owner": [
+      "clcworship"
     ]
   },
   "obermoser-sonate-op1": {
@@ -7608,6 +8056,14 @@
     "page": "https://musescore.com/score/5262237",
     "owner": [
       "gabriel_j_young"
+    ]
+  },
+  "paderewski-sarabande": {
+    "source": "pdmx",
+    "license": "CC0",
+    "page": "https://musescore.com/score/3975911",
+    "owner": [
+      "Alex N."
     ]
   },
   "petzold-minuet-in-g": {
@@ -7885,6 +8341,38 @@
     "page": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=487",
     "owner": [
       "Ludovic Sardain"
+    ]
+  },
+  "rebikov-chanson-triste": {
+    "source": "old-print",
+    "license": "public domain",
+    "page": "https://archive.org/details/imslp-dautomne-op8-rebikov-vladimir",
+    "owner": [
+      "Vladimir Rebikov"
+    ]
+  },
+  "rebikov-insouciance": {
+    "source": "old-print",
+    "license": "public domain",
+    "page": "https://archive.org/details/imslp-dautomne-op8-rebikov-vladimir",
+    "owner": [
+      "Vladimir Rebikov"
+    ]
+  },
+  "rebikov-journee-dautomne": {
+    "source": "old-print",
+    "license": "public domain",
+    "page": "https://archive.org/details/imslp-dautomne-op8-rebikov-vladimir",
+    "owner": [
+      "Vladimir Rebikov"
+    ]
+  },
+  "rebikov-moment-triste": {
+    "source": "old-print",
+    "license": "public domain",
+    "page": "https://archive.org/details/imslp-dautomne-op8-rebikov-vladimir",
+    "owner": [
+      "Vladimir Rebikov"
     ]
   },
   "reger-the-virgin-s-slumber-song": {
@@ -8346,6 +8834,14 @@
       "Ying-Chun Liu"
     ]
   },
+  "scriabin-album-leaf": {
+    "source": "pdmx",
+    "license": "CC0",
+    "page": "https://musescore.com/score/6175140",
+    "owner": [
+      "Billybobjoe1234"
+    ]
+  },
   "scriabin-etude-in-c-sharp-minor": {
     "source": "pdmx",
     "license": "CC0",
@@ -8376,6 +8872,30 @@
     "page": "https://musescore.com/score/2590311",
     "owner": [
       "mooing"
+    ]
+  },
+  "scriabin-prelude-op16-no3": {
+    "source": "pdmx",
+    "license": "CC0",
+    "page": "https://musescore.com/score/6404724",
+    "owner": [
+      "redding658"
+    ]
+  },
+  "scriabin-prelude-op16-no4": {
+    "source": "pdmx",
+    "license": "CC0",
+    "page": "https://musescore.com/score/6352289",
+    "owner": [
+      "redding658"
+    ]
+  },
+  "scriabin-prelude-op16-no5": {
+    "source": "pdmx",
+    "license": "CC0",
+    "page": "https://musescore.com/score/6352256",
+    "owner": [
+      "redding658"
     ]
   },
   "smetana-the-moldau": {

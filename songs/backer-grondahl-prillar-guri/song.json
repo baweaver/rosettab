@@ -1,0 +1,35 @@
+{
+  "title": "Prillar-Guri Slaatten",
+  "composer": "agathe-backer-gr-ndahl",
+  "opus": "Op. 30 No. 2",
+  "key": "D major",
+  "demand": {
+    "level": 7.3,
+    "grade": 6.6,
+    "ceiling": 4.9
+  },
+  "tuning": {
+    "name": "Drop D",
+    "strings": [
+      "D2",
+      "A2",
+      "D3",
+      "G3",
+      "B3",
+      "E4"
+    ]
+  },
+  "owner": {
+    "score": [
+      "Agathe Backer Grøndahl"
+    ],
+    "arrangement": [
+      "Brandon Weaver"
+    ]
+  },
+  "source": {
+    "id": "old-print",
+    "license": "public domain",
+    "page": "https://archive.org/details/imslp-folkeviser-og-folkedanse-op30-backer-grndahl-agathe"
+  }
+}

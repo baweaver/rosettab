@@ -1,0 +1,35 @@
+{
+  "title": "Spanish Dance No. 5, Andaluza",
+  "composer": "enrique-granados",
+  "opus": "Op. 37 No. 5",
+  "key": "A major",
+  "demand": {
+    "level": 9.1,
+    "grade": 8,
+    "ceiling": 5.3
+  },
+  "tuning": {
+    "name": "Standard",
+    "strings": [
+      "E2",
+      "A2",
+      "D3",
+      "G3",
+      "B3",
+      "E4"
+    ]
+  },
+  "owner": {
+    "score": [
+      "Enrique Granados"
+    ],
+    "arrangement": [
+      "Brandon Weaver"
+    ]
+  },
+  "source": {
+    "id": "old-print",
+    "license": "public domain",
+    "page": "https://archive.org/details/spanishdanceno500gran"
+  }
+}

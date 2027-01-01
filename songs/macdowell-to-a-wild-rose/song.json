@@ -1,0 +1,35 @@
+{
+  "title": "To a Wild Rose",
+  "composer": "edward-macdowell",
+  "opus": "Op. 51 No. 1",
+  "key": "A major",
+  "demand": {
+    "level": 6.4,
+    "grade": 5.9,
+    "ceiling": 4.1
+  },
+  "tuning": {
+    "name": "Standard",
+    "strings": [
+      "E2",
+      "A2",
+      "D3",
+      "G3",
+      "B3",
+      "E4"
+    ]
+  },
+  "owner": {
+    "score": [
+      "ChemistPlays"
+    ],
+    "arrangement": [
+      "Brandon Weaver"
+    ]
+  },
+  "source": {
+    "id": "pdmx",
+    "license": "CC0",
+    "page": "https://musescore.com/score/5876486"
+  }
+}

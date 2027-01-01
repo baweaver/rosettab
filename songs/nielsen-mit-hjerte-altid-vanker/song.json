@@ -1,0 +1,34 @@
+{
+  "title": "Mit hjerte altid vanker",
+  "composer": "carl-nielsen",
+  "key": "E major",
+  "demand": {
+    "level": 6.4,
+    "grade": 6,
+    "ceiling": 4.1
+  },
+  "tuning": {
+    "name": "Standard",
+    "strings": [
+      "E2",
+      "A2",
+      "D3",
+      "G3",
+      "B3",
+      "E4"
+    ]
+  },
+  "owner": {
+    "score": [
+      "clcworship"
+    ],
+    "arrangement": [
+      "Brandon Weaver"
+    ]
+  },
+  "source": {
+    "id": "pdmx",
+    "license": "CC0",
+    "page": "https://musescore.com/score/4883528"
+  }
+}

@@ -107,5 +107,21 @@
     "license": "CC0",
     "contact": "https://github.com/skelterjohn/guitar/issues",
     "permission": "not asked"
+  },
+  "old-print": {
+    "name": "Early prints at the Internet Archive",
+    "url": "https://archive.org",
+    "who": "the publisher of each old edition",
+    "license": "public domain",
+    "contact": "https://archive.org/about/contact",
+    "permission": "not asked"
+  },
+  "musica-brasilis": {
+    "name": "Musica Brasilis",
+    "url": "https://musicabrasilis.org.br",
+    "who": "Musica Brasilis",
+    "license": "CC BY-SA 4.0",
+    "contact": "https://musicabrasilis.org.br",
+    "permission": "not asked"
   }
 }

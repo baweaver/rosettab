@@ -1,0 +1,35 @@
+{
+  "title": "Brudeslaat from Esberg",
+  "composer": "agathe-backer-gr-ndahl",
+  "opus": "Op. 30 No. 7",
+  "key": "C major",
+  "demand": {
+    "level": 6.8,
+    "grade": 6.3,
+    "ceiling": 4.2
+  },
+  "tuning": {
+    "name": "Standard",
+    "strings": [
+      "E2",
+      "A2",
+      "D3",
+      "G3",
+      "B3",
+      "E4"
+    ]
+  },
+  "owner": {
+    "score": [
+      "Agathe Backer Grøndahl"
+    ],
+    "arrangement": [
+      "Brandon Weaver"
+    ]
+  },
+  "source": {
+    "id": "old-print",
+    "license": "public domain",
+    "page": "https://archive.org/details/imslp-folkeviser-og-folkedanse-op30-backer-grndahl-agathe"
+  }
+}

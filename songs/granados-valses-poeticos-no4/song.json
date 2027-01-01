@@ -1,0 +1,34 @@
+{
+  "title": "Valses poéticos: No. 4, Allegro humorístico",
+  "composer": "enrique-granados",
+  "key": "A minor",
+  "demand": {
+    "level": 6.5,
+    "grade": 6,
+    "ceiling": 4.1
+  },
+  "tuning": {
+    "name": "Standard",
+    "strings": [
+      "E2",
+      "A2",
+      "D3",
+      "G3",
+      "B3",
+      "E4"
+    ]
+  },
+  "owner": {
+    "score": [
+      "OpenScore Transcriptions"
+    ],
+    "arrangement": [
+      "Brandon Weaver"
+    ]
+  },
+  "source": {
+    "id": "pdmx",
+    "license": "CC0",
+    "page": "https://musescore.com/score/5402637"
+  }
+}

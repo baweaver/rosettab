@@ -1,0 +1,34 @@
+{
+  "title": "Notturno from String Quartet No. 2",
+  "composer": "alexander-borodin",
+  "key": "A major",
+  "demand": {
+    "level": 10.5,
+    "grade": 9.1,
+    "ceiling": 5.7
+  },
+  "tuning": {
+    "name": "Standard",
+    "strings": [
+      "E2",
+      "A2",
+      "D3",
+      "G3",
+      "B3",
+      "E4"
+    ]
+  },
+  "owner": {
+    "score": [
+      "02jaekipark1"
+    ],
+    "arrangement": [
+      "Brandon Weaver"
+    ]
+  },
+  "source": {
+    "id": "pdmx",
+    "license": "CC0",
+    "page": "https://musescore.com/score/5386109"
+  }
+}

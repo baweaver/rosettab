@@ -1,0 +1,35 @@
+{
+  "title": "Prelude, Op. 16 No. 4",
+  "composer": "alexander-scriabin",
+  "opus": "Op. 16 No. 4",
+  "key": "A minor",
+  "demand": {
+    "level": 6.4,
+    "grade": 5.9,
+    "ceiling": 4.1
+  },
+  "tuning": {
+    "name": "Drop D",
+    "strings": [
+      "D2",
+      "A2",
+      "D3",
+      "G3",
+      "B3",
+      "E4"
+    ]
+  },
+  "owner": {
+    "score": [
+      "redding658"
+    ],
+    "arrangement": [
+      "Brandon Weaver"
+    ]
+  },
+  "source": {
+    "id": "pdmx",
+    "license": "CC0",
+    "page": "https://musescore.com/score/6352289"
+  }
+}

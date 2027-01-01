@@ -1,0 +1,35 @@
+{
+  "title": "Prelude, Op. 6 No. 6",
+  "composer": "sergei-lyapunov",
+  "opus": "Op. 6 No. 6",
+  "key": "E minor",
+  "demand": {
+    "level": 8.2,
+    "grade": 7.3,
+    "ceiling": 5.1
+  },
+  "tuning": {
+    "name": "Standard",
+    "strings": [
+      "E2",
+      "A2",
+      "D3",
+      "G3",
+      "B3",
+      "E4"
+    ]
+  },
+  "owner": {
+    "score": [
+      "Y.Murakami@TYO"
+    ],
+    "arrangement": [
+      "Brandon Weaver"
+    ]
+  },
+  "source": {
+    "id": "pdmx",
+    "license": "CC0",
+    "page": "https://musescore.com/score/5327706"
+  }
+}

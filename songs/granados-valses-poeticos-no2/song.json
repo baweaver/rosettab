@@ -1,0 +1,34 @@
+{
+  "title": "Valses poéticos: No. 2, Tempo de vals noble",
+  "composer": "enrique-granados",
+  "key": "F major",
+  "demand": {
+    "level": 7.5,
+    "grade": 6.8,
+    "ceiling": 4.9
+  },
+  "tuning": {
+    "name": "Standard",
+    "strings": [
+      "E2",
+      "A2",
+      "D3",
+      "G3",
+      "B3",
+      "E4"
+    ]
+  },
+  "owner": {
+    "score": [
+      "OpenScore Transcriptions"
+    ],
+    "arrangement": [
+      "Brandon Weaver"
+    ]
+  },
+  "source": {
+    "id": "pdmx",
+    "license": "CC0",
+    "page": "https://musescore.com/score/5402632"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "title": "Study, Op. 47 No. 2",
+  "composer": "stephen-heller",
+  "opus": "Op. 47 No. 2",
+  "key": "D major",
+  "demand": {
+    "level": 7.7,
+    "grade": 6.9,
+    "ceiling": 5
+  },
+  "tuning": {
+    "name": "Standard",
+    "strings": [
+      "E2",
+      "A2",
+      "D3",
+      "G3",
+      "B3",
+      "E4"
+    ]
+  },
+  "owner": {
+    "score": [
+      "Stephen Heller"
+    ],
+    "arrangement": [
+      "Brandon Weaver"
+    ]
+  },
+  "source": {
+    "id": "old-print",
+    "license": "public domain",
+    "page": "https://archive.org/details/hellertwentyfive00unse"
+  }
+}

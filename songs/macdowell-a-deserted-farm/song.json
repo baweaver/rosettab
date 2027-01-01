@@ -1,0 +1,35 @@
+{
+  "title": "A Deserted Farm",
+  "composer": "edward-macdowell",
+  "opus": "Op. 51 No. 8",
+  "key": "D minor",
+  "demand": {
+    "level": 7.4,
+    "grade": 6.7,
+    "ceiling": 4.9
+  },
+  "tuning": {
+    "name": "Drop D",
+    "strings": [
+      "D2",
+      "A2",
+      "D3",
+      "G3",
+      "B3",
+      "E4"
+    ]
+  },
+  "owner": {
+    "score": [
+      "clothesliner"
+    ],
+    "arrangement": [
+      "Brandon Weaver"
+    ]
+  },
+  "source": {
+    "id": "pdmx",
+    "license": "public domain",
+    "page": "https://musescore.com/score/881876"
+  }
+}

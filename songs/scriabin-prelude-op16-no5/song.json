@@ -1,0 +1,35 @@
+{
+  "title": "Prelude, Op. 16 No. 5",
+  "composer": "alexander-scriabin",
+  "opus": "Op. 16 No. 5",
+  "key": "A major",
+  "demand": {
+    "level": 5.7,
+    "grade": 5.4,
+    "ceiling": 3.9
+  },
+  "tuning": {
+    "name": "Standard",
+    "strings": [
+      "E2",
+      "A2",
+      "D3",
+      "G3",
+      "B3",
+      "E4"
+    ]
+  },
+  "owner": {
+    "score": [
+      "redding658"
+    ],
+    "arrangement": [
+      "Brandon Weaver"
+    ]
+  },
+  "source": {
+    "id": "pdmx",
+    "license": "CC0",
+    "page": "https://musescore.com/score/6352256"
+  }
+}

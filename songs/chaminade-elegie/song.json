@@ -1,0 +1,35 @@
+{
+  "title": "Élégie",
+  "composer": "cecile-chaminade",
+  "opus": "Op. 126 No. 7",
+  "key": "D minor",
+  "demand": {
+    "level": 8,
+    "grade": 7.2,
+    "ceiling": 5.1
+  },
+  "tuning": {
+    "name": "Standard",
+    "strings": [
+      "E2",
+      "A2",
+      "D3",
+      "G3",
+      "B3",
+      "E4"
+    ]
+  },
+  "owner": {
+    "score": [
+      "James Brigham"
+    ],
+    "arrangement": [
+      "Brandon Weaver"
+    ]
+  },
+  "source": {
+    "id": "pdmx",
+    "license": "CC0",
+    "page": "https://musescore.com/score/1981406"
+  }
+}
