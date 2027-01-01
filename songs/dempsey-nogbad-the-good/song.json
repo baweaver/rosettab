@@ -1,0 +1,30 @@
+{
+  "title": "Nogbad the Good",
+  "composer": "gerry-dempsey",
+  "key": "D minor",
+  "tuning": {
+    "name": "Drop D",
+    "strings": [
+      "D2",
+      "A2",
+      "D3",
+      "G3",
+      "B3",
+      "E4"
+    ]
+  },
+  "written_for_guitar": true,
+  "owner": {
+    "score": [
+      "Gerry Dempsey"
+    ],
+    "arrangement": [
+      "Brandon Weaver"
+    ]
+  },
+  "source": {
+    "id": "pdmx",
+    "license": "CC0",
+    "page": "https://musescore.com/score/5893664"
+  }
+}

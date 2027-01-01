@@ -1,0 +1,31 @@
+{
+  "title": "Les Soirées d'Auteuil: first movement",
+  "composer": "napoleon-coste",
+  "opus": "Op. 23",
+  "key": "A major",
+  "tuning": {
+    "name": "Standard",
+    "strings": [
+      "E2",
+      "A2",
+      "D3",
+      "G3",
+      "B3",
+      "E4"
+    ]
+  },
+  "written_for_guitar": true,
+  "owner": {
+    "score": [
+      "choctawchas"
+    ],
+    "arrangement": [
+      "Brandon Weaver"
+    ]
+  },
+  "source": {
+    "id": "pdmx",
+    "license": "CC0",
+    "page": "https://musescore.com/score/6298430"
+  }
+}

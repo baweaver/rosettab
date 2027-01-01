@@ -1,0 +1,34 @@
+{
+  "title": "Phantasia in A minor",
+  "composer": "david-kellner",
+  "key": "A minor",
+  "demand": {
+    "level": 9,
+    "grade": 7.9,
+    "ceiling": 5.3
+  },
+  "tuning": {
+    "name": "Standard",
+    "strings": [
+      "E2",
+      "A2",
+      "D3",
+      "G3",
+      "B3",
+      "E4"
+    ]
+  },
+  "owner": {
+    "score": [
+      "choctawchas"
+    ],
+    "arrangement": [
+      "Brandon Weaver"
+    ]
+  },
+  "source": {
+    "id": "pdmx",
+    "license": "CC0",
+    "page": "https://musescore.com/score/6306758"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "title": "Fuga al ayre español",
+  "composer": "gaspar-sanz",
+  "key": "A minor",
+  "tuning": {
+    "name": "Standard",
+    "strings": [
+      "E2",
+      "A2",
+      "D3",
+      "G3",
+      "B3",
+      "E4"
+    ]
+  },
+  "written_for_guitar": true,
+  "owner": {
+    "score": [
+      "Carl Sandy Stehling"
+    ],
+    "arrangement": [
+      "Brandon Weaver"
+    ]
+  },
+  "source": {
+    "id": "pdmx",
+    "license": "CC0",
+    "page": "https://musescore.com/score/5897518"
+  }
+}

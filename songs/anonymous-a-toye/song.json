@@ -1,0 +1,34 @@
+{
+  "title": "A Toye",
+  "composer": "anonymous",
+  "key": "B major",
+  "demand": {
+    "level": 4.8,
+    "grade": 4.7,
+    "ceiling": 3.8
+  },
+  "tuning": {
+    "name": "Standard",
+    "strings": [
+      "E2",
+      "A2",
+      "D3",
+      "G3",
+      "B3",
+      "E4"
+    ]
+  },
+  "owner": {
+    "score": [
+      "Adanero"
+    ],
+    "arrangement": [
+      "Brandon Weaver"
+    ]
+  },
+  "source": {
+    "id": "pdmx",
+    "license": "CC0",
+    "page": "https://musescore.com/score/6400334"
+  }
+}

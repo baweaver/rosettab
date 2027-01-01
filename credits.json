@@ -8,6 +8,15 @@
     ],
     "written_for_guitar": true
   },
+  "aguado-introduction-and-rondo-op2-no2": {
+    "source": "pdmx",
+    "license": "CC0",
+    "page": "https://musescore.com/score/5328379",
+    "owner": [
+      "Emperoni"
+    ],
+    "written_for_guitar": true
+  },
   "aguado-les-favorites-op11-no1": {
     "source": "mutopia",
     "license": "CC BY-SA 4.0",
@@ -272,6 +281,68 @@
     "owner": [
       "Emperoni"
     ]
+  },
+  "anonymous-a-toye": {
+    "source": "pdmx",
+    "license": "CC0",
+    "page": "https://musescore.com/score/6400334",
+    "owner": [
+      "Adanero"
+    ]
+  },
+  "asmuth-fantasy-1": {
+    "source": "asmuth",
+    "license": "CC0",
+    "page": "https://github.com/skelterjohn/guitar/blob/master/lilypond/fantasy_1.ly",
+    "owner": [
+      "John Asmuth"
+    ],
+    "written_for_guitar": true
+  },
+  "asmuth-lullaby-no1": {
+    "source": "asmuth",
+    "license": "CC0",
+    "page": "https://github.com/skelterjohn/guitar/blob/master/lilypond/lullaby_1.ly",
+    "owner": [
+      "John Asmuth"
+    ],
+    "written_for_guitar": true
+  },
+  "asmuth-seeking-never-finding-1": {
+    "source": "asmuth",
+    "license": "CC0",
+    "page": "https://github.com/skelterjohn/guitar/blob/master/lilypond/seeking/seeking_I.ly",
+    "owner": [
+      "John Asmuth"
+    ],
+    "written_for_guitar": true
+  },
+  "asmuth-seeking-never-finding-2": {
+    "source": "asmuth",
+    "license": "CC0",
+    "page": "https://github.com/skelterjohn/guitar/blob/master/lilypond/seeking/seeking_2.ly",
+    "owner": [
+      "John Asmuth"
+    ],
+    "written_for_guitar": true
+  },
+  "asmuth-study-no1-regret": {
+    "source": "asmuth",
+    "license": "CC0",
+    "page": "https://github.com/skelterjohn/guitar/blob/master/lilypond/study_n1_regret.ly",
+    "owner": [
+      "John Asmuth"
+    ],
+    "written_for_guitar": true
+  },
+  "asmuth-wishing-tree": {
+    "source": "asmuth",
+    "license": "CC0",
+    "page": "https://github.com/skelterjohn/guitar/blob/master/lilypond/wishingtree.ly",
+    "owner": [
+      "John Asmuth"
+    ],
+    "written_for_guitar": true
   },
   "bach-air-bwv1068": {
     "source": "mutopia",
@@ -968,6 +1039,14 @@
     "page": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=956",
     "owner": [
       "Stelios Samelis"
+    ]
+  },
+  "besard-branle": {
+    "source": "pdmx",
+    "license": "CC0",
+    "page": "https://musescore.com/score/2796451",
+    "owner": [
+      "sutasira"
     ]
   },
   "bizet-carmen-overture": {
@@ -2170,6 +2249,15 @@
     ],
     "written_for_guitar": true
   },
+  "carcassi-rondo-op3-no1": {
+    "source": "pdmx",
+    "license": "CC0",
+    "page": "https://musescore.com/score/4905805",
+    "owner": [
+      "Geert Willemarck"
+    ],
+    "written_for_guitar": true
+  },
   "carcassi-sonatina-op1-no1": {
     "source": "mutopia",
     "license": "CC BY-SA 4.0",
@@ -2482,6 +2570,24 @@
     "page": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1662",
     "owner": [
       "Louie van Bommel"
+    ],
+    "written_for_guitar": true
+  },
+  "carulli-la-sautillante": {
+    "source": "pdmx",
+    "license": "CC0",
+    "page": "https://musescore.com/score/6443964",
+    "owner": [
+      "Adanero"
+    ],
+    "written_for_guitar": true
+  },
+  "carulli-les-trois-jours": {
+    "source": "pdmx",
+    "license": "CC0",
+    "page": "https://musescore.com/score/4217271",
+    "owner": [
+      "AntManB"
     ],
     "written_for_guitar": true
   },
@@ -2951,6 +3057,15 @@
       "Brian D. Rude"
     ]
   },
+  "coste-etude-op38-no22": {
+    "source": "pdmx",
+    "license": "CC0",
+    "page": "https://musescore.com/score/5643108",
+    "owner": [
+      "wvanrumpt"
+    ],
+    "written_for_guitar": true
+  },
   "coste-guitar-school-no10": {
     "source": "mutopia",
     "license": "CC BY 3.0",
@@ -2977,6 +3092,71 @@
       "Louie van Bommel"
     ],
     "written_for_guitar": true
+  },
+  "coste-les-soirees-dauteuil": {
+    "source": "pdmx",
+    "license": "CC0",
+    "page": "https://musescore.com/score/6298430",
+    "owner": [
+      "choctawchas"
+    ],
+    "written_for_guitar": true
+  },
+  "cutting-almaine-16": {
+    "source": "pdmx",
+    "license": "CC0",
+    "page": "https://musescore.com/score/62324",
+    "owner": [
+      "PreludeAndFugue"
+    ]
+  },
+  "cutting-galliard-10": {
+    "source": "pdmx",
+    "license": "CC0",
+    "page": "https://musescore.com/score/37412",
+    "owner": [
+      "PreludeAndFugue"
+    ]
+  },
+  "cutting-galliard-11": {
+    "source": "pdmx",
+    "license": "CC0",
+    "page": "https://musescore.com/score/62112",
+    "owner": [
+      "PreludeAndFugue"
+    ]
+  },
+  "cutting-galliard-15": {
+    "source": "pdmx",
+    "license": "CC0",
+    "page": "https://musescore.com/score/62113",
+    "owner": [
+      "PreludeAndFugue"
+    ]
+  },
+  "cutting-galliard-3": {
+    "source": "pdmx",
+    "license": "CC0",
+    "page": "https://musescore.com/score/60622",
+    "owner": [
+      "PreludeAndFugue"
+    ]
+  },
+  "cutting-galliard-37": {
+    "source": "pdmx",
+    "license": "CC0",
+    "page": "https://musescore.com/score/62114",
+    "owner": [
+      "PreludeAndFugue"
+    ]
+  },
+  "cutting-galliard-39": {
+    "source": "pdmx",
+    "license": "CC0",
+    "page": "https://musescore.com/score/37343",
+    "owner": [
+      "PreludeAndFugue"
+    ]
   },
   "debussy-arabesque-1": {
     "source": "mutopia",
@@ -3010,6 +3190,42 @@
       "joseenriquep"
     ]
   },
+  "dempsey-nogbad-the-good": {
+    "source": "pdmx",
+    "license": "CC0",
+    "page": "https://musescore.com/score/5893664",
+    "owner": [
+      "Gerry Dempsey"
+    ],
+    "written_for_guitar": true
+  },
+  "dempsey-scapegoat-hill": {
+    "source": "pdmx",
+    "license": "CC0",
+    "page": "https://musescore.com/score/5894432",
+    "owner": [
+      "Gerry Dempsey"
+    ],
+    "written_for_guitar": true
+  },
+  "dempsey-the-gardener": {
+    "source": "pdmx",
+    "license": "CC0",
+    "page": "https://musescore.com/score/5893659",
+    "owner": [
+      "Gerry Dempsey"
+    ],
+    "written_for_guitar": true
+  },
+  "diabelli-sonata-in-c-allegro": {
+    "source": "pdmx",
+    "license": "CC0",
+    "page": "https://musescore.com/score/62197",
+    "owner": [
+      "PreludeAndFugue"
+    ],
+    "written_for_guitar": true
+  },
   "donizetti-una-furtiva-lagrima": {
     "source": "pdmx",
     "license": "CC0",
@@ -3018,12 +3234,64 @@
       "petergscott711"
     ]
   },
+  "dorn-evening-breezes": {
+    "source": "pdmx",
+    "license": "CC0",
+    "page": "https://musescore.com/score/5765317",
+    "owner": [
+      "Marieh"
+    ],
+    "written_for_guitar": true
+  },
+  "dorn-slumber-song": {
+    "source": "pdmx",
+    "license": "CC0",
+    "page": "https://musescore.com/score/5760967",
+    "owner": [
+      "Marieh"
+    ],
+    "written_for_guitar": true
+  },
+  "dorn-waltz-facile": {
+    "source": "pdmx",
+    "license": "CC0",
+    "page": "https://musescore.com/score/5762407",
+    "owner": [
+      "Marieh"
+    ],
+    "written_for_guitar": true
+  },
+  "dovicchi-preludio-op10": {
+    "source": "pdmx",
+    "license": "CC0",
+    "page": "https://musescore.com/score/5686242",
+    "owner": [
+      "João Dovicchi"
+    ],
+    "written_for_guitar": true
+  },
   "dowland-come-again": {
     "source": "mutopia",
     "license": "public domain",
     "page": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1691",
     "owner": [
       "Peter Chubb"
+    ]
+  },
+  "dowland-lachrimae": {
+    "source": "pdmx",
+    "license": "CC0",
+    "page": "https://musescore.com/score/5386124",
+    "owner": [
+      "woutervangeene"
+    ]
+  },
+  "dowland-mr-dowlands-midnight": {
+    "source": "pdmx",
+    "license": "CC0",
+    "page": "https://musescore.com/score/4875883",
+    "owner": [
+      "Geert Willemarck"
     ]
   },
   "dvorak-humoresque": {
@@ -3450,6 +3718,15 @@
       "the OpenScore volunteers"
     ]
   },
+  "ferrer-switzers-farewell": {
+    "source": "pdmx",
+    "license": "CC0",
+    "page": "https://musescore.com/score/5824553",
+    "owner": [
+      "Marieh"
+    ],
+    "written_for_guitar": true
+  },
   "field-nocturne-no-10": {
     "source": "pdmx",
     "license": "CC0",
@@ -3472,6 +3749,15 @@
     "page": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=110",
     "owner": [
       "Federico Bruni"
+    ],
+    "written_for_guitar": true
+  },
+  "giuliani-choix-de-mes-fleurs-op46": {
+    "source": "pdmx",
+    "license": "CC0",
+    "page": "https://musescore.com/score/2055636",
+    "owner": [
+      "Unregistered_user"
     ],
     "written_for_guitar": true
   },
@@ -3934,6 +4220,15 @@
     ],
     "written_for_guitar": true
   },
+  "giuliani-sonatine-op71-no1-rondo": {
+    "source": "pdmx",
+    "license": "CC0",
+    "page": "https://musescore.com/score/5448507",
+    "owner": [
+      "wvanrumpt"
+    ],
+    "written_for_guitar": true
+  },
   "giuliani-study-op1-no10": {
     "source": "mutopia",
     "license": "CC BY-SA 4.0",
@@ -4300,6 +4595,24 @@
     "page": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=2018",
     "owner": [
       "Glen Larsen"
+    ],
+    "written_for_guitar": true
+  },
+  "giuliani-study-op98-no1": {
+    "source": "pdmx",
+    "license": "CC0",
+    "page": "https://musescore.com/score/4910914",
+    "owner": [
+      "Geert Willemarck"
+    ],
+    "written_for_guitar": true
+  },
+  "giuliani-variations-on-handel-op107": {
+    "source": "pdmx",
+    "license": "CC0",
+    "page": "https://musescore.com/score/4191056",
+    "owner": [
+      "Fabrizio Ferrigno"
     ],
     "written_for_guitar": true
   },
@@ -6073,6 +6386,31 @@
       "Benjamin Bloomfield"
     ]
   },
+  "kantola-psalmi-24": {
+    "source": "pdmx",
+    "license": "CC0",
+    "page": "https://musescore.com/score/189036",
+    "owner": [
+      "tatu.k2"
+    ],
+    "written_for_guitar": true
+  },
+  "kellner-phantasia-in-a-minor": {
+    "source": "pdmx",
+    "license": "CC0",
+    "page": "https://musescore.com/score/6306758",
+    "owner": [
+      "choctawchas"
+    ]
+  },
+  "kellner-rondeau-in-a": {
+    "source": "pdmx",
+    "license": "CC0",
+    "page": "https://musescore.com/score/5880389",
+    "owner": [
+      "H. Gürtler"
+    ]
+  },
   "knize-monferrina-no1": {
     "source": "mutopia",
     "license": "public domain",
@@ -6268,6 +6606,195 @@
       "Bas Wassink"
     ]
   },
+  "legnani-caprice-op20-no1": {
+    "source": "pdmx",
+    "license": "CC0",
+    "page": "https://musescore.com/score/5833382",
+    "owner": [
+      "Emperoni"
+    ],
+    "written_for_guitar": true
+  },
+  "legnani-caprice-op20-no10": {
+    "source": "pdmx",
+    "license": "CC0",
+    "page": "https://musescore.com/score/5900909",
+    "owner": [
+      "Emperoni"
+    ],
+    "written_for_guitar": true
+  },
+  "legnani-caprice-op20-no11": {
+    "source": "pdmx",
+    "license": "CC0",
+    "page": "https://musescore.com/score/5907897",
+    "owner": [
+      "Emperoni"
+    ],
+    "written_for_guitar": true
+  },
+  "legnani-caprice-op20-no12": {
+    "source": "pdmx",
+    "license": "CC0",
+    "page": "https://musescore.com/score/5913638",
+    "owner": [
+      "Emperoni"
+    ],
+    "written_for_guitar": true
+  },
+  "legnani-caprice-op20-no13": {
+    "source": "pdmx",
+    "license": "CC0",
+    "page": "https://musescore.com/score/5924815",
+    "owner": [
+      "Emperoni"
+    ],
+    "written_for_guitar": true
+  },
+  "legnani-caprice-op20-no14": {
+    "source": "pdmx",
+    "license": "CC0",
+    "page": "https://musescore.com/score/5934591",
+    "owner": [
+      "Emperoni"
+    ],
+    "written_for_guitar": true
+  },
+  "legnani-caprice-op20-no15": {
+    "source": "pdmx",
+    "license": "CC0",
+    "page": "https://musescore.com/score/5950828",
+    "owner": [
+      "Emperoni"
+    ],
+    "written_for_guitar": true
+  },
+  "legnani-caprice-op20-no16": {
+    "source": "pdmx",
+    "license": "CC0",
+    "page": "https://musescore.com/score/5960614",
+    "owner": [
+      "Emperoni"
+    ],
+    "written_for_guitar": true
+  },
+  "legnani-caprice-op20-no17": {
+    "source": "pdmx",
+    "license": "CC0",
+    "page": "https://musescore.com/score/5970045",
+    "owner": [
+      "Emperoni"
+    ],
+    "written_for_guitar": true
+  },
+  "legnani-caprice-op20-no18": {
+    "source": "pdmx",
+    "license": "CC0",
+    "page": "https://musescore.com/score/5981273",
+    "owner": [
+      "Emperoni"
+    ],
+    "written_for_guitar": true
+  },
+  "legnani-caprice-op20-no2": {
+    "source": "pdmx",
+    "license": "CC0",
+    "page": "https://musescore.com/score/5836579",
+    "owner": [
+      "Emperoni"
+    ],
+    "written_for_guitar": true
+  },
+  "legnani-caprice-op20-no21": {
+    "source": "pdmx",
+    "license": "CC0",
+    "page": "https://musescore.com/score/6177702",
+    "owner": [
+      "Emperoni"
+    ],
+    "written_for_guitar": true
+  },
+  "legnani-caprice-op20-no22": {
+    "source": "pdmx",
+    "license": "CC0",
+    "page": "https://musescore.com/score/6286237",
+    "owner": [
+      "Emperoni"
+    ],
+    "written_for_guitar": true
+  },
+  "legnani-caprice-op20-no3": {
+    "source": "pdmx",
+    "license": "CC0",
+    "page": "https://musescore.com/score/5840266",
+    "owner": [
+      "Emperoni"
+    ],
+    "written_for_guitar": true
+  },
+  "legnani-caprice-op20-no4": {
+    "source": "pdmx",
+    "license": "CC0",
+    "page": "https://musescore.com/score/5845290",
+    "owner": [
+      "Emperoni"
+    ],
+    "written_for_guitar": true
+  },
+  "legnani-caprice-op20-no5": {
+    "source": "pdmx",
+    "license": "CC0",
+    "page": "https://musescore.com/score/5855849",
+    "owner": [
+      "Emperoni"
+    ],
+    "written_for_guitar": true
+  },
+  "legnani-caprice-op20-no6": {
+    "source": "pdmx",
+    "license": "CC0",
+    "page": "https://musescore.com/score/5861637",
+    "owner": [
+      "Emperoni"
+    ],
+    "written_for_guitar": true
+  },
+  "legnani-caprice-op20-no7": {
+    "source": "pdmx",
+    "license": "CC0",
+    "page": "https://musescore.com/score/5871538",
+    "owner": [
+      "Emperoni"
+    ],
+    "written_for_guitar": true
+  },
+  "legnani-caprice-op20-no8": {
+    "source": "pdmx",
+    "license": "CC0",
+    "page": "https://musescore.com/score/5880367",
+    "owner": [
+      "Emperoni"
+    ],
+    "written_for_guitar": true
+  },
+  "legnani-caprice-op20-no9": {
+    "source": "pdmx",
+    "license": "CC0",
+    "page": "https://musescore.com/score/5890755",
+    "owner": [
+      "Emperoni"
+    ],
+    "written_for_guitar": true
+  },
+  "legnani-valse": {
+    "source": "pdmx",
+    "license": "CC0",
+    "page": "https://musescore.com/score/765231",
+    "owner": [
+      "Nicolas"
+    ],
+    "written_for_guitar": true
+  },
   "liszt-consolation-no-4": {
     "source": "pdmx",
     "license": "CC0",
@@ -6323,6 +6850,15 @@
     "owner": [
       "Wolfgang Glas"
     ]
+  },
+  "manjon-aire-vasco": {
+    "source": "pdmx",
+    "license": "CC0",
+    "page": "https://musescore.com/score/4115876",
+    "owner": [
+      "Fabrizio Ferrigno"
+    ],
+    "written_for_guitar": true
   },
   "mascagni-intermezzo-from-cavalleria-rusticana": {
     "source": "pdmx",
@@ -6951,6 +7487,15 @@
     ],
     "written_for_guitar": true
   },
+  "molino-moderato": {
+    "source": "pdmx",
+    "license": "public domain",
+    "page": "https://musescore.com/score/2515066",
+    "owner": [
+      "kansaigene"
+    ],
+    "written_for_guitar": true
+  },
   "mozart-fantasia-in-d-minor-k397": {
     "source": "mutopia",
     "license": "public domain",
@@ -7023,6 +7568,15 @@
       "Alejandro Sierra"
     ]
   },
+  "mudarra-guitar-pieces": {
+    "source": "pdmx",
+    "license": "CC0",
+    "page": "https://musescore.com/score/5228615",
+    "owner": [
+      "Jean-David Palmer"
+    ],
+    "written_for_guitar": true
+  },
   "mussorgsky-promenade": {
     "source": "pdmx",
     "license": "CC0",
@@ -7030,6 +7584,23 @@
     "owner": [
       "ron44123"
     ]
+  },
+  "narvaez-guardame-las-vacas": {
+    "source": "pdmx",
+    "license": "CC0",
+    "page": "https://musescore.com/score/5506772",
+    "owner": [
+      "Siebren Weertman"
+    ]
+  },
+  "obermoser-sonate-op1": {
+    "source": "pdmx",
+    "license": "CC0",
+    "page": "https://musescore.com/score/5864832",
+    "owner": [
+      "Andreas Obermoser"
+    ],
+    "written_for_guitar": true
   },
   "offenbach-can-can": {
     "source": "pdmx",
@@ -7387,6 +7958,33 @@
     "owner": [
       "ELDT"
     ]
+  },
+  "sanz-espanoleta": {
+    "source": "pdmx",
+    "license": "CC0",
+    "page": "https://musescore.com/score/2381551",
+    "owner": [
+      "Bruno_moura"
+    ],
+    "written_for_guitar": true
+  },
+  "sanz-fuga-al-ayre-espanol": {
+    "source": "pdmx",
+    "license": "CC0",
+    "page": "https://musescore.com/score/5897518",
+    "owner": [
+      "Carl Sandy Stehling"
+    ],
+    "written_for_guitar": true
+  },
+  "sanz-la-minona-de-cataluna": {
+    "source": "pdmx",
+    "license": "CC0",
+    "page": "https://musescore.com/score/704936",
+    "owner": [
+      "ekryyn"
+    ],
+    "written_for_guitar": true
   },
   "sanz-preludio": {
     "source": "mutopia",
@@ -7914,6 +8512,15 @@
     ],
     "written_for_guitar": true
   },
+  "sor-les-folies-despagne": {
+    "source": "pdmx",
+    "license": "CC0",
+    "page": "https://musescore.com/score/5319761",
+    "owner": [
+      "Musemeister"
+    ],
+    "written_for_guitar": true
+  },
   "sor-petite-piece-op45-no1": {
     "source": "mutopia",
     "license": "CC BY-SA 4.0",
@@ -7965,6 +8572,87 @@
     "page": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=450",
     "owner": [
       "Steve Shorter"
+    ],
+    "written_for_guitar": true
+  },
+  "sor-study-op29-no5": {
+    "source": "pdmx",
+    "license": "CC0",
+    "page": "https://musescore.com/score/4915501",
+    "owner": [
+      "Geert Willemarck"
+    ],
+    "written_for_guitar": true
+  },
+  "sor-study-op31-no1": {
+    "source": "pdmx",
+    "license": "CC0",
+    "page": "https://musescore.com/score/4885469",
+    "owner": [
+      "Geert Willemarck"
+    ],
+    "written_for_guitar": true
+  },
+  "sor-study-op31-no12": {
+    "source": "pdmx",
+    "license": "CC0",
+    "page": "https://musescore.com/score/4896423",
+    "owner": [
+      "Geert Willemarck"
+    ],
+    "written_for_guitar": true
+  },
+  "sor-study-op31-no16": {
+    "source": "pdmx",
+    "license": "CC0",
+    "page": "https://musescore.com/score/4911516",
+    "owner": [
+      "Geert Willemarck"
+    ],
+    "written_for_guitar": true
+  },
+  "sor-study-op31-no19": {
+    "source": "pdmx",
+    "license": "CC0",
+    "page": "https://musescore.com/score/4911680",
+    "owner": [
+      "Geert Willemarck"
+    ],
+    "written_for_guitar": true
+  },
+  "sor-study-op31-no2": {
+    "source": "pdmx",
+    "license": "CC0",
+    "page": "https://musescore.com/score/4885506",
+    "owner": [
+      "Geert Willemarck"
+    ],
+    "written_for_guitar": true
+  },
+  "sor-study-op31-no3": {
+    "source": "pdmx",
+    "license": "CC0",
+    "page": "https://musescore.com/score/4885999",
+    "owner": [
+      "Geert Willemarck"
+    ],
+    "written_for_guitar": true
+  },
+  "sor-study-op31-no4": {
+    "source": "pdmx",
+    "license": "CC0",
+    "page": "https://musescore.com/score/4885513",
+    "owner": [
+      "Geert Willemarck"
+    ],
+    "written_for_guitar": true
+  },
+  "sor-study-op31-no9": {
+    "source": "pdmx",
+    "license": "CC0",
+    "page": "https://musescore.com/score/4875870",
+    "owner": [
+      "Geert Willemarck"
     ],
     "written_for_guitar": true
   },
@@ -8400,6 +9088,42 @@
     ],
     "written_for_guitar": true
   },
+  "tarrega-el-columpio": {
+    "source": "pdmx",
+    "license": "CC0",
+    "page": "https://musescore.com/score/5683818",
+    "owner": [
+      "Emperoni"
+    ],
+    "written_for_guitar": true
+  },
+  "tarrega-endecha": {
+    "source": "pdmx",
+    "license": "CC0",
+    "page": "https://musescore.com/score/5600240",
+    "owner": [
+      "Emperoni"
+    ],
+    "written_for_guitar": true
+  },
+  "tarrega-estudio-en-forma-de-minuetto": {
+    "source": "pdmx",
+    "license": "CC0",
+    "page": "https://musescore.com/score/5325001",
+    "owner": [
+      "Emperoni"
+    ],
+    "written_for_guitar": true
+  },
+  "tarrega-gran-jota": {
+    "source": "pdmx",
+    "license": "CC0",
+    "page": "https://musescore.com/score/4251691",
+    "owner": [
+      "Emperoni"
+    ],
+    "written_for_guitar": true
+  },
   "tarrega-gran-vals": {
     "source": "pdmx",
     "license": "CC0",
@@ -8407,6 +9131,24 @@
     "owner": [
       "Unregistered_user"
     ]
+  },
+  "tarrega-la-cartagenera": {
+    "source": "pdmx",
+    "license": "CC0",
+    "page": "https://musescore.com/score/5473780",
+    "owner": [
+      "Emperoni"
+    ],
+    "written_for_guitar": true
+  },
+  "tarrega-la-mariposa": {
+    "source": "pdmx",
+    "license": "CC0",
+    "page": "https://musescore.com/score/5675446",
+    "owner": [
+      "Emperoni"
+    ],
+    "written_for_guitar": true
   },
   "tarrega-lagrima": {
     "source": "pdmx",
@@ -8416,10 +9158,91 @@
       "Double Stop Studios"
     ]
   },
+  "tarrega-las-dos-hermanitas": {
+    "source": "pdmx",
+    "license": "CC0",
+    "page": "https://musescore.com/score/5490286",
+    "owner": [
+      "Emperoni"
+    ],
+    "written_for_guitar": true
+  },
+  "tarrega-marieta": {
+    "source": "pdmx",
+    "license": "CC0",
+    "page": "https://musescore.com/score/5666647",
+    "owner": [
+      "Emperoni"
+    ],
+    "written_for_guitar": true
+  },
   "tarrega-mazurka-in-g": {
     "source": "pdmx",
     "license": "CC0",
     "page": "https://musescore.com/score/5737658",
+    "owner": [
+      "Emperoni"
+    ],
+    "written_for_guitar": true
+  },
+  "tarrega-oremus": {
+    "source": "pdmx",
+    "license": "CC0",
+    "page": "https://musescore.com/score/5325110",
+    "owner": [
+      "Emperoni"
+    ],
+    "written_for_guitar": true
+  },
+  "tarrega-pavana": {
+    "source": "pdmx",
+    "license": "CC0",
+    "page": "https://musescore.com/score/5325125",
+    "owner": [
+      "Emperoni"
+    ],
+    "written_for_guitar": true
+  },
+  "tarrega-preludio-no1": {
+    "source": "pdmx",
+    "license": "CC0",
+    "page": "https://musescore.com/score/5670922",
+    "owner": [
+      "Emperoni"
+    ],
+    "written_for_guitar": true
+  },
+  "tarrega-preludio-no3": {
+    "source": "pdmx",
+    "license": "CC0",
+    "page": "https://musescore.com/score/5751608",
+    "owner": [
+      "Emperoni"
+    ],
+    "written_for_guitar": true
+  },
+  "tarrega-preludio-no4": {
+    "source": "pdmx",
+    "license": "CC0",
+    "page": "https://musescore.com/score/5325134",
+    "owner": [
+      "Emperoni"
+    ],
+    "written_for_guitar": true
+  },
+  "tarrega-preludio-no8": {
+    "source": "pdmx",
+    "license": "CC0",
+    "page": "https://musescore.com/score/5325140",
+    "owner": [
+      "Emperoni"
+    ],
+    "written_for_guitar": true
+  },
+  "tarrega-preludio-no9": {
+    "source": "pdmx",
+    "license": "CC0",
+    "page": "https://musescore.com/score/5583407",
     "owner": [
       "Emperoni"
     ],
@@ -8432,6 +9255,33 @@
     "owner": [
       "Eduard.zandvliet"
     ]
+  },
+  "tarrega-sueno": {
+    "source": "pdmx",
+    "license": "CC0",
+    "page": "https://musescore.com/score/5646347",
+    "owner": [
+      "Emperoni"
+    ],
+    "written_for_guitar": true
+  },
+  "tarrega-tango": {
+    "source": "pdmx",
+    "license": "CC0",
+    "page": "https://musescore.com/score/5796970",
+    "owner": [
+      "Emperoni"
+    ],
+    "written_for_guitar": true
+  },
+  "tarrega-vals-in-d": {
+    "source": "pdmx",
+    "license": "CC0",
+    "page": "https://musescore.com/score/5324931",
+    "owner": [
+      "Emperoni"
+    ],
+    "written_for_guitar": true
   },
   "tchaikovsky-april-op37a-no4": {
     "source": "dcml-tchaikovsky_seasons",
@@ -8700,6 +9550,33 @@
     "page": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1815",
     "owner": [
       "Tommi Siivola"
+    ],
+    "written_for_guitar": true
+  },
+  "visee-bourree-1682": {
+    "source": "pdmx",
+    "license": "CC0",
+    "page": "https://musescore.com/score/6149140",
+    "owner": [
+      "Bertrand Evin"
+    ],
+    "written_for_guitar": true
+  },
+  "visee-passacaille": {
+    "source": "pdmx",
+    "license": "CC0",
+    "page": "https://musescore.com/score/6120398",
+    "owner": [
+      "Bertrand Evin"
+    ],
+    "written_for_guitar": true
+  },
+  "visee-prelude-1682": {
+    "source": "pdmx",
+    "license": "CC0",
+    "page": "https://musescore.com/score/6058556",
+    "owner": [
+      "Bertrand Evin"
     ],
     "written_for_guitar": true
   },

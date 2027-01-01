@@ -99,5 +99,13 @@
     "license": "by piece",
     "contact": "https://imslp.org/wiki/Special:Contact",
     "permission": "not asked"
+  },
+  "asmuth": {
+    "name": "John Asmuth’s scores",
+    "url": "https://github.com/skelterjohn/guitar",
+    "who": "John Asmuth",
+    "license": "CC0",
+    "contact": "https://github.com/skelterjohn/guitar/issues",
+    "permission": "not asked"
   }
 }

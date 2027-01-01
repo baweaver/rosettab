@@ -1,0 +1,30 @@
+{
+  "title": "Moderato",
+  "composer": "francesco-molino",
+  "key": "A minor",
+  "tuning": {
+    "name": "Standard",
+    "strings": [
+      "E2",
+      "A2",
+      "D3",
+      "G3",
+      "B3",
+      "E4"
+    ]
+  },
+  "written_for_guitar": true,
+  "owner": {
+    "score": [
+      "kansaigene"
+    ],
+    "arrangement": [
+      "Brandon Weaver"
+    ]
+  },
+  "source": {
+    "id": "pdmx",
+    "license": "public domain",
+    "page": "https://musescore.com/score/2515066"
+  }
+}

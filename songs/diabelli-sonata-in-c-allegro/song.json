@@ -1,0 +1,31 @@
+{
+  "title": "Sonata in C major: Allegro",
+  "composer": "anton-diabelli",
+  "opus": "Op. 29 No. 1",
+  "key": "C major",
+  "tuning": {
+    "name": "Standard",
+    "strings": [
+      "E2",
+      "A2",
+      "D3",
+      "G3",
+      "B3",
+      "E4"
+    ]
+  },
+  "written_for_guitar": true,
+  "owner": {
+    "score": [
+      "PreludeAndFugue"
+    ],
+    "arrangement": [
+      "Brandon Weaver"
+    ]
+  },
+  "source": {
+    "id": "pdmx",
+    "license": "CC0",
+    "page": "https://musescore.com/score/62197"
+  }
+}

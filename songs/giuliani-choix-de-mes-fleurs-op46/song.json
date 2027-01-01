@@ -1,0 +1,31 @@
+{
+  "title": "Choix de mes fleurs chéries",
+  "composer": "mauro-giuliani",
+  "opus": "Op. 46",
+  "key": "A major",
+  "tuning": {
+    "name": "Standard",
+    "strings": [
+      "E2",
+      "A2",
+      "D3",
+      "G3",
+      "B3",
+      "E4"
+    ]
+  },
+  "written_for_guitar": true,
+  "owner": {
+    "score": [
+      "Unregistered_user"
+    ],
+    "arrangement": [
+      "Brandon Weaver"
+    ]
+  },
+  "source": {
+    "id": "pdmx",
+    "license": "CC0",
+    "page": "https://musescore.com/score/2055636"
+  }
+}

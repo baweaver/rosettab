@@ -1,0 +1,31 @@
+{
+  "title": "Les Folies d'Espagne",
+  "composer": "fernando-sor",
+  "opus": "Op. 15a",
+  "key": "E minor",
+  "tuning": {
+    "name": "Standard",
+    "strings": [
+      "E2",
+      "A2",
+      "D3",
+      "G3",
+      "B3",
+      "E4"
+    ]
+  },
+  "written_for_guitar": true,
+  "owner": {
+    "score": [
+      "Musemeister"
+    ],
+    "arrangement": [
+      "Brandon Weaver"
+    ]
+  },
+  "source": {
+    "id": "pdmx",
+    "license": "CC0",
+    "page": "https://musescore.com/score/5319761"
+  }
+}

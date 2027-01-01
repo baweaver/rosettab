@@ -1,0 +1,30 @@
+{
+  "title": "Study No. 1, Regret",
+  "composer": "john-asmuth",
+  "key": "A minor",
+  "tuning": {
+    "name": "Standard",
+    "strings": [
+      "E2",
+      "A2",
+      "D3",
+      "G3",
+      "B3",
+      "E4"
+    ]
+  },
+  "written_for_guitar": true,
+  "owner": {
+    "score": [
+      "John Asmuth"
+    ],
+    "arrangement": [
+      "Brandon Weaver"
+    ]
+  },
+  "source": {
+    "id": "asmuth",
+    "license": "CC0",
+    "page": "https://github.com/skelterjohn/guitar/blob/master/lilypond/study_n1_regret.ly"
+  }
+}

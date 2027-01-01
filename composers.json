@@ -665,6 +665,137 @@
       "died": 1832,
       "era": "Classical",
       "region": "Denmark"
+    },
+    {
+      "slug": "anonymous",
+      "name": "Anonymous",
+      "era": "Renaissance",
+      "region": ""
+    },
+    {
+      "slug": "john-asmuth",
+      "name": "John Asmuth",
+      "era": "Modern",
+      "region": ""
+    },
+    {
+      "slug": "jean-baptiste-besard",
+      "name": "Jean-Baptiste Besard",
+      "born": 1567,
+      "died": 1625,
+      "era": "Renaissance",
+      "region": "France"
+    },
+    {
+      "slug": "francis-cutting",
+      "name": "Francis Cutting",
+      "born": 1550,
+      "died": 1596,
+      "era": "Renaissance",
+      "region": "England"
+    },
+    {
+      "slug": "gerry-dempsey",
+      "name": "Gerry Dempsey",
+      "era": "Modern",
+      "region": ""
+    },
+    {
+      "slug": "anton-diabelli",
+      "name": "Anton Diabelli",
+      "born": 1781,
+      "died": 1858,
+      "era": "Classical",
+      "region": "Austria"
+    },
+    {
+      "slug": "charles-james-dorn",
+      "name": "Charles James Dorn",
+      "born": 1839,
+      "died": 1909,
+      "era": "Romantic",
+      "region": ""
+    },
+    {
+      "slug": "joao-dovicchi",
+      "name": "João Dovicchi",
+      "born": 1951,
+      "era": "Modern",
+      "region": ""
+    },
+    {
+      "slug": "manuel-ygnacio-ferrer",
+      "name": "Manuel Ygnacio Ferrer",
+      "born": 1828,
+      "died": 1904,
+      "era": "Romantic",
+      "region": "United States"
+    },
+    {
+      "slug": "tatu-kantola",
+      "name": "Tatu Kantola",
+      "era": "Modern",
+      "region": ""
+    },
+    {
+      "slug": "david-kellner",
+      "name": "David Kellner",
+      "born": 1670,
+      "died": 1748,
+      "era": "Baroque",
+      "region": "Germany"
+    },
+    {
+      "slug": "luigi-legnani",
+      "name": "Luigi Legnani",
+      "born": 1790,
+      "died": 1877,
+      "era": "Classical",
+      "region": "Italy"
+    },
+    {
+      "slug": "antonio-jimenez-manjon",
+      "name": "Antonio Jiménez Manjón",
+      "born": 1866,
+      "died": 1919,
+      "era": "Romantic",
+      "region": "Spain"
+    },
+    {
+      "slug": "francesco-molino",
+      "name": "Francesco Molino",
+      "born": 1768,
+      "died": 1847,
+      "era": "Classical",
+      "region": "Italy"
+    },
+    {
+      "slug": "alonso-mudarra",
+      "name": "Alonso Mudarra",
+      "born": 1510,
+      "died": 1580,
+      "era": "Renaissance",
+      "region": "Spain"
+    },
+    {
+      "slug": "luys-de-narvaez",
+      "name": "Luys de Narváez",
+      "era": "Renaissance",
+      "region": "Spain"
+    },
+    {
+      "slug": "andreas-obermoser",
+      "name": "Andreas Obermoser",
+      "era": "Modern",
+      "region": ""
+    },
+    {
+      "slug": "robert-de-visee",
+      "name": "Robert de Visée",
+      "born": 1655,
+      "died": 1732,
+      "era": "Baroque",
+      "region": "France"
     }
   ],
   "eras": [
@@ -708,6 +839,12 @@
       "from": 1888,
       "to": 1930,
       "about": "From Satie and Debussy to ragtime."
+    },
+    {
+      "slug": "modern",
+      "name": "Modern",
+      "from": 1930,
+      "about": "Music since 1930, much of it by living composers."
     }
   ]
 }

@@ -1,0 +1,34 @@
+{
+  "title": "Branle",
+  "composer": "jean-baptiste-besard",
+  "key": "D minor",
+  "demand": {
+    "level": 7.1,
+    "grade": 6.5,
+    "ceiling": 4.9
+  },
+  "tuning": {
+    "name": "Drop D",
+    "strings": [
+      "D2",
+      "A2",
+      "D3",
+      "G3",
+      "B3",
+      "E4"
+    ]
+  },
+  "owner": {
+    "score": [
+      "sutasira"
+    ],
+    "arrangement": [
+      "Brandon Weaver"
+    ]
+  },
+  "source": {
+    "id": "pdmx",
+    "license": "CC0",
+    "page": "https://musescore.com/score/2796451"
+  }
+}

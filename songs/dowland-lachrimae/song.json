@@ -1,0 +1,34 @@
+{
+  "title": "Lachrimae",
+  "composer": "john-dowland",
+  "key": "G minor",
+  "demand": {
+    "level": 9.7,
+    "grade": 8.5,
+    "ceiling": 5.5
+  },
+  "tuning": {
+    "name": "Standard",
+    "strings": [
+      "E2",
+      "A2",
+      "D3",
+      "G3",
+      "B3",
+      "E4"
+    ]
+  },
+  "owner": {
+    "score": [
+      "woutervangeene"
+    ],
+    "arrangement": [
+      "Brandon Weaver"
+    ]
+  },
+  "source": {
+    "id": "pdmx",
+    "license": "CC0",
+    "page": "https://musescore.com/score/5386124"
+  }
+}
