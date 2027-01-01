@@ -442,6 +442,14 @@
     ],
     "written_for_guitar": true
   },
+  "beethoven-pathetique-adagio": {
+    "source": "mutopia",
+    "license": "public domain",
+    "page": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=295",
+    "owner": [
+      "Chris Sawer"
+    ]
+  },
   "beethoven-sonata-op49-no2-menuetto": {
     "source": "mutopia",
     "license": "public domain",
@@ -2457,6 +2465,22 @@
       "Louie van Bommel"
     ],
     "written_for_guitar": true
+  },
+  "debussy-arabesque-1": {
+    "source": "mutopia",
+    "license": "public domain",
+    "page": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1777",
+    "owner": [
+      "Keith OHara"
+    ]
+  },
+  "debussy-clair-de-lune": {
+    "source": "mutopia",
+    "license": "public domain",
+    "page": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1778",
+    "owner": [
+      "Keith OHara"
+    ]
   },
   "delibes-flower-duet": {
     "source": "pdmx",

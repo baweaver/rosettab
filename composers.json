@@ -649,6 +649,14 @@
       "died": 1757,
       "era": "Baroque",
       "region": "Italy"
+    },
+    {
+      "slug": "claude-debussy",
+      "name": "Claude Debussy",
+      "born": 1862,
+      "died": 1918,
+      "era": "Early modern",
+      "region": "France"
     }
   ],
   "eras": [
