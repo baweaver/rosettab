@@ -126,3 +126,11 @@ test('says which version of Mertz made a tab, if the tab does', () => {
   expect(madeWith('0.4.0.pre')).toBe('Made with a test version of Mertz 0.4.0.');
   expect(madeWith()).toBeUndefined();
 });
+
+test('says when a version is in another key than the main one', () => {
+  const folder = temporary();
+  song(folder, 'bells', { key: 'E minor' });
+  writeFileSync(join(folder, 'bells', 'full.json'), JSON.stringify({ ...tab, key: tab.key - 2 }));
+  const [{ versions }] = read(folder).pieces;
+  expect(versions.map((version) => [version.id, version.key])).toEqual([['main', undefined], ['full', 'D minor']]);
+});

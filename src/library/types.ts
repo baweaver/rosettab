@@ -10,6 +10,8 @@ export interface Version {
   grade: number;
   // The version of Mertz that made it.
   mertz?: string;
+  // If it isn't in the key of the main version.
+  key?: string;
   data: string;
   // Technique => the share of the measures that need it.
   techniques?: { [id: string]: number };

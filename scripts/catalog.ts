@@ -1,6 +1,7 @@
 import { existsSync, readdirSync, readFileSync, statSync } from 'node:fs';
 import { basename, join } from 'node:path';
 import type { Demand, LibraryComposer, LibraryEra, LibraryIndex, Piece, TabData, Version } from '../src/library/types.ts';
+import { keyMoved } from '../src/library/keys.ts';
 import { sameTuning, tuningOf, type Tuning } from '../src/library/tuning.ts';
 import { arrangementLicense, licenseOf, needsCredit } from '../src/library/licenses.ts';
 
@@ -118,7 +119,9 @@ const pieceOf = (folder: string, slug: string, sources: Sources, names: Names): 
     seconds: Math.round(seconds(first)),
     versions: ids.map((id, index) => {
       const files = DOWNLOADS.filter((kind) => here.includes(`${id}.${kind}`)).map((kind) => [kind, `${slug}/${id}.${kind}`]);
-      return versionOf(tabs[index], id, `${slug}/${id}.json`, Object.fromEntries(files), names);
+      const version = versionOf(tabs[index], id, `${slug}/${id}.json`, Object.fromEntries(files), names);
+      const sharps = tabs[index].key - first.key;
+      return facts.key && sharps !== 0 ? { ...version, key: keyMoved(facts.key, sharps) } : version;
     }),
     use: licenseOf(facts.source.license)?.use || 'personal',
     source: sourceOf(facts, sources),

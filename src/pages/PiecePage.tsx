@@ -5,6 +5,7 @@ import { composerOf, duration, fileUrl, gradeName, loadIndex, loadTab, reasonFor
 import { textTab } from '../library/text';
 import { Player, secondsAt } from '../library/player';
 import { LibraryIndex, TabData } from '../library/types';
+import { tuningOf } from '../library/tuning';
 import EffortPanel from './EffortPanel';
 import InsightsPanel from './InsightsPanel';
 import License from './License';
@@ -187,10 +188,11 @@ const PiecePage: React.FC = () => {
   if (!piece || !version) return <p className="py-16 text-center">There is no such piece here.</p>;
 
   const composer = composerOf(library, piece);
+  const tuning = tab ? tuningOf(tab) : piece.tuning;
   const shows: Shows = settings;
   const credit = [...creditLines(piece, composer?.name || ''), madeWith(tab?.mertz)].filter((line) => line !== undefined);
 
-  const text = () => (tab ? textTab(tab, piece, composer?.name || '', version.label) : '');
+  const text = () => (tab ? textTab(tab, { ...piece, key: version.key || piece.key }, composer?.name || '', version.label) : '');
 
   const copy = (what: string, words: string) =>
     navigator.clipboard.writeText(words).then(() => {
@@ -247,8 +249,8 @@ const PiecePage: React.FC = () => {
           {[
             ['Exam grade', gradeName(version.grade), 'About which ABRSM guitar grade it matches. Mostly how many different notes there are to learn.'],
             ['Physical effort', strainName(version.difficulty), `${version.difficulty.toFixed(1)} of 10: stretches, barres, jumps between chords, and speed.`],
-            ['Key', piece.key, ''],
-            ['Tuning', piece.tuning.name, `${piece.tuning.strings.join(' ')}, from the lowest string to the highest`],
+            ['Key', version.key || piece.key, ''],
+            ['Tuning', tuning.name, `${tuning.strings.join(' ')}, from the lowest string to the highest`],
             ['Length', duration(total || piece.seconds), ''],
           ].map(([name, value, about]) => (
             <div key={name} title={about || undefined}>
